@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import kategoriler from "../src/_data/kategoriler.js";
+import site from "../src/_data/site.js";
 
 const SITE = "_site", HABER = "src/haberler", hatalar = [];
 const hata = (yer, ne) => hatalar.push(`${yer}: ${ne}`);
@@ -31,6 +32,12 @@ for (const [bolum, liste] of Object.entries(veri("girisimcilik"))) for (const x 
   if (bolum !== "raporlar" && (!x.ulke || !x.konular?.length || x.konular.some((k) => !konular.has(k)))) hata(yer, "ülke ya da konu eksik veya hatalı");
   if (bolum === "yatirimlar") for (const k of ["tarih", "tutar", "tur", "kaynak"]) if (!x[k]) hata(yer, `${k} eksik`);
   if (x.tarih && Number.isNaN(Date.parse(x.tarih))) hata(yer, "tarih okunamıyor");
+}
+
+// Ölçüm açılacaksa aydınlatma metni de tam olmalı
+if (site.analitik) {
+  if (!/^G-[A-Z0-9]+$/.test(site.analitik)) hata("site.js", "analitik G- ile başlayan ölçüm kimliği olmalı");
+  for (const k of ["veriSorumlusu", "iletisim"]) if (!site[k]) hata("site.js", `Analytics açıkken ${k} boş olamaz`);
 }
 
 // Derlenmiş sayfalar

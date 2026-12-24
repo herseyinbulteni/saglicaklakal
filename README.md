@@ -30,6 +30,10 @@ Devamı.
 
 Dosyayı bir PR ile ekleyin. PR denetimi geçince kendiliğinden birleşir ve site birkaç dakika içinde güncellenir. GitHub'ın web arayüzünde **Add file** ile dosyayı yazıp **Propose changes** ve **Create pull request** düğmelerine basmak yeterlidir.
 
+## Google Analytics ve yasal bilgiler
+
+`src/_data/site.js` içindeki `analitik` alanına ölçüm kimliği (`G-...`) yazılınca çerez bildirimi ve ölçüm açılır, gizlilik metni kendiliğinden güncellenir. Aynı dosyadaki `veriSorumlusu` ve `iletisim` alanları da dolu olmalıdır. Okur kabul etmeden Google'a istek gitmez. Bilgisayarda denemek için: `ANALITIK=G-TEST123 npx eleventy`.
+
 ## Diğer bölümler
 
 Listeler `src/_data/` klasöründe durur. Yeni kayıt eklemek için dosyadaki bir kaydı kopyalayıp değiştirin.
