@@ -52,6 +52,13 @@ for (const [yol, { metin }] of sayfalar) {
     else if (capa && sayfalar.has(hedef) && !sayfalar.get(hedef).kimlik.has(decodeURIComponent(capa))) hata(yol, `olmayan bölüm ${ham}`);
   }
 }
+// Her dış bağlantı pencerede açılmalı
+for (const [yol, { metin }] of sayfalar) for (const [a] of metin.replace(/<noscript>[\s\S]*?<\/noscript>/g, "").matchAll(/<a [^>]*href="https?:[^>]*>/g)) {
+  if (a.includes("data-disari")) continue;
+  const p = a.match(/data-pencere="([^"]+)"/)?.[1];
+  if (!p) hata(yol, `pencerede açılmayan dış bağlantı: ${a.slice(0, 140)}. lib/baglantilar.js bu bağlantıyı bulamıyor`);
+  else if (!sayfalar.has(p)) hata(yol, `bağlantı sayfası üretilmedi: ${p}`);
+}
 // Analytics yalnızca onay betiği üzerinden yüklenebilir
 for (const [yol, { metin }] of sayfalar) if (/googletagmanager|google-analytics/.test(metin)) hata(yol, "Analytics onay beklemeden yükleniyor");
 JSON.parse(fs.readFileSync(path.join(SITE, "arama.json"), "utf8"));

@@ -5,6 +5,7 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import { Resvg } from "@resvg/resvg-js";
 import kategoriler from "./src/_data/kategoriler.js";
 import { kapak } from "./lib/kapak.js";
+import { adres, baglantilar } from "./lib/baglantilar.js";
 
 export default function (cfg) {
   cfg.addPlugin(HtmlBasePlugin);
@@ -38,7 +39,7 @@ export default function (cfg) {
   cfg.addFilter("guncel", (liste) => liste.filter((h) => h.data.tur !== "Rehber"));
   cfg.addFilter("adsiz", (liste, urller) => liste.filter((h) => !urller.includes(h.url)));
   cfg.addFilter("adresler", (liste) => liste.map((h) => h.url));
-  cfg.addFilter("adres", (s) => s.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
+  cfg.addFilter("adres", adres);
   cfg.addFilter("basharf", (ad) => ad.replace(/\b(Prof|Doç|Dr|Uzm|Öğr|Üyesi)\.?\s*/g, "").split(/\s+/).filter(Boolean).map((p) => p[0]).filter((_, i, a) => i === 0 || i === a.length - 1).join("").toLocaleUpperCase("tr"));
   const gun = (d, o) => new Intl.DateTimeFormat("tr-TR", { timeZone: "UTC", ...o }).format(new Date(d));
   cfg.addFilter("aralik", (e) => {
@@ -69,6 +70,17 @@ export default function (cfg) {
   cfg.addFilter("tarih", (d) => new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Istanbul" }).format(new Date(d)));
   cfg.addFilter("iso", (d) => new Date(d).toISOString());
   cfg.addFilter("json", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
+
+  // Dış bağlantılara pencerede açılacak sayfanın adresini ekler. Asıl adres href içinde kalır.
+  let pencereler = new Map();
+  cfg.on("eleventy.before", () => { pencereler = new Map(baglantilar().map((b) => [b.url, b.sayfa])); });
+  cfg.addTransform("pencere", function (icerik) {
+    if (!this.page.outputPath?.endsWith(".html")) return icerik;
+    return icerik.replace(/<a (?![^>]*data-disari)([^>]*?)href="(https?:[^"]+)"/g, (tam, once, url) => {
+      const sayfa = pencereler.get(url.replaceAll("&amp;", "&"));
+      return sayfa ? `<a ${once}href="${url}" data-pencere="${sayfa}"` : tam;
+    });
+  });
 
   // Sosyal medyada paylaşım için her habere PNG kapak
   cfg.on("eleventy.after", ({ directories }) => {
