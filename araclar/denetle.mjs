@@ -76,6 +76,8 @@ for (const [yol, { metin }] of sayfalar) {
     if (/"undefined|undefinedEvent/.test(metin)) hata(yol, "şemada boş değer");
   } catch { hata(yol, "şema (JSON-LD) yok ya da okunamıyor"); }
 }
+// Tam metni gösterilecek makalenin kopyası sitede olmalı
+for (const k of Object.values(JSON.parse(fs.readFileSync("src/_data/gomme.json", "utf8")))) if (k.pmc && !fs.existsSync(path.join(SITE, "makale", `${k.pmc}.xml`))) hata(`/makale/${k.pmc}.xml`, "makale metni yok, npm run cerceve çalıştırın");
 // Her dış bağlantı pencerede açılmalı
 for (const [yol, { metin }] of sayfalar) for (const [a] of metin.replace(/<noscript>[\s\S]*?<\/noscript>/g, "").matchAll(/<a [^>]*href="https?:[^>]*>/g)) {
   if (a.includes("data-disari")) continue;

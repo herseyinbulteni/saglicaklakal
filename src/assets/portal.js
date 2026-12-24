@@ -187,8 +187,15 @@ if (yazi) {
 const ilkYol = location.pathname, dokunmatik = matchMedia("(hover: none)").matches;
 let pencere = null, acikMi = false, acan = null, sira = 0, eskiBaslik = "", eskiAdres = "", yuklenme = 0;
 const yap = (etiket, ozellik, ...ic) => { const e = Object.assign(document.createElement(etiket), ozellik); e.append(...ic); return e; };
-const cerceveyiIzle = (kok) => kok.querySelector("iframe")?.addEventListener("load", (e) => { yuklenme++; e.target.classList.add("yuklendi"); });
-cerceveyiIzle(document);
+const icerigiHazirla = (kok) => {
+  kok.querySelector("iframe")?.addEventListener("load", (e) => { yuklenme++; e.target.classList.add("yuklendi"); });
+  // Makale ve Bluesky içeriğini ayrı bir betik getirir
+  const kutu = kok.querySelector("[data-okuyucu]");
+  if (kutu) import(kutu.dataset.betik).then((m) => m.doldur(kutu)).catch(() => {
+    kutu.querySelector(".ok-bekle")?.replaceChildren("İçerik şu anda alınamadı. Birazdan yeniden deneyin ya da “Sitesinde aç” düğmesini kullanın.");
+  });
+};
+icerigiHazirla(document);
 
 const pencereyiKapat = () => {
   if (!acikMi) return;
@@ -220,7 +227,7 @@ const pencereyiAc = async (sayfa, ad, disari) => {
   acikMi = true;
   const kapat = () => yap("button", { type: "button", className: "pencere-kapat", textContent: "Kapat" });
   const goster = (dugmeler, ...ic) => {
-    pencere.replaceChildren(yap("article", { className: "bag bag-kart" }, yap("header", { className: "bag-ust" }, yap("div", {}, yap("h1", { textContent: ad })), yap("div", { className: "bag-dugme" }, ...dugmeler, kapat())), ...ic));
+    pencere.replaceChildren(yap("article", { className: "bag" }, yap("header", { className: "bag-ust" }, yap("div", {}, yap("h1", { textContent: ad })), yap("div", { className: "bag-dugme" }, ...dugmeler, kapat())), ...ic));
   };
   goster([], yap("p", { className: "bag-metin", textContent: "Yükleniyor" }));
   if (!pencere.open) pencere.showModal();
@@ -230,8 +237,8 @@ const pencereyiAc = async (sayfa, ad, disari) => {
     const belge = new DOMParser().parseFromString(await y.text(), "text/html"), bag = document.adoptNode(belge.querySelector(".bag"));
     if (no !== sira) return;
     bag.querySelector(".bag-dugme").append(kapat());
-    cerceveyiIzle(bag);
     pencere.replaceChildren(bag);
+    icerigiHazirla(bag);
     pencere.querySelector(".pencere-kapat").focus();
     document.title = belge.title;
   } catch {
@@ -240,6 +247,14 @@ const pencereyiAc = async (sayfa, ad, disari) => {
     goster([], yap("div", { className: "bag-metin" }, yap("p", { textContent: "Bağlantı bilgisi yüklenemedi. İnternet bağlantınızı kontrol edin ya da sayfayı doğrudan açın." }), yap("p", {}, a)));
   }
 };
+// Başka sitede gösterilemeyen sayfa, portal arkada açık kalacak şekilde ayrı bir pencerede açılır
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("a.bag-git");
+  if (!a || dokunmatik || innerWidth < 900 || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const g = outerWidth || screen.availWidth, y = outerHeight || screen.availHeight, w = Math.round(g * .9), h = Math.round(y * .88);
+  open(a.href, "_blank", `popup,noopener,width=${w},height=${h},left=${Math.round(screenX + (g - w) / 2)},top=${Math.round(screenY + (y - h) / 2)}`);
+});
 document.addEventListener("click", (e) => {
   const a = e.target.closest?.("a[data-pencere]");
   if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !window.HTMLDialogElement) return;

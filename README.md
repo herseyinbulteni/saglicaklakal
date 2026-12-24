@@ -43,7 +43,13 @@ Dosyayı bir PR ile ekleyin. PR denetimi geçince kendiliğinden birleşir ve si
 
 ## Dış bağlantılar
 
-Dış bağlantılar site içindeki bir pencerede açılır, her birinin `/baglanti/...` altında paylaşılabilir bir adresi olur. Bu liste veri dosyalarından ve haberlerden kendiliğinden üretilir (`lib/baglantilar.js`). Yeni bağlantı ekledikten sonra `npm run cerceve` çalıştırın: hangi sitelerin pencerede açılmaya izin verdiğini ölçüp `src/_data/cerceve.json` dosyasına yazar, açılmayan bağlantıları da listeler. Listede olmayan bağlantılar için pencerede kısa bilgi ve siteye giden düğme çıkar.
+Dış bağlantılar site içindeki bir pencerede açılır, her birinin `/baglanti/...` altında paylaşılabilir bir adresi olur. Bu liste veri dosyalarından ve haberlerden kendiliğinden üretilir (`lib/baglantilar.js`). Yeni bağlantı ekledikten sonra `npm run cerceve` çalıştırın: hangi sitelerin pencerede açılmaya izin verdiğini ölçüp `src/_data/cerceve.json` dosyasına yazar, açılmayan bağlantıları da listeler.
+
+Pencerede ne görüneceği `gosterim` işlevinde belirlenir:
+
+- **İzin veren siteler, YouTube, Instagram, Apple Podcasts:** sayfa ya da servisin kendi gömme görünümü.
+- **Bilimsel makaleler (doi.org, PubMed) ve Bluesky:** `src/assets/okuyucu.js` gösterir. Açık erişimli makalelerin tam metni `src/makale/` içindeki kopyadan, diğerlerinin özeti Europe PMC'den, gönderiler Bluesky'dan gelir. Kayıtlar ve metinler `npm run cerceve` ile alınır. Siteye reklam gibi ticari bir unsur eklenirse CC BY-NC lisanslı metinler kaldırılmalıdır.
+- **Gösterime izin vermeyen siteler (X, LinkedIn, resmî sitelerin çoğu):** o kaynağa dayanan yazımız ya da aynı konudaki haberler ve sayfayı ayrı pencerede açan düğme.
 
 ## Diğer bölümler
 
