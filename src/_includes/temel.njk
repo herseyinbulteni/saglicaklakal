@@ -65,9 +65,14 @@
   </div>
   <div class="alt-yasal">
     <p><strong>Bu sitedeki metinler ve çizimler yapay zekâ ile üretilir.</strong> Hata içerebilir, önemli bilgileri kaynağından doğrulayın. İçerik bilgilendirme amaçlıdır, tıbbi, hukuki ya da yatırım tavsiyesi değildir.</p>
-    <ul><li><a href="/yapay-zeka-beyani/">Yapay zekâ beyanı</a></li><li><a href="/yasal-uyari/">Yasal uyarı</a></li><li><a href="/gizlilik/">Gizlilik ve çerezler</a></li></ul>
+    <ul><li><a href="/yapay-zeka-beyani/">Yapay zekâ beyanı</a></li><li><a href="/yasal-uyari/">Yasal uyarı</a></li><li><a href="/gizlilik/">Gizlilik ve çerezler</a></li>{% if site.analitik %}<li><button type="button" data-onay-ac>Çerez tercihleri</button></li>{% endif %}</ul>
   </div>
 </footer>
-<script src="{{ '/assets/portal.js' | surum }}" defer></script>
+{% if site.analitik %}<section class="onay" data-analitik="{{ site.analitik }}" aria-label="Çerez tercihi" tabindex="-1" hidden>
+  <p>Hangi yazıların okunduğunu görmek için Google Analytics çerezlerini kullanmak istiyoruz. Kabul etmezseniz bu çerezler kullanılmaz, site aynı şekilde çalışır. <a href="/gizlilik/#cerezler">Ayrıntılar</a></p>
+  <div><button type="button" data-secim="ret">Reddet</button><button type="button" data-secim="kabul">Kabul et</button></div>
+</section>
+<script src="{{ '/assets/onay.js' | surum }}" defer></script>
+{% endif %}<script src="{{ '/assets/portal.js' | surum }}" defer></script>
 </body>
 </html>
