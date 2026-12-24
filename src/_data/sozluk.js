@@ -48,6 +48,7 @@ const terimler = [
   ["Randomize kontrollü çalışma", Y, "Katılımcıların kurayla gruplara ayrıldığı araştırma. Bir yöntemin gerçekten işe yarayıp yaramadığını anlamanın en güçlü yollarından biridir."],
   ["Rehabilitasyon robotu", R, "İnme ya da yaralanma sonrası hareketleri tekrar tekrar çalıştırmaya yardım eden robot."],
   ["Robot yardımlı cerrahi", R, "Cerrahın bir konsoldan ya da doğrudan robot kollarını yönettiği ameliyat. Robot kendi başına ameliyat yapmaz."],
+  ["Robotik bronkoskopi", R, "İnce bir kameranın robotla yönlendirilerek akciğerin dış bölgelerine ulaştırılması. Şüpheli lekelerden parça almak için kullanılır."],
   ["SaMD", D, "Tıbbi cihaz olarak yazılım. Kendi başına tanı ya da tedavi amacı taşıyan yazılımlar bu sınıfa girer."],
   ["Serbestlik derecesi", R, "Bir robot kolunun bağımsız olarak yapabildiği hareketlerin sayısı."],
   ["SpO2", G, "Kandaki oksijen doygunluğunun parmak ya da bilekten ışıkla yapılan tahmini."],
