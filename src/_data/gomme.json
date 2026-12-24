@@ -113,6 +113,12 @@
   "kaynak": "MED",
   "no": "43008214"
  },
+ "https://doi.org/10.1111/os.70491": {
+  "kaynak": "MED",
+  "no": "43230536",
+  "pmc": "PMC13897135",
+  "lisans": "CC BY-NC-ND"
+ },
  "https://doi.org/10.1136/bmjopen-2025-112695": {
   "kaynak": "MED",
   "no": "41980854",
@@ -175,9 +181,25 @@
   "kaynak": "MED",
   "no": "43112877"
  },
+ "https://pubmed.ncbi.nlm.nih.gov/43209077/": {
+  "kaynak": "MED",
+  "no": "43209077"
+ },
+ "https://pubmed.ncbi.nlm.nih.gov/43211741/": {
+  "kaynak": "MED",
+  "no": "43211741"
+ },
  "https://pubmed.ncbi.nlm.nih.gov/43221747/": {
   "kaynak": "MED",
   "no": "43221747"
+ },
+ "https://pubmed.ncbi.nlm.nih.gov/43223651/": {
+  "kaynak": "MED",
+  "no": "43223651"
+ },
+ "https://pubmed.ncbi.nlm.nih.gov/43228893/": {
+  "kaynak": "MED",
+  "no": "43228893"
  },
  "https://www.youtube.com/@EricTopolSRTI": {
   "kanal": "UCchFl-hJ98OejRXz2cYKMrQ"
