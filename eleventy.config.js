@@ -23,6 +23,9 @@ export default function (cfg) {
   cfg.addShortcode("kapak", (h) => kapak(h.data.cizim, h.data.kategori, h.fileSlug));
   cfg.addFilter("kategori", (slug) => kategoriler.find((k) => k.slug === slug));
   cfg.addFilter("konuda", (liste, slug, n) => liste.filter((x) => x.konular?.includes(slug)).slice(0, n));
+  // Kısa listelerde yetkililer başta durur ama uzmanlara da yer kalır
+  cfg.addFilter("resmi", (liste, evet) => liste.filter((x) => !!x.resmi === evet));
+  cfg.addFilter("kisiSec", (liste, n, yetkili) => [...liste.filter((x) => x.resmi).slice(0, yetkili), ...liste.filter((x) => !x.resmi)].slice(0, n));
   cfg.addFilter("terimde", (liste, slug) => liste.filter((x) => x.konu === slug));
   cfg.addFilter("grupla", (liste, alan) => {
     const g = new Map();

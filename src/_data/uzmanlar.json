@@ -1,5 +1,212 @@
 [
  {
+  "ad": "Kemal Memişoğlu",
+  "unvan": "T.C. Sağlık Bakanı",
+  "ulke": "Türkiye",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik",
+   "robotik",
+   "yapay-zeka",
+   "giyilebilir"
+  ],
+  "neden": "Genel cerrahi profesörü, Temmuz 2024’ten beri Sağlık Bakanı. Sağlık politikası, yerli teknoloji ve dijital hizmet duyuruları ilk elden izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.saglik.gov.tr/TR-11442/saglik-bakanimiz.html"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/drmemisoglu"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/kemalmemisoglu53/"
+   },
+   {
+    "tur": "Facebook",
+    "url": "https://www.facebook.com/p/Prof-Dr-Kemal-Memi%C5%9Fo%C4%9Flu-100045944586917/"
+   }
+  ],
+  "resmi": true
+ },
+ {
+  "ad": "Şuayıp Birinci",
+  "unvan": "T.C. Sağlık Bakan Yardımcısı",
+  "ulke": "Türkiye",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik",
+   "yapay-zeka"
+  ],
+  "neden": "Bakanlığın sağlıkta dijital dönüşüm çalışmalarını yürütüyor. Kamunun dijital sağlık projelerine ilişkin duyurular ilk elden izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.saglik.gov.tr/TR-44859/doc-dr-suayip-birinci.html"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/suayipbirinci"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://tr.linkedin.com/in/drsuayipbirinci"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/drsuayip/"
+   }
+  ],
+  "resmi": true
+ },
+ {
+  "ad": "Ümit Kervan",
+  "unvan": "Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB) Başkanı",
+  "ulke": "Türkiye",
+  "konular": [
+   "robotik"
+  ],
+  "neden": "Sağlıkta yerli Ar-Ge projelerini destekleyen kurumu yönetiyor. Proje çağrıları ve yerli cihaz çalışmaları kurumun sayfalarında duyuruluyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.tuseb.gov.tr/kurumsal/tuseb-baskani/ozgecmis"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/umitkervan"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/umit-kervan-b707a67b/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/profdrumitkervan"
+   }
+  ],
+  "resmi": true
+ },
+ {
+  "ad": "Hüseyin Çelik",
+  "unvan": "Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) Başkanı",
+  "ulke": "Türkiye",
+  "konular": [
+   "giyilebilir",
+   "robotik"
+  ],
+  "neden": "Türkiye’de tıbbi cihazları denetleyen kurumu Temmuz 2026’dan beri yönetiyor. Cihaz duyuruları ve güvenlik uyarıları kurumun sayfalarında yayımlanıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.titck.gov.tr/kurumsal/baskanimiz"
+   },
+   {
+    "tur": "X (kurum)",
+    "url": "https://x.com/titckgovtr"
+   },
+   {
+    "tur": "Instagram (kurum)",
+    "url": "https://www.instagram.com/titckgovtr/"
+   }
+  ],
+  "resmi": true
+ },
+ {
+  "ad": "Özgür Sezer",
+  "unvan": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürü",
+  "ulke": "Türkiye",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik"
+  ],
+  "neden": "e-Nabız ve MHRS gibi ulusal sistemlerin bağlı olduğu genel müdürlüğü yönetiyor. Yeni özellikler ve veri standartları burada duyuruluyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://sbsgm.saglik.gov.tr/TR-1280/genel-mudurumuz.html"
+   },
+   {
+    "tur": "LinkedIn (kurum)",
+    "url": "https://www.linkedin.com/company/sbsgm/"
+   },
+   {
+    "tur": "Instagram (kurum)",
+    "url": "https://www.instagram.com/saglikbilgisistemlerigm/"
+   }
+  ],
+  "resmi": true
+ },
+ {
+  "ad": "Hakkı Muammer Karakaş",
+  "unvan": "Türkiye Sağlık Veri Araştırmaları ve Yapay Zekâ Uygulamaları Enstitüsü (TÜYZE) Başkanı",
+  "ulke": "Türkiye",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "neden": "Sağlık verisi ve yapay zekâ alanında kamu Ar-Ge’si yürüten enstitüyü yönetiyor. Enstitü sayfasında projeler, raporlar ve etkinlikler duyuruluyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://tuyze.tuseb.gov.tr/kurumsal/ekibimiz"
+   },
+   {
+    "tur": "Merkez sitesi",
+    "url": "https://tuyze.tuseb.gov.tr/"
+   }
+  ],
+  "resmi": true
+ },
+ {
+  "ad": "Faruk Bilir",
+  "unvan": "Kişisel Verileri Koruma Kurumu (KVKK) Başkanı",
+  "ulke": "Türkiye",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "neden": "Sağlık verisi dahil kişisel verilerin korunmasını denetleyen kurumu yönetiyor. Kurul kararları ve yapay zekâ uyarıları kurumun sayfalarında yer alıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.kvkk.gov.tr/Icerik/1015/kurum-baskani"
+   },
+   {
+    "tur": "X (kurum)",
+    "url": "https://x.com/KVKKurumu"
+   },
+   {
+    "tur": "LinkedIn (kurum)",
+    "url": "https://www.linkedin.com/company/kvkkurumu/"
+   }
+  ],
+  "resmi": true
+ },
+ {
+  "ad": "Alain Labrique",
+  "unvan": "Dünya Sağlık Örgütü Veri, Dijital Sağlık, Analitik ve Yapay Zekâ Bölümü direktörü",
+  "ulke": "İsviçre",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik",
+   "yapay-zeka"
+  ],
+  "neden": "DSÖ’nün dijital sağlık ve yapay zekâ çalışmalarını yönetiyor. Ülkelere yönelik rehber, strateji ve toplantı duyurularını paylaşıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.who.int/teams/digital-health-and-innovation"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/alain-labrique-a678a7/"
+   }
+  ],
+  "resmi": true
+ },
+ {
   "ad": "Canan Dağdeviren",
   "unvan": "MIT Media Lab doçenti, Conformable Decoders grubunun yöneticisi",
   "ulke": "ABD",
@@ -93,34 +300,6 @@
    {
     "tur": "Kurum sayfası",
     "url": "https://healthyml.org/marzyeh/"
-   }
-  ]
- },
- {
-  "ad": "Şuayıp Birinci",
-  "unvan": "T.C. Sağlık Bakan Yardımcısı",
-  "ulke": "Türkiye",
-  "konular": [
-   "dijital-saglik",
-   "telesaglik"
-  ],
-  "neden": "Bakanlığın sağlıkta dijital dönüşüm çalışmalarını yürütüyor. Kamunun dijital sağlık projelerine ilişkin duyurular ilk elden izlenebilir.",
-  "baglantilar": [
-   {
-    "tur": "Kurum sayfası",
-    "url": "https://www.saglik.gov.tr/EN-44974/assoc-prof-suayip-birinci.html"
-   },
-   {
-    "tur": "X",
-    "url": "https://x.com/suayipbirinci"
-   },
-   {
-    "tur": "LinkedIn",
-    "url": "https://tr.linkedin.com/in/drsuayipbirinci"
-   },
-   {
-    "tur": "Instagram",
-    "url": "https://www.instagram.com/drsuayip/"
    }
   ]
  },
@@ -292,26 +471,6 @@
    {
     "tur": "Instagram (laboratuvar)",
     "url": "https://www.instagram.com/roborehab"
-   }
-  ]
- },
- {
-  "ad": "Hakkı Muammer Karakaş",
-  "unvan": "Türkiye Sağlık Veri Araştırmaları ve Yapay Zekâ Uygulamaları Enstitüsü (TÜYZE) Başkanı",
-  "ulke": "Türkiye",
-  "konular": [
-   "yapay-zeka",
-   "dijital-saglik"
-  ],
-  "neden": "Sağlık verisi ve yapay zekâ alanında kamu Ar-Ge’si yürüten enstitüyü yönetiyor. Enstitü sayfasında projeler, raporlar ve etkinlikler duyuruluyor.",
-  "baglantilar": [
-   {
-    "tur": "Kurum sayfası",
-    "url": "https://tuyze.tuseb.gov.tr/kurumsal/ekibimiz"
-   },
-   {
-    "tur": "Merkez sitesi",
-    "url": "https://tuyze.tuseb.gov.tr/"
    }
   ]
  },
@@ -690,27 +849,6 @@
    {
     "tur": "LinkedIn (merkez)",
     "url": "https://www.linkedin.com/company/stanford-center-for-digital-health/"
-   }
-  ]
- },
- {
-  "ad": "Alain Labrique",
-  "unvan": "Dünya Sağlık Örgütü Veri, Dijital Sağlık, Analitik ve Yapay Zekâ Bölümü direktörü",
-  "ulke": "İsviçre",
-  "konular": [
-   "dijital-saglik",
-   "telesaglik",
-   "yapay-zeka"
-  ],
-  "neden": "DSÖ’nün dijital sağlık ve yapay zekâ çalışmalarını yönetiyor. Ülkelere yönelik rehber, strateji ve toplantı duyurularını paylaşıyor.",
-  "baglantilar": [
-   {
-    "tur": "Kurum sayfası",
-    "url": "https://www.who.int/teams/digital-health-and-innovation"
-   },
-   {
-    "tur": "LinkedIn",
-    "url": "https://www.linkedin.com/in/alain-labrique-a678a7/"
    }
   ]
  }

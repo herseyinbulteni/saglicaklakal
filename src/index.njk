@@ -66,7 +66,7 @@ layout: temel.njk
   {% if uzmanlar.length %}
   <section>
     <div class="bolum-bas"><h2>Kimi takip etmeli?</h2><a href="/uzmanlar/">{{ uzmanlar.length }} kişinin tamamı</a></div>
-    <ul class="kisi-mini">{% for u in uzmanlar | ilk(10) %}<li style="--k:{{ (u.konular[0] | kategori).renk }};--a:{{ (u.konular[0] | kategori).acik }}"><span class="rozet" aria-hidden="true">{{ u.ad | basharf }}</span><div><a href="/uzmanlar/#{{ u.ad | adres }}">{{ u.ad }}</a><span>{{ u.unvan }}</span></div></li>{% endfor %}</ul>
+    <ul class="kisi-mini">{% for u in uzmanlar | kisiSec(10, 4) %}<li style="--k:{{ (u.konular[0] | kategori).renk }};--a:{{ (u.konular[0] | kategori).acik }}"><span class="rozet" aria-hidden="true">{{ u.ad | basharf }}</span><div><a href="/uzmanlar/#{{ u.ad | adres }}">{{ u.ad }}</a><span>{{ u.unvan }}</span></div></li>{% endfor %}</ul>
   </section>
   {% endif %}
   {% if etkinlikler.length %}

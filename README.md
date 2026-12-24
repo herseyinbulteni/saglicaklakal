@@ -43,6 +43,8 @@ Listeler `src/_data/` klasöründe durur. Yeni kayıt eklemek için dosyadaki bi
 | `etki.json` | Yapay zekânın sağlığa etkisi |
 | `sozluk.js` | Sözlük |
 
+`uzmanlar.json` içindeki sıra sitede de geçerlidir. `"resmi": true` olan kişiler, resmî kurum yetkilileri başlığı altında en üstte yer alır; görev değişikliklerinde bu kayıtları güncelleyin.
+
 Sosyal medya hesabı eklerken adresi kişinin ya da kurumun kendi sitesinden alın.
 
 ## Bilgisayarda çalıştırmak

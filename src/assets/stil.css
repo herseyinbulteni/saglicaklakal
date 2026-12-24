@@ -147,6 +147,7 @@ svg{display:block}.cizim{width:100%;height:100%}[hidden]{display:none!important}
 .satirlar.cift{display:grid;grid-template-columns:1fr 1fr;gap:0 calc(1.5*var(--ara))}
 .cift .satir{grid-template-columns:7.5rem minmax(0,1fr)}.cift .satir h3{font-size:1.125rem}.cift .satir p:not(.kunye){font-size:.9688rem}
 .bolum>.satirlar.cift{margin-top:1.5rem}.satirlar.cift>li:first-child,.bolum-bas+.satirlar.cift>li:nth-child(2){border-top:1px solid var(--cizgi)}
+.sayfa-govde>section>.kisiler{margin-top:1.4rem}
 .kisiler{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem calc(1.25*var(--ara))}
 .kisi{display:flex;gap:.95rem}
 .kisi h3{font-size:1.1875rem}.kisi .unvan{font:500 .9375rem/1.4 var(--ui);color:var(--ikincil);margin:.15rem 0 .45rem}

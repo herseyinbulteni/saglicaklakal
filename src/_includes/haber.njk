@@ -24,7 +24,7 @@ layout: temel.njk
   </div>
 </article>
 <aside class="yan" aria-label="{{ k.ad }} konusunda daha fazlası">
-  {% set kisiler = uzmanlar | konuda(kategori, 4) %}{% if kisiler.length %}
+  {% set kisiler = uzmanlar | konuda(kategori) | kisiSec(5, 2) %}{% if kisiler.length %}
   <section><h2>Bu konuda kimi takip etmeli?</h2><ul class="duz">{% for u in kisiler %}<li><a href="/uzmanlar/#{{ u.ad | adres }}">{{ u.ad }}</a><span>{{ u.unvan }}</span></li>{% endfor %}</ul></section>{% endif %}
   {% set oku = yayinlar | konuda(kategori, 4) %}{% if oku.length %}
   <section><h2>Oku, dinle, öğren</h2><ul class="duz">{% for x in oku %}<li><a href="{{ x.url }}" rel="noopener">{{ x.ad }}</a><span>{{ x.grup }}, {{ x.dil }}</span></li>{% endfor %}</ul></section>{% endif %}

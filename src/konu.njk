@@ -9,7 +9,7 @@ eleventyComputed:
 {% from "parca.njk" import kart, satir, kisi, kaynak, etkinlik %}
 {% set liste = collections.haberler | kategoride(k.slug) %}
 {% set yazilar = liste | guncel %}{% set rehberler = liste | rehber %}
-{% set kisiler = uzmanlar | konuda(k.slug, 6) %}{% set oku = yayinlar | konuda(k.slug, 8) %}{% set yerler = kurumlar | konuda(k.slug, 8) %}{% set gunler = etkinlikler | konuda(k.slug, 6) %}
+{% set kisiler = uzmanlar | konuda(k.slug) | kisiSec(9, 3) %}{% set oku = yayinlar | konuda(k.slug, 8) %}{% set yerler = kurumlar | konuda(k.slug, 8) %}{% set gunler = etkinlikler | konuda(k.slug, 6) %}
 <header class="sayfa-bas" style="--k:{{ k.renk }}"><h1>{{ k.ad }}</h1><p>{{ k.aciklama }}</p>
 <ul class="sayfa-ici"><li><a href="#haberler">Haberler</a></li>{% if rehberler.length %}<li><a href="#rehberler">Rehberler</a></li>{% endif %}{% if kisiler.length %}<li><a href="#kisiler">Kimi takip etmeli</a></li>{% endif %}{% if oku.length %}<li><a href="#oku">Oku, dinle, öğren</a></li>{% endif %}{% if yerler.length %}<li><a href="#kurumlar">Kurumlar</a></li>{% endif %}{% if gunler.length %}<li><a href="#etkinlikler">Etkinlikler</a></li>{% endif %}<li><a href="#terimler">Terimler</a></li></ul></header>
 <section class="bolum" id="haberler"><div class="bolum-bas"><h2>Haberler</h2></div><div class="dortlu">{% for h in yazilar | ilk(4) %}{{ kart(h, k) }}{% endfor %}</div>
