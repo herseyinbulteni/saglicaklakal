@@ -211,6 +211,9 @@ svg{display:block}.cizim{width:100%;height:100%}[hidden]{display:none!important}
 .alt-ic{display:grid;grid-template-columns:minmax(0,5fr) repeat(3,minmax(0,2.3fr));gap:2.25rem var(--ara)}
 .alt .logo{font-size:1.75rem;display:inline-block}.alt .g svg{color:#cc7d92}
 .alt p{margin-top:.9rem;max-width:27rem;font-size:.9688rem}
+.alt-yasal{margin-top:2.25rem;border-top:1px solid #5f5563;padding-top:1.25rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem var(--ara)}
+.alt-yasal p{margin:0;max-width:46rem;flex:1 1 24rem}.alt-yasal ul{display:flex;flex-wrap:wrap;gap:0 1.4rem;align-content:flex-start}
+.metin>p.beyan{margin-top:.6rem;font:500 .9688rem/1.5 var(--ui);color:var(--ikincil)}
 .alt h2{font:700 1rem var(--ui);margin-bottom:.4rem}
 .alt li a{display:block;padding:.28rem 0;font:500 1rem var(--ui);text-decoration:none}.alt li a:hover{text-decoration:underline}
 

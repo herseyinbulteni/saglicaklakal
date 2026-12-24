@@ -20,10 +20,14 @@ Sağlıcakla Kal, sağlık teknolojilerini Türkçe izlemek isteyenler için bir
 - **Bilinmeyeni de yazarız.** Bir duyurunun yanıtsız bıraktığı soruları ayrıca belirtiriz.
 - **Hedef ile sonucu ayırırız.** Planlanan bir özellik ile kullanımda olan bir özelliği aynı cümlede eritmeyiz.
 
+## Yapay zekâ kullanımı
+
+Sitedeki metinler ve çizimler yapay zekâ ile üretilir, haberler site yöneticisinin onayıyla yayımlanır. Ayrıntılar [yapay zekâ beyanında](/yapay-zeka-beyani/).
+
 ## Düzeltme ve öneri
 
 Bir hata görürseniz ya da listelerdeki bilginizin değişmesini isterseniz [GitHub üzerinden bildirin](https://github.com/herseyinbulteni/saglicaklakal/issues).
 
 ## Sağlık uyarısı
 
-Buradaki yazılar bilgilendirme amaçlıdır. Tanı, tedavi ve ilaç kararları için hekiminize danışın. Acil durumda 112’yi arayın.
+Buradaki yazılar bilgilendirme amaçlıdır. Tanı, tedavi ve ilaç kararları için hekiminize danışın. Acil durumda 112’yi arayın. Kullanım koşulları için [yasal uyarıya](/yasal-uyari/), kişisel veriler için [gizlilik metnine](/gizlilik/) bakabilirsiniz.
