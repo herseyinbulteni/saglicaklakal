@@ -18,5 +18,5 @@ permalink: /girisimcilik/
 {% endfor %}
 <section data-grup id="etkinlikler"><h2>Girişimciler için etkinlikler</h2><ul class="etkinlikler">{% for e in bulusmalar %}{{ etkinlik(e) }}{% endfor %}</ul></section>
 {% if g.raporlar.length %}<section id="raporlar"><h2>Pazarı izlemek için raporlar</h2><ul class="kaynaklar">{% for x in g.raporlar %}<li class="kaynak"><h3><a href="{{ x.url }}" rel="noopener">{{ x.ad }}</a></h3><p>{{ x.aciklama }}</p><p class="not">{{ x.kaynak }}, {{ x.tarih | ayYil }}</p></li>{% endfor %}</ul></section>{% endif %}
-<p class="aciklama">Bu sayfa bilgilendirme içindir, yatırım tavsiyesi değildir. Bir girişimin burada yer alması ürününün önerildiği ya da onaylı olduğu anlamına gelmez. Başvuru koşulları değişebilir, programın kendi sayfasından kontrol edin. Eksik ya da yanlış bir bilgi görürseniz <a href="https://github.com/herseyinbulteni/saglicaklakal/issues">bize bildirin</a>.</p>
+<p class="aciklama">Bu sayfa bilgilendirme içindir, yatırım tavsiyesi değildir. Bir girişimin burada yer alması ürününün önerildiği ya da onaylı olduğu anlamına gelmez. Başvuru koşulları değişebilir, programın kendi sayfasından kontrol edin. Eksik ya da yanlış bir bilgi görürseniz <a href="/iletisim/">bize bildirin</a>.</p>
 </div>
