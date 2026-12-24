@@ -1,0 +1,13 @@
+---
+layout: temel.njk
+title: Oku, dinle, izle, öğren
+ozet: Podcast, bülten, YouTube kanalı, dergi, ücretsiz kurs, açık veri ve kitap önerileri.
+permalink: /kaynaklar/
+---
+{% from "parca.njk" import kaynak, suzgec %}
+{% set gruplar = yayinlar | grupla("grup") %}
+<header class="sayfa-bas"><h1>Oku, dinle, izle, öğren</h1><p>Podcast, bülten, YouTube kanalı, dergi, ücretsiz kurs, açık veri ve kitap önerileri.</p><ul class="sayfa-ici">{% for g in gruplar %}<li><a href="#{{ g.ad | adres }}">{{ g.ad }}</a></li>{% endfor %}</ul></header>
+<div class="sayfa-govde">
+{{ suzgec(kategoriler, "Ad ya da açıklamada ara") }}
+{% for g in gruplar %}<section data-grup id="{{ g.ad | adres }}"><h2>{{ g.ad }}</h2><ul class="kaynaklar">{% for x in g.ogeler %}{{ kaynak(x) }}{% endfor %}</ul></section>{% endfor %}
+</div>

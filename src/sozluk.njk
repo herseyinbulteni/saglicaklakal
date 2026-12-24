@@ -1,0 +1,13 @@
+---
+layout: temel.njk
+title: Sözlük
+ozet: Sağlık teknolojisi haberlerinde sık geçen terimler, kısa ve sade açıklamalarla.
+permalink: /sozluk/
+---
+{% from "parca.njk" import suzgec %}
+{% set harfler = sozluk | grupla("harf") %}
+<header class="sayfa-bas"><h1>Sözlük</h1><p>{{ ozet }}</p><ul class="sayfa-ici">{% for g in harfler %}<li><a href="#harf-{{ g.ad | adres }}{{ loop.index }}">{{ g.ad }}</a></li>{% endfor %}</ul></header>
+<div class="sayfa-govde">
+{{ suzgec(kategoriler, "Terim ara") }}
+{% for g in harfler %}<section data-grup class="harf" id="harf-{{ g.ad | adres }}{{ loop.index }}"><h2>{{ g.ad }}</h2><dl>{% for t in g.ogeler %}<div data-ogeler id="{{ t.adres }}" data-konu="{{ t.konu }}" data-ara="{{ t.ad }} {{ t.tanim }}"><dt>{{ t.ad }}</dt><dd>{{ t.tanim }}</dd></div>{% endfor %}</dl></section>{% endfor %}
+</div>

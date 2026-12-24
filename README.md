@@ -22,12 +22,28 @@ Haberin metni.
 Devamı.
 ```
 
-- `kategori`: `dijital-saglik`, `giyilebilir`, `robotik`, `yapay-zeka`, `telesaglik`. Listesi `src/_data/kategoriler.js` içinde.
+- `kategori`: `dijital-saglik`, `giyilebilir`, `robotik`, `yapay-zeka`, `telesaglik`.
 - `manset: true`: haberi ana sayfanın en üstüne koyar. Eski manşetten bu satırı silin.
-- `tur: Rehber`: haber değil, kalıcı bir açıklama yazısı olduğunu gösterir.
-- `cizim`: `lib/kapak.js` içindeki hazır çizimlerden biri. Yazılmazsa habere özgü bir çizim otomatik üretilir.
+- `bilim: true`: haberi "Bilimsel gelişmeler" bölümüne de ekler.
+- `tur: Rehber`: haber değil, kalıcı bir rehber yazısı olduğunu gösterir.
+- `cizim`: `lib/kapak.js` içindeki hazır çizimlerden biri. Yazılmazsa çizim otomatik üretilir.
 
 Dosya `main` dalına eklenince site birkaç dakika içinde kendiliğinden güncellenir. GitHub'ın web arayüzünden **Add file** ile de eklenebilir.
+
+## Diğer bölümler
+
+Listeler `src/_data/` klasöründe durur. Yeni kayıt eklemek için dosyadaki bir kaydı kopyalayıp değiştirin.
+
+| Dosya | Bölüm |
+|---|---|
+| `uzmanlar.json` | Kimi takip etmeli? |
+| `kurumlar.json` | Kurumlar ve resmî hizmetler |
+| `yayinlar.json` | Podcast, bülten, dergi, kurs, kitap |
+| `etkinlikler.json` | Takvim (tarihi geçenler kendiliğinden gizlenir) |
+| `etki.json` | Yapay zekânın sağlığa etkisi |
+| `sozluk.js` | Sözlük |
+
+Sosyal medya hesabı eklerken adresi kişinin ya da kurumun kendi sitesinden alın.
 
 ## Bilgisayarda çalıştırmak
 

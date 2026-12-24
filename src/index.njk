@@ -1,41 +1,84 @@
 ---
 layout: temel.njk
 ---
-{% from "kart.njk" import kart %}
-{% set m = collections.haberler | oneCikan %}
-{% set kalan = collections.haberler | haric(m.url) %}
-<h1 class="gizli">Sağlıcakla Kal: sağlık teknolojilerinden haberler</h1>
-<article class="manset {{ m | yaziRengi }}" style="background:{{ m | zemin }}">
-  <div class="manset-yazi">
-    <h2><a href="{{ m.url }}">{{ m.data.title }}</a></h2>
-    <p>{{ m.data.ozet }}</p>
-  </div>
-  <div class="manset-gorsel">{% kapak m %}</div>
-</article>
-
-<section class="ikili" aria-label="Öne çıkanlar">
-{% for h in kalan | ilk(2) %}{{ kart(h, h.data.kategori | kategori, "buyuk") }}{% endfor %}
-</section>
-
-<section class="uclu ana" aria-label="Son haberler">
-{% for h in kalan | atla(2) | ilk(3) %}{{ kart(h, h.data.kategori | kategori) }}{% endfor %}
-</section>
-
-<div class="son">
-  <section>
-    <h2>Gözden kaçmasın</h2>
-    <ul class="satirlar">
-    {% for h in kalan | atla(5) | ilk(8) %}
-      <li><a href="{{ h.url }}"><span class="minik">{% kapak h %}</span><span><strong>{{ h.data.title }}</strong><span>{{ h.data.ozet }}</span></span></a></li>
+{% from "parca.njk" import kart, kunye, etkinlik %}
+{% set guncel = collections.haberler | guncel %}
+{% set m = guncel | oneCikan %}
+{% set bilimsel = guncel | bilim | adsiz([m.url]) | ilk(6) %}
+{% set bilimUrl = bilimsel | adresler %}
+{% set bilimTum = guncel | bilim | adresler %}
+{% set haber = guncel | adsiz([m.url]) | adsiz(bilimTum) %}
+{% set kalan = guncel | bilim | adsiz([m.url]) | adsiz(bilimUrl) %}
+<h1 class="gizli">Sağlıcakla Kal: sağlık teknolojileri portalı</h1>
+<div class="giris">
+  <section class="g-manset" aria-label="Öne çıkanlar">
+    <article class="manset">
+      {{ kunye(m, m.data.kategori | kategori) }}
+      <h2><a href="{{ m.url }}">{{ m.data.title }}</a></h2>
+      <p>{{ m.data.ozet }}</p>
+    </article>
+    <div class="altlar">
+    {% for h in haber | ilk(2) %}
+      <article class="altlik"><a class="minik" href="{{ h.url }}" tabindex="-1" aria-hidden="true">{% kapak h %}</a><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</article>
     {% endfor %}
-    </ul>
+    </div>
   </section>
-  <section class="konular">
-    <h2>Konular</h2>
-    <ul>
-    {% for k in kategoriler %}
-      <li><a href="/konu/{{ k.slug }}/"><svg viewBox="0 0 100 50" aria-hidden="true"><path d="M12 4A38 38 0 0 0 88 4" fill="none" stroke="{{ k.renk }}" stroke-width="22"/></svg>{{ k.ad }}</a></li>
+  <section class="g-liste">
+    <div class="bolum-bas"><h2>Son haberler</h2><a href="/haberler/">Tümü</a></div>
+    <ul>{% for h in haber | atla(2) | ilk(6) %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul>
+  </section>
+  <section class="g-liste">
+    <div class="bolum-bas"><h2>Bilimsel gelişmeler</h2><a href="/bilim/">Tümü</a></div>
+    <ul>{% for h in bilimsel %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul>
+  </section>
+</div>
+
+<section class="bolum">
+  <div class="dortlu">{% for h in kalan | ilk(4) %}{{ kart(h, h.data.kategori | kategori) }}{% endfor %}</div>
+</section>
+
+{% if etki.length %}
+<section class="etki-bant">
+  <div class="bolum-bas"><h2>Yapay zekâ sağlığı nasıl etkiliyor?</h2><a href="/yapay-zeka-ve-saglik/">{{ etki.length }} araştırmanın tamamı</a></div>
+  <div class="iki-yuz">
+    {% for y in [["olumlu", "Olumlu bulgular"], ["olumsuz", "Olumsuz bulgular"]] %}
+    <div class="{{ y[0] }}"><h3>{{ y[1] }}</h3><ul>{% for e in etki | yonde(y[0], 3) %}<li><a href="/yapay-zeka-ve-saglik/#{{ e.baslik | adres }}">{{ e.baslik }}</a><span>{{ e.calisma }}</span></li>{% endfor %}</ul></div>
     {% endfor %}
-    </ul>
+  </div>
+</section>
+{% endif %}
+
+<section class="bolum">
+  <div class="bolum-bas"><h2>Konulara göre</h2></div>
+  <div class="besli">
+  {% for k in kategoriler %}
+    <div style="--k:{{ k.renk }}"><h3><a href="/konu/{{ k.slug }}/">{{ k.ad }}</a></h3><ul>{% for h in collections.haberler | kategoride(k.slug) | adsiz([m.url]) | ilk(4) %}<li><a href="{{ h.url }}">{{ h.data.title }}</a></li>{% endfor %}</ul></div>
+  {% endfor %}
+  </div>
+</section>
+
+<div class="bolum ikiye">
+  {% if uzmanlar.length %}
+  <section>
+    <div class="bolum-bas"><h2>Kimi takip etmeli?</h2><a href="/uzmanlar/">{{ uzmanlar.length }} kişinin tamamı</a></div>
+    <ul class="kisi-mini">{% for u in uzmanlar | ilk(10) %}<li style="--k:{{ (u.konular[0] | kategori).renk }};--a:{{ (u.konular[0] | kategori).acik }}"><span class="rozet" aria-hidden="true">{{ u.ad | basharf }}</span><div><a href="/uzmanlar/#{{ u.ad | adres }}">{{ u.ad }}</a><span>{{ u.unvan }}</span></div></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% if etkinlikler.length %}
+  <section>
+    <div class="bolum-bas"><h2>Yaklaşan etkinlikler</h2><a href="/takvim/">Takvim</a></div>
+    <ul class="etkinlikler" data-en-cok="4">{% for e in etkinlikler | ilk(9) %}{{ etkinlik(e) }}{% endfor %}</ul>
+  </section>
+  {% endif %}
+</div>
+
+<div class="bolum ikiye">
+  <section>
+    <div class="bolum-bas"><h2>Rehberler</h2><a href="/rehberler/">Tümü</a></div>
+    <ul class="rehber-mini">{% for h in collections.haberler | rehber | ilk(5) %}<li><a href="{{ h.url }}">{{ h.data.title }}</a><p>{{ h.data.ozet }}</p></li>{% endfor %}</ul>
+  </section>
+  <section>
+    <div class="bolum-bas"><h2>Sözlük</h2><a href="/sozluk/">{{ sozluk.length }} terim</a></div>
+    <p class="terimler">{% for t in sozluk %}{% if loop.index % 3 == 1 %}<a href="/sozluk/#{{ t.adres }}">{{ t.ad }}</a>{% endif %}{% endfor %}</p>
   </section>
 </div>

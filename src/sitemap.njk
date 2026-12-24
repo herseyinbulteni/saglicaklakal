@@ -3,7 +3,7 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{% for u in ["/", "/haberler/", "/hakkinda/"] %}<url><loc>{{ site.url }}{{ u }}</loc></url>
+{% for u in ["/", "/haberler/", "/bilim/", "/rehberler/", "/yapay-zeka-ve-saglik/", "/uzmanlar/", "/kaynaklar/", "/kurumlar/", "/takvim/", "/sozluk/", "/hakkinda/"] %}<url><loc>{{ site.url }}{{ u }}</loc></url>
 {% endfor %}{% for k in kategoriler %}<url><loc>{{ site.url }}/konu/{{ k.slug }}/</loc></url>
 {% endfor %}{% for h in collections.haberler %}<url><loc>{{ site.url }}{{ h.url }}</loc><lastmod>{{ h.date | iso }}</lastmod></url>
 {% endfor %}</urlset>

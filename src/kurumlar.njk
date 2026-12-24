@@ -1,0 +1,13 @@
+---
+layout: temel.njk
+title: Kurumlar ve resmî hizmetler
+ozet: Türkiye’deki resmî sağlık hizmetleri, dernekler, araştırma merkezleri ve dünyadaki düzenleyici kurumlar.
+permalink: /kurumlar/
+---
+{% from "parca.njk" import kaynak, suzgec %}
+{% set gruplar = kurumlar | grupla("grup") %}
+<header class="sayfa-bas"><h1>Kurumlar ve resmî hizmetler</h1><p>Türkiye’deki resmî sağlık hizmetleri, dernekler, araştırma merkezleri ve dünyadaki düzenleyici kurumlar.</p><ul class="sayfa-ici">{% for g in gruplar %}<li><a href="#{{ g.ad | adres }}">{{ g.ad }}</a></li>{% endfor %}</ul></header>
+<div class="sayfa-govde">
+{{ suzgec(kategoriler, "Ad ya da açıklamada ara") }}
+{% for g in gruplar %}<section data-grup id="{{ g.ad | adres }}"><h2>{{ g.ad }}</h2><ul class="kaynaklar">{% for x in g.ogeler %}{{ kaynak(x) }}{% endfor %}</ul></section>{% endfor %}
+</div>

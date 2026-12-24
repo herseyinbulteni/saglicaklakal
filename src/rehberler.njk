@@ -1,0 +1,12 @@
+---
+layout: temel.njk
+title: Rehberler
+ozet: Cihaz seçerken, bir çalışmayı okurken ya da muayeneye hazırlanırken işinize yarayacak yazılar.
+permalink: /rehberler/
+---
+{% from "parca.njk" import satir, suzgec %}
+<header class="sayfa-bas"><h1>Rehberler</h1><p>Cihaz seçerken, bir çalışmayı okurken ya da muayeneye hazırlanırken işinize yarayacak yazılar.</p></header>
+<div class="sayfa-govde">
+{{ suzgec(kategoriler, "Başlıkta ve özette ara") }}
+<ul class="satirlar">{% for h in collections.haberler | rehber %}{{ satir(h, h.data.kategori | kategori) }}{% endfor %}</ul>
+</div>

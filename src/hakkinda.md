@@ -5,11 +5,23 @@ ozet: Sağlıcakla Kal nedir, haberler nasıl hazırlanır?
 ---
 Sağlıcakla Kal, sağlık teknolojilerini Türkçe izlemek isteyenler için bir haber portalıdır. Dijital sağlık, giyilebilir cihazlar, sağlık robotiği, tıpta yapay zekâ ve telesağlık alanlarındaki gelişmeleri aktarır.
 
+## Neler bulabilirsiniz?
+
+- [Haberler](/haberler/) ve [bilimsel gelişmeler](/bilim/)
+- [Yapay zekânın sağlığa etkisi](/yapay-zeka-ve-saglik/), olumlu ve olumsuz bulgularla
+- [Takip edilecek kişiler](/uzmanlar/) ve [kurumlar](/kurumlar/)
+- [Podcast, bülten, dergi, kurs ve kitaplar](/kaynaklar/)
+- [Etkinlik takvimi](/takvim/), [rehberler](/rehberler/) ve [sözlük](/sozluk/)
+
 ## Yayın ilkeleri
 
-- **Kaynak gösteririz.** Her haberin altında dayandığı duyurunun, makalenin ya da haberin bağlantısı bulunur.
+- **Kaynak gösteririz.** Haberlerin altında dayandığı duyurunun, makalenin ya da haberin bağlantısı bulunur.
 - **Bilinmeyeni de yazarız.** Bir duyurunun yanıtsız bıraktığı soruları ayrıca belirtiriz.
 - **Hedef ile sonucu ayırırız.** Planlanan bir özellik ile kullanımda olan bir özelliği aynı cümlede eritmeyiz.
+
+## Düzeltme ve öneri
+
+Bir hata görürseniz ya da listelerdeki bilginizin değişmesini isterseniz [GitHub üzerinden bildirin](https://github.com/herseyinbulteni/saglicaklakal/issues).
 
 ## Sağlık uyarısı
 

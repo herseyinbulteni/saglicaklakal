@@ -1,0 +1,182 @@
+[
+ {
+  "yon": "olumlu",
+  "alan": "Meme kanseri taraması",
+  "baslik": "Yapay zekâ destekli mamografi taraması daha çok kanser yakaladı",
+  "bulgu": "İsveç’te 105.934 kadınla yapılan çalışmada taramanın duyarlılığı yapay zekâyla yüzde 80,5, standart çift okumayla yüzde 73,8 oldu. Özgüllük iki grupta da yüzde 98,5 çıktı.",
+  "sinir": "İki tarama arasında ortaya çıkan kanserlerin oranı anlamlı biçimde azalmadı; çalışma ölüm oranlarını raporlamıyor.",
+  "calisma": "Gommers ve ark., The Lancet, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1016/S0140-6736(25)02464-X"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "Ulusal tarama programı",
+  "baslik": "Almanya’da yapay zekâ desteğiyle meme kanseri yakalama oranı arttı",
+  "bulgu": "463.094 kadının tarandığı çalışmada kanser saptama oranı yapay zekâ desteğiyle binde 6,7, desteksiz binde 5,7 oldu. Ek tetkike çağrılma oranı yükselmedi.",
+  "sinir": "Radyologlar aracı kullanıp kullanmayacağını kendi seçti; kura olmadığı için gruplar arasında başka farklar olabilir.",
+  "calisma": "Eisemann ve ark., Nature Medicine, 2025",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1038/s41591-024-03408-6"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "İnmede hızlı yönlendirme",
+  "baslik": "İnme görüntülerini okuyan yazılım, pıhtı çıkarma oranındaki artışla ilişkili",
+  "bulgu": "İngiltere’de yazılımı kullanan 26 hastanede damardan pıhtı çıkarma oranı yüzde 2,3’ten 4,6’ya çıktı. Diğer hastanelerde artış yüzde 1,6’dan 2,6’ya oldu.",
+  "sinir": "Gözlemsel bir çalışma; artışın ne kadarının yazılımdan kaynaklandığını kesin olarak gösteremez.",
+  "calisma": "Nagaratnam ve ark., The Lancet Digital Health, 2025",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1016/j.landig.2025.100927"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "Hekimin yazı yükü",
+  "baslik": "Muayeneyi dinleyip not yazan yapay zekâ, tükenmişliği azalttı",
+  "bulgu": "66 sağlık çalışanıyla yapılan 24 haftalık çalışmada iş yorgunluğu 5 puanlık ölçekte 0,44 puan düştü. Not yazmaya ayrılan süre günde 0,36 saat (yaklaşık 22 dakika) kısaldı.",
+  "sinir": "Katılımcı sayısı az; mesleki doyumda anlamlı artış görülmedi ve hastaların sağlık sonuçları ölçülmedi.",
+  "calisma": "Afshar ve ark., NEJM AI, 2025",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1056/AIoa2500945"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "Bakıma erişim",
+  "baslik": "Anında sonuç veren göz taraması, sevk edilenlerin kliniğe gitmesini artırdı",
+  "bulgu": "Tanzanya’da diyabete bağlı göz hastalığı nedeniyle sevk gereken 904 kişiden yapay zekâ grubundakilerin yüzde 35,9’u, standart gruptakilerin yüzde 18,2’si 8 hafta içinde kliniğe başvurdu.",
+  "sinir": "Yapay zekâ grubuna yüz yüze danışmanlık da verildi; etki tek başına yazılıma bağlanamaz ve görme kaybı ölçülmedi.",
+  "calisma": "Cleland ve ark., The Lancet Global Health, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1016/j.langlo.2026.104062"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "İlaç geliştirme",
+  "baslik": "Yapay zekâyla bulunan akciğer ilacı erken denemede umut verdi",
+  "bulgu": "İdiyopatik pulmoner fibrozisli 71 hastada yan etki görülme oranı ilaçta yüzde 72-83, plaseboda yüzde 71 oldu. 12 haftada akciğer kapasitesi en yüksek dozda ortalama 98,4 ml arttı, plaseboda 20,3 ml azaldı.",
+  "sinir": "Erken aşama, küçük ve kısa bir çalışma. Tedaviyi bıraktıran yan etkiler çoğunlukla karaciğer sorunu ve ishaldi. Yazarlar arasında ilacı geliştiren şirketin çalışanları var.",
+  "calisma": "Xu ve ark., Nature Medicine, 2025",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1038/s41591-025-03743-2"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "Ruh sağlığı desteği",
+  "baslik": "Uzmanların eğittiği sohbet robotu depresyon belirtilerini hafifletti",
+  "bulgu": "210 yetişkinle yapılan çalışmada depresyon puanı 4 haftada robotu kullananlarda ortalama 6,13, bekleme listesindekilerde 2,63 puan düştü. Kaygı belirtileri de daha çok azaldı.",
+  "sinir": "Karşılaştırma bir tedaviyle değil bekleme listesiyle yapıldı; sonuç genel amaçlı sohbet robotlarına uyarlanamaz.",
+  "calisma": "Heinz ve ark., NEJM AI, 2025",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1056/AIoa2400802"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Kaçan tanı, uyarı yükü",
+  "baslik": "Yaygın kullanılan sepsis uyarı sistemi hastaların üçte ikisini kaçırdı",
+  "bulgu": "38.455 hastane yatışında sistem, sepsis gelişen hastaların yüzde 67’sini saptayamadı. Buna karşın tüm yatan hastaların yüzde 18’i için uyarı üretti.",
+  "sinir": "Tek bir üniversite hastanesinin 2018-2019 verisi; sistemin sonraki sürümlerini değerlendirmiyor.",
+  "calisma": "Wong ve ark., JAMA Internal Medicine, 2021",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1001/jamainternmed.2021.2626"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Gruplara karşı önyargı",
+  "baslik": "Aynı şikâyet, farklı kimlik: Dil modellerinin tıbbi önerisi değişti",
+  "bulgu": "9 dil modeli 1.000 acil servis vakasıyla sınandı. Tıbbi bilgiler aynı kalsa da bazı LGBTQIA+ gruplarına ruh sağlığı değerlendirmesi, gerekenden yaklaşık 6-7 kat sık önerildi.",
+  "sinir": "Vakaların yarısı yapaydı ve öneriler gerçek hastalara uygulanmadı; hastaya verilen zarar ölçülmedi.",
+  "calisma": "Omar ve ark., Nature Medicine, 2025",
+  "tur": "Laboratuvar/simülasyon",
+  "url": "https://doi.org/10.1038/s41591-025-03626-6"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Beceri kaybı",
+  "baslik": "Yapay zekâya alışan hekimler, araç kapalıyken daha az polip buldu",
+  "bulgu": "Polonya’daki 4 merkezde yapay zekâsız kolonoskopilerde adenom (kanser öncüsü polip) saptama oranı, araç kullanıma girdikten sonra yüzde 28,4’ten 22,4’e düştü (1.443 hasta).",
+  "sinir": "Geriye dönük gözlemsel bir çalışma; düşüşün başka nedenleri de olabilir. Dergi yazıya sonradan bir düzeltme yayımladı.",
+  "calisma": "Budzyń ve ark., The Lancet Gastroenterology & Hepatology, 2025",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1016/S2468-1253(25)00133-5"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Aşırı güven",
+  "baslik": "Hatalı yapay zekâ önerisi, eğitimli hekimleri de yanılttı",
+  "bulgu": "Yapay zekâ eğitimi almış 44 hekimden hatalı öneri görenlerin tanısal doğruluğu yüzde 73,3, hatasız öneri görenlerinki yüzde 84,9 oldu.",
+  "sinir": "Gerçek hastalarla değil yazılı vakalarla yapıldı; hatalar araştırmacılar tarafından bilerek eklendi.",
+  "calisma": "Qazi ve ark., NEJM AI, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1056/AIoa2501001"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Sohbet robotuna danışma",
+  "baslik": "Sohbet robotuna danışmak, halkın doğru karar vermesine yardımcı olmadı",
+  "bulgu": "1.298 kişilik çalışmada modeller tek başına hastalığı vakaların yüzde 94,9’unda tanıdı. Aynı modelleri kullanan insanlarda oran yüzde 34,5’in altında kaldı, kontrol grubunu geçmedi.",
+  "sinir": "Kurgusal 10 senaryo ve üç model sınandı; gerçek hastalık anındaki davranışı veya yeni modelleri göstermez.",
+  "calisma": "Bean ve ark., Nature Medicine, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1038/s41591-025-04074-y"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Yanlış sağlık bilgisi",
+  "baslik": "Popüler sohbet robotlarının sağlık yanıtlarının yarısı sorunlu bulundu",
+  "bulgu": "5 sohbet robotunun 250 yanıtını uzmanlar inceledi. Yüzde 49,6’sı sorunluydu, yüzde 19,6’sı ise ileri derecede sorunlu bulundu.",
+  "sinir": "Sorular modelleri zorlayacak biçimde seçildi ve Şubat 2025 sürümleri sınandı; günlük kullanımdaki oran farklı olabilir.",
+  "calisma": "Tiller ve ark., BMJ Open, 2026",
+  "tur": "Laboratuvar/simülasyon",
+  "url": "https://doi.org/10.1136/bmjopen-2025-112695"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Ruhsal kriz anı",
+  "baslik": "Sohbet robotları intihar riskini nadiren sorguluyor",
+  "bulgu": "29 çalışmayı inceleyen derlemeye göre robotlar duygusal destekte genelde iyi, ama riski nadiren değerlendiriyor. Kriz hattına veya bir insana yönlendirme çoğu kez birkaç mesaj sonra geliyor.",
+  "sinir": "Çalışmaların 13’ü hakem onayından geçmemiş ön baskıydı ve çoğu gerçek kişilerle değil yapay mesajlarla yapıldı.",
+  "calisma": "Kelly ve ark., Journal of Medical Internet Research, 2026",
+  "tur": "Sistematik derleme",
+  "url": "https://doi.org/10.2196/103517"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Hasta mahremiyeti",
+  "baslik": "Hasta kayıtlarıyla eğitilen dil modelleri kişisel bilgileri ezberledi",
+  "bulgu": "Gerçek hastane kayıtlarıyla eğitilen modeller, 10.000 hastalık eğitim verisi içinden 3.000’den fazla kişisel sağlık bilgisini aynen üretti.",
+  "sinir": "Araştırma ortamında yapılan bir sınama; gerçek bir veri sızıntısını veya kullanımdaki ürünleri incelemiyor.",
+  "calisma": "Li ve ark., Nature Communications, 2026",
+  "tur": "Laboratuvar/simülasyon",
+  "url": "https://doi.org/10.1038/s41467-026-73779-6"
+ },
+ {
+  "yon": "karma",
+  "alan": "Yapay zekâlı stetoskop",
+  "baslik": "Yapay zekâlı stetoskop aile hekimliğinde kalp yetmezliği tanısını artırmadı",
+  "bulgu": "İngiltere’de 205 aile hekimliği merkezinin katıldığı çalışmada iki grup arasında fark çıkmadı. Cihazın fiilen kullanıldığı durumlarda ise daha çok kalp hastalığı saptandı.",
+  "sinir": "Kullanıma bağlı olumlu sonuç kurayla karşılaştırılmadı; cihazın kime kullanıldığından etkilenmiş olabilir.",
+  "calisma": "Kelshiker ve ark., The Lancet, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1016/S0140-6736(25)02156-7"
+ },
+ {
+  "yon": "karma",
+  "alan": "Akciğer filmi önceliği",
+  "baslik": "Akciğer filmlerini yapay zekâyla öne almak kanser tanısını hızlandırmadı",
+  "bulgu": "93.326 filmin incelendiği çalışmada kanser tanısına kadar geçen ortanca süre öncelik verilince 44, verilmeyince 46 gündü. Aradaki fark anlamlı değildi.",
+  "sinir": "Yapay zekâ iki grupta da açıktı; çalışma yalnızca sıralamanın etkisini gösterir, aracın genel yararını değil.",
+  "calisma": "Woznitza ve ark., Nature Medicine, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1038/s41591-026-04253-5"
+ },
+ {
+  "yon": "karma",
+  "alan": "Beceri kaybı tartışması",
+  "baslik": "Başka bir kolonoskopi çalışması beceri kaybı görmedi, kalıcı kazanç da",
+  "bulgu": "13 hekimin 5.013 kolonoskopisinde deneyimsizlerin polip bulma oranı araçla yüzde 31,9’dan 39,5’e çıktı. Araç kaldırılınca başlangıca göre anlamlı fark kalmadı.",
+  "sinir": "Yalnızca 13 hekim izlendi ve kura yoktu; küçük bir beceri değişimi gözden kaçmış olabilir.",
+  "calisma": "Pedersen ve ark., Endoscopy, 2026",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1055/a-2858-7084"
+ }
+]

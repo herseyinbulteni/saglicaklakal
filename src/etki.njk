@@ -1,0 +1,17 @@
+---
+layout: temel.njk
+title: Yapay zekâ sağlığı nasıl etkiliyor?
+ozet: Olumlu ve olumsuz yönleriyle araştırmaların gösterdikleri. Her bulgunun yanında sınırı ve makalesi var.
+permalink: /yapay-zeka-ve-saglik/
+---
+<header class="sayfa-bas"><h1>{{ title }}</h1><p>{{ ozet }}</p><ul class="sayfa-ici"><li><a href="#olumlu">Olumlu bulgular</a></li><li><a href="#olumsuz">Olumsuz bulgular</a></li><li><a href="#karma">Karışık sonuçlar</a></li><li><a href="#okuma">Nasıl okumalı?</a></li></ul></header>
+<div class="sayfa-govde">
+{% for y in [["olumlu", "Olumlu bulgular"], ["olumsuz", "Olumsuz bulgular"], ["karma", "Karışık sonuçlar"]] %}
+<section class="etki {{ y[0] }}" id="{{ y[0] }}"><h2>{{ y[1] }}</h2><ul>
+{% for e in etki | yonde(y[0]) %}<li id="{{ e.baslik | adres }}"><div><h3>{{ e.baslik }}</h3><p>{{ e.bulgu }}</p></div><div><p><strong>Sınırı:</strong> {{ e.sinir }}</p><p class="not">{{ e.alan }}. {{ e.tur }}. <a href="{{ e.url }}" rel="noopener">{{ e.calisma }}</a></p></div></li>{% endfor %}
+</ul></section>
+{% endfor %}
+<section id="okuma" class="metin-dar"><h2>Bu listeyi nasıl okumalı?</h2>
+<p>Buradaki çalışmalar farklı araçları, hastalıkları ve ülkeleri inceliyor. Birinin sonucu diğerine taşınamaz. Olumlu ve olumsuz bulguların sayısı da “yapay zekâ iyidir” ya da “kötüdür” demek için kullanılamaz, çünkü liste seçilmiş örneklerden oluşuyor.</p>
+<p>Üç soru işinizi kolaylaştırır: Araç gerçek hastalarda mı denendi? Hasta için bir sonuç değişti mi, yoksa yalnızca doğruluk mu ölçüldü? Karar hâlâ hekimde mi? Daha fazlası için <a href="/haber/yapay-zeka-calismasi-nasil-okunur/">okuma kılavuzumuza</a> bakın.</p></section>
+</div>

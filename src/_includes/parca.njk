@@ -1,0 +1,62 @@
+{% macro kunye(h, k, tarihli=true) %}<p class="kunye"><a href="/konu/{{ k.slug }}/" style="--k:{{ k.renk }}">{{ k.ad }}</a>{% if h.data.bilim %}<span>Bilim</span>{% elif h.data.tur %}<span>{{ h.data.tur }}</span>{% endif %}{% if tarihli %}<time datetime="{{ h.date | iso }}">{{ h.date | tarih }}</time>{% endif %}</p>{% endmacro %}
+
+{% macro kart(h, k) %}
+<article class="kart">
+  <a href="{{ h.url }}"><div class="gorsel">{% kapak h %}</div><h3>{{ h.data.title }}</h3></a>
+  <p>{{ h.data.ozet }}</p>
+  {{ kunye(h, k) }}
+</article>
+{% endmacro %}
+
+{% macro satir(h, k) %}
+<li data-ogeler data-konu="{{ h.data.kategori }}" data-ara="{{ h.data.title }} {{ h.data.ozet }} {{ k.ad }}">
+  <article class="satir">
+    <a class="minik" href="{{ h.url }}" tabindex="-1" aria-hidden="true">{% kapak h %}</a>
+    <div><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3><p>{{ h.data.ozet }}</p>{{ kunye(h, k) }}</div>
+  </article>
+</li>
+{% endmacro %}
+
+{% macro kisi(u, kategoriler) %}
+<li class="kisi" data-ogeler data-konu="{{ u.konular | join(' ') }}" data-yer="{{ 'turkiye' if u.ulke == 'Türkiye' else 'dunya' }}" data-ara="{{ u.ad }} {{ u.unvan }} {{ u.neden }} {{ u.ulke }}" id="{{ u.ad | adres }}" style="--k:{{ (u.konular[0] | kategori).renk }};--a:{{ (u.konular[0] | kategori).acik }}">
+  <span class="rozet" aria-hidden="true">{{ u.ad | basharf }}</span>
+  <div>
+    <h3>{{ u.ad }}</h3>
+    <p class="unvan">{{ u.unvan }}</p>
+    <p>{{ u.neden }}</p>
+    <p class="baglar">{% for b in u.baglantilar %}<a href="{{ b.url }}" rel="noopener" aria-label="{{ u.ad }}, {{ b.tur }}">{{ b.tur }}</a>{% endfor %}</p>
+  </div>
+</li>
+{% endmacro %}
+
+{% macro kaynak(x) %}
+<li class="kaynak" data-ogeler data-konu="{{ x.konular | join(' ') }}" data-ara="{{ x.ad }} {{ x.aciklama }} {{ x.grup }} {{ x.hazirlayan }} {{ x.dil }}">
+  <h3><a href="{{ x.url }}" rel="noopener">{{ x.ad }}</a></h3>
+  <p>{{ x.aciklama }}</p>
+  {% if x.hazirlayan or x.dil %}<p class="not">{{ x.hazirlayan }}{% if x.dil %}{{ ", " if x.hazirlayan }}{{ x.dil }}{% endif %}</p>{% endif %}
+  {% if x.sosyal and x.sosyal.length %}<p class="baglar">{% for s in x.sosyal %}<a href="{{ s.url }}" rel="noopener" aria-label="{{ x.ad }}, {{ s.tur }}">{{ s.tur }}</a>{% endfor %}</p>{% endif %}
+</li>
+{% endmacro %}
+
+{% macro etkinlik(e) %}
+<li class="etkinlik" data-ogeler data-bitis="{{ e.bitis }}" data-konu="{{ e.konular | join(' ') }}" data-yer="{{ 'turkiye' if e.ulke == 'Türkiye' else 'dunya' }}" data-ara="{{ e.ad }} {{ e.aciklama }} {{ e.sehir }} {{ e.ulke }}">
+  <p class="gun"><time datetime="{{ e.baslangic }}">{{ e | aralik }}</time></p>
+  <div><h3><a href="{{ e.url }}" rel="noopener">{{ e.ad }}</a></h3><p>{{ e.aciklama }}</p><p class="not">{{ e.sehir }}{% if e.sehir %}, {% endif %}{{ e.ulke }}. {{ e.bicim }}.{% if e.sonBasvuru %} Son başvuru: {{ e.sonBasvuru | gunAy }}.{% endif %}</p></div>
+</li>
+{% endmacro %}
+
+{% macro suzgec(kategoriler, etiket, yerli=false) %}
+<form class="suzgec" role="search" data-suzgec>
+  <div class="alan"><label for="q">{{ etiket }}</label><input id="q" name="q" type="search" autocomplete="off"></div>
+  <fieldset><legend>Konu</legend>
+    <label><input type="radio" name="konu" value="" checked><span>Hepsi</span></label>
+    {% for k in kategoriler %}<label><input type="radio" name="konu" value="{{ k.slug }}"><span>{{ k.ad }}</span></label>{% endfor %}
+  </fieldset>
+  {% if yerli %}<fieldset><legend>Yer</legend>
+    <label><input type="radio" name="yer" value="" checked><span>Hepsi</span></label>
+    <label><input type="radio" name="yer" value="turkiye"><span>Türkiye</span></label>
+    <label><input type="radio" name="yer" value="dunya"><span>Dünya</span></label>
+  </fieldset>{% endif %}
+  <p class="durum" role="status"></p>
+</form>
+{% endmacro %}

@@ -1,0 +1,817 @@
+[
+ {
+  "ad": "e-Nabız",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik"
+  ],
+  "aciklama": "Kişisel sağlık kayıtlarınızı görüp yönetebilir, en yakın hastaneyi ve nöbetçi eczaneyi bulabilirsiniz.",
+  "url": "https://enabiz.gov.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/enabizsistemi"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/enabizsistemi/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UCYu8uPLdGn1xqZw4I8X_J6Q"
+   }
+  ]
+ },
+ {
+  "ad": "Merkezi Hekim Randevu Sistemi (MHRS)",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik"
+  ],
+  "aciklama": "Sağlık Bakanlığı hastanelerinden internet, mobil uygulama veya ALO 182 ile muayene randevusu alabilirsiniz.",
+  "url": "https://www.mhrs.gov.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/MHRS_182"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/mhrs_182/"
+   }
+  ]
+ },
+ {
+  "ad": "Uzaktan Hasta Değerlendirme Sistemi (UHDS)",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "telesaglik",
+   "dijital-saglik"
+  ],
+  "aciklama": "MHRS veya ALO 182’den randevu alınan görüntülü muayene sistemi; görüşmeye e-Nabız’dan ya da SMS ile gelen bağlantıdan girilir.",
+  "url": "https://uhds.saglik.gov.tr/uhds/",
+  "sosyal": []
+ },
+ {
+  "ad": "NeyimVar",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Şikâyetlerinizi girerek hangi branşa başvurmanız gerektiğini öğrenebilirsiniz; giriş e-Nabız veya e-Devlet ile yapılır.",
+  "url": "https://neyimvar.gov.tr/",
+  "sosyal": []
+ },
+ {
+  "ad": "Ürün Takip Sistemi (ÜTS) vatandaş sorgusu",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik",
+   "giyilebilir"
+  ],
+  "aciklama": "Bir tıbbi cihazın Türkiye’de kayıtlı olup olmadığını ürün numarası veya firma adıyla sorgulayabilirsiniz.",
+  "url": "https://utsuygulama.saglik.gov.tr/UTS/vatandas",
+  "sosyal": []
+ },
+ {
+  "ad": "Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK)",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik",
+   "giyilebilir"
+  ],
+  "aciklama": "İlaç ve tıbbi cihazlarla ilgili duyuruları, geri çekme kararlarını, mevzuatı ve kılavuzları bulabilirsiniz.",
+  "url": "https://www.titck.gov.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/titckgovtr"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/titckgovtr/"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/t%C3%BCrkiye-i%CC%87la%C3%A7-ve-t%C4%B1bbi-cihaz-kurumu/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/@T%C3%BCrkiye%C4%B0la%C3%A7veT%C4%B1bbiCihazKurumu"
+   }
+  ]
+ },
+ {
+  "ad": "Kişisel Verileri Koruma Kurumu (KVKK)",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Kişisel verilerinizle ilgili haklarınızı öğrenebilir, Kurul kararlarını okuyabilir ve şikâyet başvurusu yapabilirsiniz.",
+  "url": "https://www.kvkk.gov.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/KVKKurumu"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/kvkkurumu/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/kvkkurumu/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UCfaHe7HUKUvX9SFWVPQDa7w"
+   }
+  ]
+ },
+ {
+  "ad": "Sağlık Bilgi Sistemleri Genel Müdürlüğü",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "telesaglik"
+  ],
+  "aciklama": "Bakanlığın dijital sağlık projelerini, sağlık bilişimi mevzuatını ve sağlık istatistikleri yıllıklarını bulabilirsiniz.",
+  "url": "https://sbsgm.saglik.gov.tr/",
+  "sosyal": [
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/sbsgm/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/saglikbilgisistemlerigm/"
+   }
+  ]
+ },
+ {
+  "ad": "Dijital Hastane",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Dijital hastanenin ne olduğunu ve hangi hastanelerin EMRAM 6. ve 7. seviyede olduğunu görebilirsiniz.",
+  "url": "https://dijitalhastane.saglik.gov.tr/",
+  "sosyal": []
+ },
+ {
+  "ad": "Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB)",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlık alanındaki Ar-Ge proje desteklerini, çağrı programlarını ve bağlı araştırma enstitülerini inceleyebilirsiniz.",
+  "url": "https://www.tuseb.gov.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/tusebgovtr"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/tusebgovtr/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/tusebgovtr/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/c/tusebgovtr"
+   }
+  ]
+ },
+ {
+  "ad": "Türkiye Sağlık Veri Araştırmaları ve Yapay Zeka Uygulamaları Enstitüsü (TÜYZE)",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik",
+   "robotik"
+  ],
+  "aciklama": "TÜSEB’in sağlık verisi ve yapay zekâ enstitüsünün projelerini, eğitimlerini, yarışmalarını ve laboratuvarlarını inceleyebilirsiniz.",
+  "url": "https://tuyze.tuseb.gov.tr/",
+  "sosyal": []
+ },
+ {
+  "ad": "Tıp Bilişimi Derneği (TURKMIA)",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Tıp bilişimi kongrelerinin bildiri kitaplarına ulaşabilir ve derneğe üyelik bilgilerini görebilirsiniz.",
+  "url": "https://turkmia.net/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/tipbilisimi"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/tipbilisimi/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UC86n1nERusUeIipxu-Qp9YQ"
+   }
+  ]
+ },
+ {
+  "ad": "Biyomedikal ve Klinik Mühendisliği Derneği",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Her yıl düzenlenen Tıp Teknolojileri Kongresi TIPTEKNO’nun duyurularını ve kongre bildirilerini bulabilirsiniz.",
+  "url": "https://biyoklinikder.org/",
+  "sosyal": []
+ },
+ {
+  "ad": "Türkiye Yapay Zeka İnisiyatifi (TRAI)",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Türkiye’deki yapay zekâ girişimlerini ve etkinliklerini izleyebilirsiniz; sağlık alanında da bir çalışma grubu var.",
+  "url": "https://turkiye.ai/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/turkiyeai"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/turkiyeai/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/turkiye.ai/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/c/T%C3%BCrkiyeYapayZeka%C4%B0nisiyatifi"
+   }
+  ]
+ },
+ {
+  "ad": "LHUSTEK, Lokman Hekim Üniversitesi",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "dijital-saglik",
+   "giyilebilir",
+   "yapay-zeka",
+   "telesaglik"
+  ],
+  "aciklama": "Sağlık teknolojisi girişimlerine laboratuvar, mentörlük ve patent desteği sunan merkeze girişiminizle başvurabilirsiniz.",
+  "url": "https://lhustek.com/",
+  "sosyal": []
+ },
+ {
+  "ad": "İTÜ Çekirdek Bio&MedTech Programı",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık teknolojisi ve biyoteknoloji girişimleri için hızlandırma programının içeriğini görüp başvurabilirsiniz.",
+  "url": "https://itucekirdek.com/bio-medtech-programi/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/itucekirdek"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/itucekirdek/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/itucekirdek"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/itucekirdek"
+   }
+  ]
+ },
+ {
+  "ad": "Boğaziçi LifeSci",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Boğaziçi Üniversitesi’nin yaşam bilimleri merkezindeki tıbbi cihaz geliştirme ve test altyapısını inceleyebilirsiniz.",
+  "url": "https://lifesci.bogazici.edu.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/bounlifesci"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/bounlifesci/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/bounlifesci/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UCKwbL8yEywFJgTthrGiT9iA"
+   }
+  ]
+ },
+ {
+  "ad": "İTÜ Soft Sensors Lab",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "giyilebilir",
+   "robotik"
+  ],
+  "aciklama": "Tekstil tabanlı giyilebilir sensör ve yumuşak robotik projelerini, yayınları ve haberleri okuyabilirsiniz.",
+  "url": "https://softsensorslab.itu.edu.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/softsensorslab"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/softsensorslab/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/@softsensorslab"
+   }
+  ]
+ },
+ {
+  "ad": "Sabancı Üniversitesi İnsan-Makine Etkileşimi Laboratuvarı",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "robotik",
+   "giyilebilir"
+  ],
+  "aciklama": "Rehabilitasyon robotları, dış iskeletler ve dokunma geri bildirimli sistemler üzerine araştırmaları inceleyebilirsiniz.",
+  "url": "https://hmi.sabanciuniv.edu/",
+  "sosyal": []
+ },
+ {
+  "ad": "Özyeğin Üniversitesi Biyomekatronik Laboratuvarı",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "robotik",
+   "giyilebilir"
+  ],
+  "aciklama": "Fiziksel güçlük yaşayan kişiler için geliştirilen robotik sistemlere dair projeleri ve yayınları inceleyebilirsiniz.",
+  "url": "https://biomech.ozyegin.edu.tr/",
+  "sosyal": []
+ },
+ {
+  "ad": "ArelMED-I, İstanbul Arel Üniversitesi",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "yapay-zeka",
+   "robotik"
+  ],
+  "aciklama": "Tıbbi yapay zekâ, görüntü işleme ve robotik alanındaki projeleri ve eğitimleri inceleyebilirsiniz.",
+  "url": "https://medi.arel.edu.tr/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/arelmedicali"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/arelmedicali"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/arelmedicali/"
+   }
+  ]
+ },
+ {
+  "ad": "Dünya Sağlık Örgütü: Dijital Sağlık",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "telesaglik"
+  ],
+  "aciklama": "DSÖ’nün küresel dijital sağlık stratejisine, rehberlerine ve ilgili yayınlarına ulaşabilirsiniz.",
+  "url": "https://www.who.int/health-topics/digital-health",
+  "sosyal": [
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/world-health-organization"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/who"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/user/who"
+   }
+  ]
+ },
+ {
+  "ad": "FDA Dijital Sağlık Mükemmeliyet Merkezi",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "giyilebilir"
+  ],
+  "aciklama": "ABD’de tıbbi yazılım, mobil sağlık uygulaması ve yapay zekâlı cihaz kurallarına ilişkin rehberleri okuyabilirsiniz.",
+  "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/FDA"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/fda/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/FDA"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/@US_FDA"
+   }
+  ]
+ },
+ {
+  "ad": "FDA yapay zekâlı tıbbi cihaz listesi",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "ABD’de pazarlama izni almış yapay zekâ destekli tıbbi cihazların listesini inceleyebilirsiniz.",
+  "url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/FDA"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/fda/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/FDA"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/@US_FDA"
+   }
+  ]
+ },
+ {
+  "ad": "Avrupa Sağlık Veri Alanı (EHDS)",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "AB’nin sağlık verilerine erişim ve veri paylaşımı düzenlemesinin kapsamını ve uygulama takvimini okuyabilirsiniz.",
+  "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/EU_Health"
+   },
+   {
+    "tur": "Bluesky",
+    "url": "https://bsky.app/profile/ec.europa.eu"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/european-commission"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/user/eutube"
+   }
+  ]
+ },
+ {
+  "ad": "Avrupa Komisyonu: Sağlıkta Yapay Zekâ",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "AB Yapay Zekâ Yasası’nın sağlık alanına etkisini ve ilgili AB düzenlemelerini okuyabilirsiniz.",
+  "url": "https://health.ec.europa.eu/ehealth-digital-health-and-care/artificial-intelligence-healthcare_en",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/EU_Health"
+   },
+   {
+    "tur": "Bluesky",
+    "url": "https://bsky.app/profile/ec.europa.eu"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/european-commission"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/user/eutube"
+   }
+  ]
+ },
+ {
+  "ad": "EUDAMED",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "dijital-saglik",
+   "giyilebilir"
+  ],
+  "aciklama": "Avrupa Birliği’nin tıbbi cihaz veri tabanında cihaz, üretici ve sertifika kayıtlarına bakabilirsiniz.",
+  "url": "https://ec.europa.eu/tools/eudamed/",
+  "sosyal": []
+ },
+ {
+  "ad": "NICE: Dijital Sağlık",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "İngiltere’de dijital sağlık ürünlerinin nasıl değerlendirildiğini ve hangi kanıtların istendiğini görebilirsiniz.",
+  "url": "https://www.nice.org.uk/what-nice-does/digital-health",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/NICEcomms"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/national-institute-for-health-and-clinical-excellence"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/user/NICEmedia"
+   }
+  ]
+ },
+ {
+  "ad": "MHRA: Tıbbi cihaz olarak yazılım ve yapay zekâ",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "Birleşik Krallık’ta tıbbi cihaz sayılan yazılım ve yapay zekâ ürünlerine ilişkin rehberi okuyabilirsiniz.",
+  "url": "https://www.gov.uk/government/publications/software-and-artificial-intelligence-ai-as-a-medical-device/software-and-artificial-intelligence-ai-as-a-medical-device",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/MHRAgovuk"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/164969/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/mhragovuk/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/user/MHRAgovuk"
+   }
+  ]
+ },
+ {
+  "ad": "Hamlyn Centre, Imperial College London",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "robotik"
+  ],
+  "aciklama": "Cerrahi robotlar ve cerrahi görüntüleme üzerine araştırmaları ve kış okulu gibi etkinlikleri inceleyebilirsiniz.",
+  "url": "https://www.imperial.ac.uk/hamlyn-centre/",
+  "sosyal": []
+ },
+ {
+  "ad": "ETH Zürih Rehabilitasyon Mühendisliği Laboratuvarı",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "robotik",
+   "giyilebilir"
+  ],
+  "aciklama": "Rehabilitasyon robotları ve giyilebilir sensörlerle hareket kaybını tedavi etmeye yönelik araştırmaları okuyabilirsiniz.",
+  "url": "https://relab.ethz.ch/",
+  "sosyal": [
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/relab_eth/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UCiBuHYpGfrpeX8hCWuhh8Yg"
+   }
+  ]
+ },
+ {
+  "ad": "Society of Robotic Surgery (SRS)",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "robotik",
+   "telesaglik"
+  ],
+  "aciklama": "Robotik cerrahi ve uzaktan ameliyat konulu kongreleri, çevrim içi seminerleri ve haberleri izleyebilirsiniz.",
+  "url": "https://srobotics.org/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/socroboticsurg"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/society-of-robotic-surgery"
+   },
+   {
+    "tur": "Bluesky",
+    "url": "https://bsky.app/profile/socroboticsurg.bsky.social"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/socroboticsurg/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UC3qoYqGVBLUC6Ify72ONVbQ"
+   }
+  ]
+ },
+ {
+  "ad": "Stanford AIMI",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıpta ve görüntülemede yapay zekâ için açılan klinik veri setlerine, seminerlere ve eğitimlere ulaşabilirsiniz.",
+  "url": "https://aimi.stanford.edu/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/stanfordaimi"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/aimi-stanford"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/stanfordaimi"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/stanfordaimi"
+   }
+  ]
+ },
+ {
+  "ad": "PhysioNet",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "yapay-zeka",
+   "giyilebilir",
+   "dijital-saglik"
+  ],
+  "aciklama": "Araştırma için EKG gibi fizyolojik sinyal ve klinik veri setlerini bulabilirsiniz; çoğu serbestçe erişime açıktır.",
+  "url": "https://physionet.org/",
+  "sosyal": [
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/physionet"
+   }
+  ]
+ },
+ {
+  "ad": "MICCAI Society",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "yapay-zeka",
+   "robotik"
+  ],
+  "aciklama": "Tıbbi görüntü işleme ve bilgisayar destekli girişim alanının kongresini, yayınlarını ve gruplarını izleyebilirsiniz.",
+  "url": "https://miccai.org/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/MICCAI_Society"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/miccai"
+   },
+   {
+    "tur": "Bluesky",
+    "url": "https://bsky.app/profile/miccaisociety.bsky.social"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/@miccaisociety9592"
+   }
+  ]
+ },
+ {
+  "ad": "Uluslararası Teletıp ve e-Sağlık Derneği (ISfTeH)",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "telesaglik",
+   "dijital-saglik"
+  ],
+  "aciklama": "Dünyadan teletıp haberlerini, çalışma gruplarını, etkinlikleri ve üyelik seçeneklerini bulabilirsiniz.",
+  "url": "https://isfteh.org/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/isfteh"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/9177104"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UC3o7WHjZ0_fqfe6naSknJkg"
+   }
+  ]
+ },
+ {
+  "ad": "Digital Medicine Society (DiMe)",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "dijital-saglik",
+   "giyilebilir",
+   "yapay-zeka"
+  ],
+  "aciklama": "Dijital tıp, sensör tabanlı ölçüm ve sağlıkta yapay zekâ üzerine kaynaklara ve kurslara ulaşabilirsiniz.",
+  "url": "https://dimesociety.org/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/_DiMeSociety"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/dime-society/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/channel/UC1VNySkUZnyBq6cib9jzDHQ"
+   }
+  ]
+ },
+ {
+  "ad": "IEEE Engineering in Medicine and Biology Society (EMBS)",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "giyilebilir",
+   "robotik",
+   "dijital-saglik"
+  ],
+  "aciklama": "Biyomedikal mühendisliği dergilerini, kongrelerini ve üyelik seçeneklerini inceleyebilirsiniz.",
+  "url": "https://www.embs.org/",
+  "sosyal": [
+   {
+    "tur": "X",
+    "url": "https://x.com/ieeeembs"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/ieeeembs"
+   },
+   {
+    "tur": "Bluesky",
+    "url": "https://bsky.app/profile/embs.org"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/ieeeembs"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/c/IEEEEMBS"
+   }
+  ]
+ }
+]

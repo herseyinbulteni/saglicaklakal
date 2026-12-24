@@ -1,0 +1,615 @@
+[
+ {
+  "ad": "Dijital Hayat",
+  "grup": "Podcast",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "TRT Radyo 1’de her cuma yayımlanan program; teknolojinin günlük hayata etkisini, zaman zaman sağlık teknolojilerini genel dinleyiciye anlatır.",
+  "hazirlayan": "DijitalHayatTV",
+  "url": "https://www.dijitalhayat.tv/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Aposto Dönüm Noktası",
+  "grup": "Podcast",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Teknoloji ve sektörlerin geleceği üzerine şirket konuklarıyla söyleşiler; Aralık 2026 bölümleri sağlıkta yapay zekâ ve ruh sağlığı üzerine.",
+  "hazirlayan": "Aposto",
+  "url": "https://podcasts.apple.com/tr/podcast/aposto-d%C3%B6n%C3%BCm-noktas%C4%B1/id1766094512",
+  "son": "2026-12"
+ },
+ {
+  "ad": "NEJM AI Grand Rounds",
+  "grup": "Podcast",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıpta yapay zekâ üzerine araştırmacı ve hekimlerle aylık söyleşiler; klinisyenler ve veri bilimciler için.",
+  "hazirlayan": "NEJM Group (Arjun Manrai, Andrew Beam)",
+  "url": "https://ai-podcast.nejm.org/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "JAMA+ AI Conversations",
+  "grup": "Podcast",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Yapay zekânın klinik uygulama, eğitim ve araştırmaya etkisi üzerine hekim ve araştırmacı söyleşileri; sağlık çalışanları için.",
+  "hazirlayan": "JAMA Network",
+  "url": "https://podcasts.apple.com/us/podcast/jama-ai-conversations/id1772163310",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Faces of Digital Health",
+  "grup": "Podcast",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Farklı ülkelerin sağlık sistemlerinde dijital sağlık çözümlerinin nasıl uygulandığını konuklarla ele alır; yönetici ve girişimciler için.",
+  "hazirlayan": "Tjasa Zajc",
+  "url": "https://www.facesofdigitalhealth.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "The Pulse by Wharton Digital Health",
+  "grup": "Podcast",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlık girişimi kurucuları ve yöneticileriyle iş modeli ve inovasyon söyleşileri; girişimciler ve yatırımcılar için.",
+  "hazirlayan": "Wharton Digital Health",
+  "url": "https://podcasts.apple.com/us/podcast/the-pulse-by-wharton-digital-health/id1442422790",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Society of Robotic Surgery Podcast",
+  "grup": "Podcast",
+  "dil": "İngilizce",
+  "konular": [
+   "robotik",
+   "telesaglik"
+  ],
+  "aciklama": "Robotik cerrahi, telecerrahi ve yeni cerrahi sistemler üzerine cerrah ve sektör söyleşileri; cerrahlar ve sektör çalışanları için.",
+  "hazirlayan": "Society of Robotic Surgery",
+  "url": "https://podcasts.apple.com/us/podcast/society-of-robotic-surgery-podcast/id1896873763",
+  "son": "2026-11"
+ },
+ {
+  "ad": "The Lancet Digital Health in conversation with",
+  "grup": "Podcast",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Dergi editörleri, yayımlanan dijital sağlık araştırmalarını yazarlarıyla konuşur; araştırmacılar ve klinisyenler için.",
+  "hazirlayan": "The Lancet Group",
+  "url": "https://lancetdh.podbean.com/",
+  "son": "2026-08"
+ },
+ {
+  "ad": "Digital Health Wire",
+  "grup": "Bülten",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "telesaglik"
+  ],
+  "aciklama": "Haftada iki kez çıkan, dijital sağlık haberlerini ve araştırmalarını özetleyen ücretsiz e-posta bülteni; sektör çalışanları için.",
+  "hazirlayan": "Digital Health Wire",
+  "url": "https://digitalhealthwire.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Ground Truths",
+  "grup": "Bülten",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "Kardiyolog Eric Topol’un biyomedikal araştırma ve tıpta yapay zekâ üzerine yazıları; hekimler ve konuya ilgi duyan okurlar için.",
+  "hazirlayan": "Eric Topol",
+  "url": "https://erictopol.substack.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "STAT Health Tech",
+  "grup": "Bülten",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlık teknolojisi şirketleri, düzenlemeler ve yapay zekâ haberlerini derleyen ücretsiz bülten; sitedeki bazı yazılar ücretli aboneliktedir.",
+  "hazirlayan": "STAT",
+  "url": "https://www.statnews.com/signup/health-tech/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Health Tech Nerds",
+  "grup": "Bülten",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "ABD sağlık teknolojisi pazarındaki yatırım, şirket ve politika gelişmelerinin haftalık özeti; ücretsiz ve ücretli sürümleri vardır.",
+  "hazirlayan": "Health Tech Nerds (Kevin O’Leary)",
+  "url": "https://www.healthtechnerds.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "The Imaging Wire",
+  "grup": "Bülten",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Radyoloji ve tıbbi görüntüleme haberlerini, görüntülemede yapay zekâyı özetleyen bülten; radyologlar ve görüntüleme ekipleri için.",
+  "hazirlayan": "The Imaging Wire",
+  "url": "https://theimagingwire.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Out-Of-Pocket",
+  "grup": "Bülten",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "ABD sağlık sektörünün işleyişini ve sağlık teknolojisi iş modellerini sade dille anlatan ücretsiz bülten; girişimciler ve sektöre yeni girenler için.",
+  "hazirlayan": "Nikhil Krishnan",
+  "url": "https://www.outofpocket.health/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "TYZDER",
+  "grup": "YouTube kanalı",
+  "dil": "Türkçe",
+  "konular": [
+   "yapay-zeka",
+   "robotik"
+  ],
+  "aciklama": "Tıpta yapay zekâ ve robotik uygulamalar üzerine webinar ve zirve kayıtları; hekimler ve araştırmacılar için, seyrek yayımlanır.",
+  "hazirlayan": "Tıpta Yapay Zeka ve Robotik Uygulamalar Derneği",
+  "url": "https://www.youtube.com/@tyzdertv",
+  "son": "2026-11"
+ },
+ {
+  "ad": "The Medical Futurist",
+  "grup": "YouTube kanalı",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Dijital sağlık ve tıpta yapay zekânın geleceği üzerine kısa anlatım videoları; hekimler ve genel izleyici için.",
+  "hazirlayan": "Bertalan Meskó",
+  "url": "https://www.youtube.com/@medicalfuturist",
+  "son": "2026-12"
+ },
+ {
+  "ad": "The Quantified Scientist",
+  "grup": "YouTube kanalı",
+  "dil": "İngilizce",
+  "konular": [
+   "giyilebilir"
+  ],
+  "aciklama": "Akıllı saat, bileklik ve yüzüklerin nabız ve uyku ölçümlerini referans cihazlarla karşılaştıran testler; cihaz almayı düşünenler için.",
+  "hazirlayan": "Rob ter Horst",
+  "url": "https://www.youtube.com/@TheQuantifiedScientist",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Stanford AIMI",
+  "grup": "YouTube kanalı",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıpta ve görüntülemede yapay zekâ üzerine seminer, sempozyum ve ders kayıtları; araştırmacılar ve öğrenciler için.",
+  "hazirlayan": "Stanford Center for Artificial Intelligence in Medicine and Imaging",
+  "url": "https://www.youtube.com/@StanfordAIMI",
+  "son": "2026-11"
+ },
+ {
+  "ad": "IEEE EMBS",
+  "grup": "YouTube kanalı",
+  "dil": "İngilizce",
+  "konular": [
+   "giyilebilir",
+   "robotik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Biyomedikal mühendisliği derneğinin söyleşi, etkinlik ve araştırma tanıtım videoları; mühendisler ve öğrenciler için.",
+  "hazirlayan": "IEEE Engineering in Medicine and Biology Society",
+  "url": "https://www.youtube.com/@IEEEEMBS",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Medikal Akademi",
+  "grup": "Haber sitesi",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "robotik"
+  ],
+  "aciklama": "Sağlık gündemi, tıp haberleri ve dijital sağlık webinarları yayımlar; hekimler ve sağlık sektörü çalışanları için.",
+  "hazirlayan": "Medikal Akademi Yayıncılık ve Prodüksiyon Tic. Ltd. Şti.",
+  "url": "https://www.medikalakademi.com.tr/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Medikal Teknik",
+  "grup": "Haber sitesi",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Tıbbi cihaz, medikal ekipman, hastane ve ilaç sektörü haberleri yayımlayan derginin sitesi; tıbbi cihaz sektörü çalışanları için.",
+  "hazirlayan": "İstanbul Magazin Grubu",
+  "url": "https://www.medikalteknik.com.tr/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "SD Platform",
+  "grup": "Haber sitesi",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık politikası, tıp kültürü ve sağlık teknolojileri üzerine yazı, söyleşi ve haberler; sağlık yöneticileri, hekimler ve akademisyenler için.",
+  "hazirlayan": "SD Dergi (TESA Vakfı ve İstanbul Medipol Üniversitesi)",
+  "url": "https://sdplatform.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "WinAlly",
+  "grup": "Haber sitesi",
+  "dil": "Türkçe",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "İlaç, eczacılık ve tıp haberleri yayımlar, yapay zekâ ve teknoloji bölümü vardır; site yalnızca sağlık ve ilaç profesyonellerine yöneliktir.",
+  "hazirlayan": "WinAlly",
+  "url": "https://www.winally.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "MedTech Dive",
+  "grup": "Haber sitesi",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka",
+   "robotik",
+   "giyilebilir"
+  ],
+  "aciklama": "Tıbbi cihaz şirketleri, FDA kararları, geri çağırmalar ve cihazlarda yapay zekâ haberleri; sektör çalışanları için.",
+  "hazirlayan": "Informa TechTarget",
+  "url": "https://www.medtechdive.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Surgical Robotics Technology",
+  "grup": "Haber sitesi",
+  "dil": "İngilizce",
+  "konular": [
+   "robotik"
+  ],
+  "aciklama": "Cerrahi robot sistemleri, onaylar, yatırımlar ve etkinlikler üzerine sektör haberleri; cerrahlar ve üreticiler için.",
+  "hazirlayan": "Surgical Robotics Technology",
+  "url": "https://www.surgicalroboticstechnology.com/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Telehealth.org News",
+  "grup": "Haber sitesi",
+  "dil": "İngilizce",
+  "konular": [
+   "telesaglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "ABD’de uzaktan sağlık hizmeti mevzuatı, klinik uygulama ve teknoloji haberleri; uzaktan hizmet veren klinisyenler için.",
+  "hazirlayan": "Telehealth.org",
+  "url": "https://telehealth.org/news/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Journal of Medical Internet Research (JMIR)",
+  "grup": "Bilimsel dergi",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik",
+   "giyilebilir"
+  ],
+  "aciklama": "Dijital tıp, uygulamalar, telesağlık ve sağlık bilişimi araştırmaları yayımlayan hakemli, açık erişimli dergi.",
+  "hazirlayan": "JMIR Publications",
+  "url": "https://www.jmir.org/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "JMIR mHealth and uHealth",
+  "grup": "Bilimsel dergi",
+  "dil": "İngilizce",
+  "konular": [
+   "giyilebilir",
+   "dijital-saglik"
+  ],
+  "aciklama": "Mobil sağlık uygulamaları ve giyilebilir cihaz araştırmaları yayımlayan açık erişimli dergi; araştırmacılar ve geliştiriciler için.",
+  "hazirlayan": "JMIR Publications",
+  "url": "https://mhealth.jmir.org/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "JMIR AI",
+  "grup": "Bilimsel dergi",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlıkta yapay zekâ uygulamaları ve bunların değerlendirilmesi üzerine hakemli, açık erişimli dergi; araştırmacılar için.",
+  "hazirlayan": "JMIR Publications",
+  "url": "https://ai.jmir.org/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "PLOS Digital Health",
+  "grup": "Bilimsel dergi",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlık hizmetinde dijital araç, teknoloji ve veri kullanımı üzerine araştırmalar yayımlayan açık erişimli dergi.",
+  "hazirlayan": "PLOS",
+  "url": "https://journals.plos.org/digitalhealth/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Frontiers in Robotics and AI",
+  "grup": "Bilimsel dergi",
+  "dil": "İngilizce",
+  "konular": [
+   "robotik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Robotik ve yapay zekâ araştırmaları yayımlayan açık erişimli dergi; biyomedikal robotik için ayrı bir bölümü vardır.",
+  "hazirlayan": "Frontiers",
+  "url": "https://www.frontiersin.org/journals/robotics-and-ai",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Journal of Artificial Intelligence in Health Sciences (JAIHS)",
+  "grup": "Bilimsel dergi",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "İzmir’de yılda üç sayı çıkan, sağlık bilimlerinde yapay zekâ dergisi; Nisan 2026’dan beri yalnızca İngilizce makale kabul eder.",
+  "hazirlayan": "İzmir Kâtip Çelebi Üniversitesi",
+  "url": "https://dergipark.org.tr/tr/pub/jaihs",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Sağlıkta Yapay Zekâ",
+  "grup": "Ücretsiz kurs",
+  "dil": "Türkçe",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlık verisinde makine öğrenmesi, derin öğrenme ve dil işleme üzerine 15 saatlik ücretsiz kurs; üyelik ve Python bilgisi gerekir.",
+  "hazirlayan": "BTK Akademi (Kaan Can Yılmaz)",
+  "url": "https://www.btkakademi.gov.tr/portal/course/saglikta-yapay-zeka-34994",
+  "son": ""
+ },
+ {
+  "ad": "AI in Healthcare",
+  "grup": "Ücretsiz kurs",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlık çalışanları ve yöneticiler için 10 saatlik yapay zekâya giriş kursu; katılım ücretsiz, isteğe bağlı sertifika 50 avro.",
+  "hazirlayan": "RCSI University of Medicine and Health Sciences",
+  "url": "https://www.rcsi.com/online/find-a-course/cpd/a/i/ai-in-healthcare",
+  "son": ""
+ },
+ {
+  "ad": "Elements of AI",
+  "grup": "Ücretsiz kurs",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Yapay zekânın temellerini programlama bilgisi istemeden anlatan ücretsiz genel kurs; sağlığa özel değildir, üyelik gerekir.",
+  "hazirlayan": "MinnaLearn ve Helsinki Üniversitesi",
+  "url": "https://www.elementsofai.com/",
+  "son": ""
+ },
+ {
+  "ad": "Machine Learning for Healthcare (6.S897)",
+  "grup": "Ücretsiz kurs",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "MIT’nin 2019 lisansüstü dersinin video ve notları; kayıtsız ve ücretsiz erişilir, sertifika verilmez, makine öğrenmesi bilenler için.",
+  "hazirlayan": "MIT OpenCourseWare (Peter Szolovits, David Sontag)",
+  "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/",
+  "son": ""
+ },
+ {
+  "ad": "Capturing the Value of V1C for Healthcare Delivery",
+  "grup": "Ücretsiz kurs",
+  "dil": "İngilizce",
+  "konular": [
+   "telesaglik",
+   "dijital-saglik"
+  ],
+  "aciklama": "Sanal öncelikli bakımın telesağlıktan farkını, geri ödemesini ve değer bazlı bakımdaki yerini anlatan ücretsiz kurs; ABD sistemine göredir.",
+  "hazirlayan": "Digital Medicine Society (DiMe)",
+  "url": "https://dimesociety.org/courses/capturing-the-value-of-v1c-for-healthcare-delivery/",
+  "son": ""
+ },
+ {
+  "ad": "Sağlık Bakanlığı Açık Veri Portalı",
+  "grup": "Açık veri ve araç",
+  "dil": "Türkçe",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "İnme, mamografi ve karın BT görüntüleri gibi etiketli veri setleri sunar; yapay zekâ geliştiricileri için, dosyalar üye girişi olmadan indirilebiliyor.",
+  "hazirlayan": "T.C. Sağlık Bakanlığı",
+  "url": "https://acikveri.saglik.gov.tr/",
+  "son": ""
+ },
+ {
+  "ad": "PhysioNet",
+  "grup": "Açık veri ve araç",
+  "dil": "İngilizce",
+  "konular": [
+   "giyilebilir",
+   "yapay-zeka"
+  ],
+  "aciklama": "EKG, PPG ve yoğun bakım kayıtları gibi fizyolojik veri setleri ve yazılımlar; çoğu açık, bazıları kayıt, eğitim ve sözleşme ister.",
+  "hazirlayan": "PhysioNet (ABD Ulusal Sağlık Enstitüleri desteğiyle)",
+  "url": "https://physionet.org/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "PPG-DaLiA",
+  "grup": "Açık veri ve araç",
+  "dil": "İngilizce",
+  "konular": [
+   "giyilebilir"
+  ],
+  "aciklama": "15 kişiden günlük etkinlikler sırasında bilek ve göğüs cihazlarıyla toplanan nabız ve hareket verisi; CC BY 4.0 lisanslıdır.",
+  "hazirlayan": "Attila Reiss ve ark., UCI Machine Learning Repository",
+  "url": "https://archive.ics.uci.edu/dataset/495/ppg+dalia",
+  "son": ""
+ },
+ {
+  "ad": "National Sleep Research Resource (NSRR)",
+  "grup": "Açık veri ve araç",
+  "dil": "İngilizce",
+  "konular": [
+   "giyilebilir",
+   "dijital-saglik"
+  ],
+  "aciklama": "Uyku laboratuvarı kayıtları ve ilgili klinik verileri araştırmacılara sunar; veri indirmek için hesap açmak gerekir.",
+  "hazirlayan": "National Sleep Research Resource",
+  "url": "https://sleepdata.org/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "PubMed",
+  "grup": "Açık veri ve araç",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "robotik",
+   "giyilebilir",
+   "telesaglik"
+  ],
+  "aciklama": "40 milyondan fazla biyomedikal yayının kaydını içeren arama motoru; kayıt gerekmez, tam metinler her zaman ücretsiz değildir.",
+  "hazirlayan": "ABD Ulusal Tıp Kütüphanesi (NLM)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/",
+  "son": ""
+ },
+ {
+  "ad": "WHO ICTRP Klinik Araştırma Arama Portalı",
+  "grup": "Açık veri ve araç",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Farklı ülkelerin klinik araştırma kayıtlarını tek aramada toplar; bir çalışmanın kayıtlı olup olmadığını görmek isteyenler için, kayıt gerekmez.",
+  "hazirlayan": "Dünya Sağlık Örgütü",
+  "url": "https://trialsearch.who.int/",
+  "son": "2026-12"
+ },
+ {
+  "ad": "FDA yapay zekâ destekli tıbbi cihaz listesi",
+  "grup": "Açık veri ve araç",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "ABD’de pazarlama izni almış yapay zekâ destekli tıbbi cihazların listesi; FDA sayfada artık “Super Intelligence” terimini kullanıyor.",
+  "hazirlayan": "ABD Gıda ve İlaç Dairesi (FDA)",
+  "url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices",
+  "son": "2026-12"
+ },
+ {
+  "ad": "Sağlıkta Dijitalleşme: Yapay Zekâ, Sanal Gerçeklik ve İnovasyon",
+  "grup": "Kitap",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "giyilebilir",
+   "telesaglik"
+  ],
+  "aciklama": "Yapay zekâ, sanal gerçeklik, tele-sağlık ve giyilebilir teknolojiler üzerine bölümlerden oluşan 2025 tarihli derleme; öğrenci ve akademisyenler için.",
+  "hazirlayan": "Nuran Akyurt (ed.), Akademisyen Yayınevi",
+  "url": "https://books.akademisyen.net/index.php/akya/tr/catalog/book/3828",
+  "son": "2025-11"
+ },
+ {
+  "ad": "Dijital Sağlık Yönetimi ve Teknolojileri",
+  "grup": "Kitap",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik"
+  ],
+  "aciklama": "Dijital sağlık yönetimi ve teknolojilerini ele alan 2025 tarihli kitap; sağlık yönetimi öğrencileri ve çalışanları için.",
+  "hazirlayan": "Ahmet Düha Koç, Akademisyen Yayınevi",
+  "url": "https://books.akademisyen.net/index.php/akya/tr/catalog/book/3646",
+  "son": "2025-06"
+ },
+ {
+  "ad": "Teletıp Uygulamaları",
+  "grup": "Kitap",
+  "dil": "Türkçe",
+  "konular": [
+   "telesaglik"
+  ],
+  "aciklama": "Teledermatoloji ve telekardiyoloji gibi alanlarda uzaktan sağlık hizmetini 15 bölümde anlatan 2021 tarihli derleme; sağlık çalışanları için.",
+  "hazirlayan": "Can Özlü ve ark. (ed.), Akademisyen Kitabevi",
+  "url": "https://books.akademisyen.net/index.php/akya/tr/catalog/book/112",
+  "son": "2021-05"
+ },
+ {
+  "ad": "Deep Medicine",
+  "grup": "Kitap",
+  "dil": "İngilizce",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Yapay zekânın hekimlik ve hasta-hekim ilişkisine olası etkilerini anlatan 2019 tarihli kitap; hekimler ve genel okur için.",
+  "hazirlayan": "Eric Topol, Basic Books",
+  "url": "https://drerictopol.com/portfolio/deep-medicine/",
+  "son": "2019-03"
+ }
+]

@@ -3,6 +3,7 @@ title: Kalpte yapay zekâ, harekete geçirdiğinde işe yarıyor
 ozet: 32 klinik çalışmayı inceleyen derleme, karar desteğiyle birleşen araçlarda ölüm riskinin daha düşük olduğunu buldu.
 date: 2026-12-24T09:30:00+03:00
 kategori: yapay-zeka
+bilim: true
 cizim: kalp
 kaynaklar:
   - { ad: "Lin ve ark., npj Digital Medicine, 6 Mayıs 2026", url: "https://doi.org/10.1038/s41746-026-02690-7" }

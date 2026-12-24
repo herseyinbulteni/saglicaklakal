@@ -1,0 +1,381 @@
+[
+ {
+  "ad": "Endourology Summit Istanbul 2027",
+  "baslangic": "2027-01-13",
+  "bitis": "2027-01-16",
+  "sehir": "İstanbul",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "robotik"
+  ],
+  "aciklama": "Ürologlar için böbrek taşı, robotik ve laparoskopik üroloji alanlarında uygulamalı kurslar, canlı ameliyatlar ve sempozyum.",
+  "url": "https://endouroistanbul.org/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "WHX Dubai 2027 (eski adıyla Arab Health)",
+  "baslangic": "2027-01-25",
+  "bitis": "2027-01-28",
+  "sehir": "Dubai",
+  "ulke": "Birleşik Arap Emirlikleri",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık kuruluşları, üreticiler ve distribütörler için tıbbi cihaz ve sağlık teknolojileri fuarı.",
+  "url": "https://www.worldhealthexpo.com/events/healthcare/dubai/en/home.html",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "ICT&health World Conference 2027",
+  "baslangic": "2027-01-26",
+  "bitis": "2027-01-28",
+  "sehir": "Maastricht",
+  "ulke": "Hollanda",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "telesaglik"
+  ],
+  "aciklama": "Sağlık yöneticileri, hekimler ve hemşireler için yapay zekâ, sağlık verisi, evde izlem ve uzaktan bakım konulu konferans.",
+  "url": "https://www.icthealth.org/events/icthealth-world-conference-2027/information",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "Bilişimsel Patoloji Çalışma Grubu Uluslararası Webinar 2",
+  "baslangic": "2027-02-03",
+  "bitis": "2027-02-03",
+  "sehir": "",
+  "ulke": "Türkiye",
+  "bicim": "Çevrim içi",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Patoloji Dernekleri Federasyonu çalışma grubunun bilişimsel patolojiyle ilgilenenlere yönelik çevrim içi semineri.",
+  "url": "https://turkpath.org.tr/etkinlikler/pdf-bilisimsel-patoloji-cg-uluslararasi-webinar-2-837",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "ATTD 2027: Diyabette İleri Teknolojiler ve Tedaviler Konferansı",
+  "baslangic": "2027-03-03",
+  "bitis": "2027-03-06",
+  "sehir": "Paris",
+  "ulke": "Fransa",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "giyilebilir",
+   "dijital-saglik"
+  ],
+  "aciklama": "Diyabet alanında çalışan hekim, araştırmacı ve firmalar için yeni tedavi, cihaz ve teknolojilerin ele alındığı konferans.",
+  "url": "https://attd2027.kenes.com/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "Uluslararası Sağlıkta Yapay Zekâ Sempozyumu",
+  "baslangic": "2027-03-23",
+  "bitis": "2027-03-25",
+  "sehir": "Gaziantep",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık çalışanları, akademisyenler ve araştırmacılar için klinik yapay zekâ, sağlık eğitimi, etik ve veri gizliliği sempozyumu.",
+  "url": "https://www.gibtu.edu.tr/Icerik/34669/uluslararasi-saglikta-yapay-zek%C3%A2-sempozyumu",
+  "sonBasvuru": "2027-01-15"
+ },
+ {
+  "ad": "HIMSS27 Küresel Sağlık Konferansı ve Fuarı",
+  "baslangic": "2027-04-05",
+  "bitis": "2027-04-08",
+  "sehir": "Chicago",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlık bilişimi yöneticileri, klinisyenler ve girişimler için eğitim oturumları ve fuarı bir araya getiren konferans.",
+  "url": "https://www.himssconference.com/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "DMEA 2027",
+  "baslangic": "2027-04-13",
+  "bitis": "2027-04-15",
+  "sehir": "Münih",
+  "ulke": "Almanya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Hastaneler, yazılım firmaları ve sağlık bilişimi uzmanları için dijital sağlık fuarı ve kongresi; ilk kez Münih’te.",
+  "url": "https://www.dmea.de/en/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "Expomed Eurasia 2027",
+  "baslangic": "2027-04-15",
+  "bitis": "2027-04-18",
+  "sehir": "İstanbul",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık profesyonelleri ve medikal firmalar için tıbbi cihaz, laboratuvar, ortopedi ve rehabilitasyon ürünleri fuarı.",
+  "url": "http://expomedistanbul.com/en",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "HSIL Hackathon 2027: İstanbul merkezleri",
+  "baslangic": "2027-04-16",
+  "bitis": "2027-04-17",
+  "sehir": "İstanbul",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "Harvard’ın yapay zekâ ve sağlık sistemleri hackathonu; İTÜ ve Koç Üniversitesi merkez, genel başvuru 30 Ocak’a kadar.",
+  "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "Bilişimsel Patoloji Çalıştayı 5",
+  "baslangic": "2027-04-17",
+  "bitis": "2027-04-17",
+  "sehir": "İzmir",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Bilişimsel patolojiyle ilgilenen patologlar ve araştırmacılar için Ege Üniversitesi’nde bir günlük çalıştay.",
+  "url": "https://turkpath.org.tr/etkinlikler/pdf-bilisimsel-patoloji-cg-bilisimsel-patoloji-calistayi-5-838",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "MIE 2027: Avrupa Tıp Bilişimi Konferansı",
+  "baslangic": "2027-04-26",
+  "bitis": "2027-04-30",
+  "sehir": "Tallinn",
+  "ulke": "Estonya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıp bilişimi araştırmacıları ve uygulayıcıları için sağlık verisi, birlikte çalışabilirlik ve yapay zekâ konferansı.",
+  "url": "https://mie2027.efmi.org/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "Biosensors 2027: 37. Yıl Dünya Biyosensör Kongresi",
+  "baslangic": "2027-05-18",
+  "bitis": "2027-05-20",
+  "sehir": "Kyoto",
+  "ulke": "Japonya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "giyilebilir"
+  ],
+  "aciklama": "Biyosensör geliştiren akademisyen ve sanayi araştırmacıları için sözlü ve poster bildirili uluslararası kongre.",
+  "url": "https://www.elsevier.com/en-gb/events/conferences/all/anniversary-world-congress-on-biosensors",
+  "sonBasvuru": "2027-05-01"
+ },
+ {
+  "ad": "WT Wearable Technologies Conference 2027 Hong Kong",
+  "baslangic": "2027-05-20",
+  "bitis": "2027-05-21",
+  "sehir": "",
+  "ulke": "Hong Kong",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "giyilebilir"
+  ],
+  "aciklama": "Giyilebilir teknoloji üreticileri, girişimler ve yatırımcılar için pazar gelişmeleri ve tıbbi uygulamalar konferansı.",
+  "url": "https://wearable-technologies.com/events/wt-wearable-technologies-conference-2027-hong-kong",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "KlinBiS 2027: 1. Ulusal Klinik Kanıt Bilimleri Kongresi",
+  "baslangic": "2027-05-27",
+  "bitis": "2027-05-30",
+  "sehir": "İstanbul",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "Klinik araştırmacılar ve hekimler için yapay zekâ çağında klinik kanıt, dijital sağlık ve gerçek yaşam verisi kongresi.",
+  "url": "https://clinces.com/conferences/istanbul-2027/tr",
+  "sonBasvuru": "2027-02-28"
+ },
+ {
+  "ad": "Hamlyn-MRC Tıbbi Robotik Ortak Sempozyumu 2027",
+  "baslangic": "2027-05-30",
+  "bitis": "2027-06-02",
+  "sehir": "",
+  "ulke": "Hong Kong",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "robotik"
+  ],
+  "aciklama": "Cerrahi ve tıbbi robotlar geliştiren mühendisler ile klinisyenler için çalıştay ve bilimsel oturumlar.",
+  "url": "https://www.hamlynsymposium.org/",
+  "sonBasvuru": "2027-01-14"
+ },
+ {
+  "ad": "RehabWeek 2027",
+  "baslangic": "2027-05-31",
+  "bitis": "2027-06-04",
+  "sehir": "Lozan",
+  "ulke": "İsviçre",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "robotik"
+  ],
+  "aciklama": "Rehabilitasyon teknolojileri ve robotiği üzerine çalışan araştırmacı, klinisyen ve firmalar için ortak kongre haftası.",
+  "url": "https://rehabweek.org/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "HLTH Europe 2027",
+  "baslangic": "2027-06-21",
+  "bitis": "2027-06-24",
+  "sehir": "Amsterdam",
+  "ulke": "Hollanda",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Avrupa’daki sağlık kuruluşları, girişimler, yatırımcılar ve teknoloji firmaları için sağlıkta yenilik buluşması.",
+  "url": "https://hlth.com/events/europe",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "SRS 2027: Dünya Robotik Cerrahi Kongresi",
+  "baslangic": "2027-06-23",
+  "bitis": "2027-06-27",
+  "sehir": "Roma",
+  "ulke": "İtalya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "robotik"
+  ],
+  "aciklama": "Robotik Cerrahi Derneği’nin (SRS) robotik cerrahiyle ilgilenen cerrahlar ve ekipleri için yıllık dünya kongresi.",
+  "url": "https://srsrome2027.com/",
+  "sonBasvuru": "2027-01-18"
+ },
+ {
+  "ad": "AIME 2027: Tıpta Yapay Zekâ Konferansı",
+  "baslangic": "2027-07-05",
+  "bitis": "2027-07-08",
+  "sehir": "Amsterdam",
+  "ulke": "Hollanda",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıpta yapay zekâ yöntemleri geliştiren araştırmacılar ve klinisyenler için hakemli bildirilerle bilimsel konferans.",
+  "url": "https://aime27.aimedicine.info/",
+  "sonBasvuru": "2027-01-31"
+ },
+ {
+  "ad": "IEEE EMBC 2027",
+  "baslangic": "2027-07-11",
+  "bitis": "2027-07-15",
+  "sehir": "",
+  "ulke": "Singapur",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "giyilebilir",
+   "yapay-zeka",
+   "robotik"
+  ],
+  "aciklama": "Biyomedikal mühendisleri ve araştırmacılar için tıp ve biyoloji mühendisliğinin tüm alanlarını kapsayan yıllık konferans.",
+  "url": "https://embc.embs.org/2027/",
+  "sonBasvuru": "2027-01-24"
+ },
+ {
+  "ad": "MEDINFO 2027: Dünya Tıp ve Sağlık Bilişimi Kongresi",
+  "baslangic": "2027-08-29",
+  "bitis": "2027-09-02",
+  "sehir": "Dubai",
+  "ulke": "Birleşik Arap Emirlikleri",
+  "bicim": "Karma",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıp ve sağlık bilişimi araştırmacıları ile uygulayıcıları için dünya kongresi; ana oturumlar çevrim içi de yayımlanacak.",
+  "url": "https://medinfo-2027.org/",
+  "sonBasvuru": "2027-01-31"
+ },
+ {
+  "ad": "BEC2027: 9. Ulusal Biyomühendislik Kongresi",
+  "baslangic": "2027-09-01",
+  "bitis": "2027-09-04",
+  "sehir": "İzmir",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "giyilebilir",
+   "yapay-zeka"
+  ],
+  "aciklama": "Araştırmacı, sanayi temsilcisi ve lisansüstü öğrenciler için biyosensör, biyomedikal sistem ve yapay zekâ konulu kongre.",
+  "url": "https://www.biyomuhendislikkongresi.org/",
+  "sonBasvuru": "2027-05-01"
+ },
+ {
+  "ad": "REHACARE 2027",
+  "baslangic": "2027-09-15",
+  "bitis": "2027-09-18",
+  "sehir": "Düsseldorf",
+  "ulke": "Almanya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Engelli bireyler, bakım verenler ve sektör çalışanları için rehabilitasyon, bakım ve yardımcı cihaz fuarı.",
+  "url": "https://www.rehacare.com/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "MICCAI 2027",
+  "baslangic": "2027-09-27",
+  "bitis": "2027-10-01",
+  "sehir": "Auckland",
+  "ulke": "Yeni Zelanda",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka",
+   "robotik"
+  ],
+  "aciklama": "Tıbbi görüntüleme, yapay zekâ ve bilgisayar destekli girişim araştırmacıları için yıllık bilimsel konferans.",
+  "url": "https://conferences.miccai.org/2027/en/",
+  "sonBasvuru": ""
+ },
+ {
+  "ad": "MEDICA 2027",
+  "baslangic": "2027-11-15",
+  "bitis": "2027-11-18",
+  "sehir": "Düsseldorf",
+  "ulke": "Almanya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Üretici, hastane ve distribütörler için tıbbi cihaz, laboratuvar ve dijital sağlık ürünlerini buluşturan ihtisas fuarı.",
+  "url": "https://www.medica-tradefair.com/",
+  "sonBasvuru": ""
+ }
+]

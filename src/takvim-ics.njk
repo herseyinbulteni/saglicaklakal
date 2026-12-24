@@ -1,0 +1,19 @@
+---
+permalink: /takvim.ics
+---
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saglicakla Kal//Takvim//TR
+X-WR-CALNAME:Sağlıcakla Kal etkinlik takvimi
+{%- for e in etkinlikler %}
+BEGIN:VEVENT
+UID:{{ e.ad | adres }}-{{ e.baslangic }}@saglicaklakal.com
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:{{ e.baslangic | icsGun }}
+DTEND;VALUE=DATE:{{ e.bitis | icsGun(1) }}
+SUMMARY:{{ e.ad | icsMetin | safe }}
+LOCATION:{{ (e.sehir + ", " + e.ulke) | icsMetin | safe }}
+URL:{{ e.url | safe }}
+END:VEVENT
+{%- endfor %}
+END:VCALENDAR

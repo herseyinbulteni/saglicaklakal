@@ -1,0 +1,13 @@
+---
+layout: temel.njk
+title: Etkinlik takvimi
+ozet: 2027’de sağlık teknolojileri alanındaki kongre, fuar ve toplantılar. Tarihler etkinliklerin kendi sitelerinden alındı.
+permalink: /takvim/
+---
+{% from "parca.njk" import etkinlik, suzgec %}
+<header class="sayfa-bas"><h1>Etkinlik takvimi</h1><p>{{ ozet }}</p></header>
+<div class="sayfa-govde">
+{{ suzgec(kategoriler, "Etkinlik ya da şehir ara", true) }}
+{% for a in etkinlikler | aylar %}<section data-grup><h2>{{ a.ad }}</h2><ul class="etkinlikler">{% for e in a.ogeler %}{{ etkinlik(e) }}{% endfor %}</ul></section>{% endfor %}
+<p class="aciklama">Kayıt olmadan ya da bilet almadan önce tarihi etkinliğin kendi sayfasından yeniden kontrol edin. Hepsini takviminize eklemek için <a href="/takvim.ics">takvim dosyasını</a> kullanabilirsiniz.</p>
+</div>

@@ -3,6 +3,7 @@ title: Hekime yapay zekâ desteği güvenli çıktı, sonucu değiştirmedi
 ozet: Kenya’da 9.691 hastayla yapılan çalışmada, dil modeli kullanan klinisyenlerle kullanmayanlar arasında anlamlı fark bulunmadı.
 date: 2026-12-24T10:30:00+03:00
 kategori: yapay-zeka
+bilim: true
 cizim: isik
 kaynaklar:
   - { ad: "Agweyu ve ark., Nature Medicine, 26 Haziran 2026", url: "https://doi.org/10.1038/s41591-026-04503-6" }

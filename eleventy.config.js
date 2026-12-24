@@ -3,9 +3,7 @@ import path from "node:path";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { Resvg } from "@resvg/resvg-js";
 import kategoriler from "./src/_data/kategoriler.js";
-import { kapak, zemin } from "./lib/kapak.js";
-
-const ACIK_ZEMIN = new Set(["#f4b233", "#b7cc6b", "#a9cdf5", "#f7cfd8", "#ffffff"]);
+import { kapak } from "./lib/kapak.js";
 
 export default function (cfg) {
   cfg.addPlugin(HtmlBasePlugin);
@@ -19,11 +17,40 @@ export default function (cfg) {
   });
 
   cfg.addShortcode("kapak", (h) => kapak(h.data.cizim, h.data.kategori, h.fileSlug));
-  cfg.addFilter("zemin", (h) => zemin(h.data.cizim, h.data.kategori));
-  cfg.addFilter("yaziRengi", (h) => (ACIK_ZEMIN.has(zemin(h.data.cizim, h.data.kategori)) ? "koyu" : "acik"));
   cfg.addFilter("kategori", (slug) => kategoriler.find((k) => k.slug === slug));
+  cfg.addFilter("konuda", (liste, slug, n) => liste.filter((x) => x.konular?.includes(slug)).slice(0, n));
+  cfg.addFilter("terimde", (liste, slug) => liste.filter((x) => x.konu === slug));
+  cfg.addFilter("grupla", (liste, alan) => {
+    const g = new Map();
+    for (const x of liste) g.set(x[alan], [...(g.get(x[alan]) ?? []), x]);
+    return [...g].map(([ad, ogeler]) => ({ ad, ogeler }));
+  });
+  cfg.addFilter("yonde", (liste, yon, n) => liste.filter((x) => x.yon === yon).slice(0, n));
+  cfg.addFilter("bilim", (liste) => liste.filter((h) => h.data.bilim));
+  cfg.addFilter("rehber", (liste) => liste.filter((h) => h.data.tur === "Rehber"));
+  cfg.addFilter("guncel", (liste) => liste.filter((h) => h.data.tur !== "Rehber"));
+  cfg.addFilter("adsiz", (liste, urller) => liste.filter((h) => !urller.includes(h.url)));
+  cfg.addFilter("adresler", (liste) => liste.map((h) => h.url));
+  cfg.addFilter("adres", (s) => s.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""));
+  cfg.addFilter("basharf", (ad) => ad.replace(/\b(Prof|Doç|Dr|Uzm|Öğr|Üyesi)\.?\s*/g, "").split(/\s+/).filter(Boolean).map((p) => p[0]).filter((_, i, a) => i === 0 || i === a.length - 1).join("").toLocaleUpperCase("tr"));
+  const gun = (d, o) => new Intl.DateTimeFormat("tr-TR", { timeZone: "UTC", ...o }).format(new Date(d));
+  cfg.addFilter("aralik", (e) => {
+    const ayni = e.baslangic === e.bitis, ay = e.baslangic.slice(0, 7) === e.bitis.slice(0, 7);
+    if (ayni) return gun(e.baslangic, { day: "numeric", month: "long" });
+    return ay ? `${gun(e.baslangic, { day: "numeric" })}-${gun(e.bitis, { day: "numeric", month: "long" })}` : `${gun(e.baslangic, { day: "numeric", month: "long" })} - ${gun(e.bitis, { day: "numeric", month: "long" })}`;
+  });
+  cfg.addFilter("gunAy", (d) => gun(d, { day: "numeric", month: "long", year: "numeric" }));
+  cfg.addFilter("aylar", (liste) => {
+    const g = new Map();
+    for (const e of [...liste].sort((a, b) => a.baslangic.localeCompare(b.baslangic))) {
+      const ad = gun(e.baslangic, { month: "long", year: "numeric" });
+      g.set(ad, [...(g.get(ad) ?? []), e]);
+    }
+    return [...g].map(([ad, ogeler]) => ({ ad, ogeler }));
+  });
+  cfg.addFilter("icsGun", (d, ek = 0) => new Date(Date.parse(d) + ek * 864e5).toISOString().slice(0, 10).replace(/-/g, ""));
+  cfg.addFilter("icsMetin", (s) => s.replace(/([\\;,])/g, "\\$1"));
   cfg.addFilter("kategoride", (liste, slug) => liste.filter((h) => h.data.kategori === slug));
-  cfg.addFilter("haric", (liste, url) => liste.filter((h) => h.url !== url));
   cfg.addFilter("ilk", (liste, n) => liste.slice(0, n));
   cfg.addFilter("atla", (liste, n) => liste.slice(n));
   cfg.addFilter("oneCikan", (liste) => liste.find((h) => h.data.manset) ?? liste[0]);

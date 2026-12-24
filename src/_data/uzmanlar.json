@@ -1,0 +1,717 @@
+[
+ {
+  "ad": "Canan Dağdeviren",
+  "unvan": "MIT Media Lab doçenti, Conformable Decoders grubunun yöneticisi",
+  "ulke": "ABD",
+  "konular": [
+   "giyilebilir"
+  ],
+  "neden": "Vücuda uyum sağlayan ultrason yamaları ve esnek sensörler geliştiriyor. Giyilebilir görüntülemenin hangi aşamada olduğunu gösteriyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.media.mit.edu/people/canand/overview/"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/dagdevirencanan"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/canandagdeviren/"
+   },
+   {
+    "tur": "YouTube (laboratuvar)",
+    "url": "https://www.youtube.com/c/conformabledecoders"
+   }
+  ]
+ },
+ {
+  "ad": "Eric Topol",
+  "unvan": "Scripps Research Translasyonel Tıp Bölümü başkanı, Scripps Research Translational Institute kurucu direktörü",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "neden": "Kardiyolog ve yazar. Tıpta yapay zekâ ve dijital sağlık araştırmalarını Ground Truths bülteninde kaynaklarıyla yorumluyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.scripps.edu/faculty/topol/"
+   },
+   {
+    "tur": "Kişisel site",
+    "url": "https://drerictopol.com/"
+   },
+   {
+    "tur": "Bülten",
+    "url": "https://erictopol.substack.com/"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/EricTopol"
+   },
+   {
+    "tur": "Bluesky",
+    "url": "https://bsky.app/profile/erictopol.bsky.social"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/eric-topol-md-b83a7317/"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/@EricTopolSRTI"
+   }
+  ]
+ },
+ {
+  "ad": "Metin Sitti",
+  "unvan": "Koç Üniversitesi rektörü ve profesörü",
+  "ulke": "Türkiye",
+  "konular": [
+   "robotik"
+  ],
+  "neden": "Vücut içinde çalışmak üzere tasarlanan kablosuz minyatür tıbbi robotları araştırıyor. Mikrorobotikte laboratuvar aşamasındaki işleri takip etmeyi sağlıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.ku.edu.tr/en/news/?detail=true&id=b659ef9d-fdd2-48d1-aca9-044bd0762e85&page_title=prof-dr-metin-sitti-named-a-highly-cited-researcher-for-the-sixth-consecutive-year"
+   }
+  ]
+ },
+ {
+  "ad": "Marzyeh Ghassemi",
+  "unvan": "MIT Elektrik Mühendisliği ve Bilgisayar Bilimi doçenti, Healthy ML grubunun yöneticisi",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "neden": "Sağlıkta kullanılan yapay zekâ modellerinin farklı hasta gruplarında nasıl hata yaptığını inceliyor. Yanlılık ve güvenlik tartışmasını izletiyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://healthyml.org/marzyeh/"
+   }
+  ]
+ },
+ {
+  "ad": "Şuayıp Birinci",
+  "unvan": "T.C. Sağlık Bakan Yardımcısı",
+  "ulke": "Türkiye",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik"
+  ],
+  "neden": "Bakanlığın sağlıkta dijital dönüşüm çalışmalarını yürütüyor. Kamunun dijital sağlık projelerine ilişkin duyurular ilk elden izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.saglik.gov.tr/EN-44974/assoc-prof-suayip-birinci.html"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/suayipbirinci"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://tr.linkedin.com/in/drsuayipbirinci"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/drsuayip/"
+   }
+  ]
+ },
+ {
+  "ad": "Trisha Greenhalgh",
+  "unvan": "Oxford Üniversitesi birinci basamak sağlık bilimleri profesörü",
+  "ulke": "Birleşik Krallık",
+  "konular": [
+   "telesaglik",
+   "dijital-saglik"
+  ],
+  "neden": "Uzaktan ve görüntülü muayenenin aile hekimliğinde nasıl işlediğini araştırıyor. Uzaktan muayenenin güvenliği ve sınırları üzerine yayın yapıyor.",
+  "baglantilar": [
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/trish-greenhalgh-08752569/"
+   }
+  ]
+ },
+ {
+  "ad": "Çiğdem Gündüz Demir",
+  "unvan": "Koç Üniversitesi Bilgisayar Mühendisliği profesörü, Yapay Zekâ Merkezi direktörü",
+  "ulke": "Türkiye",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "neden": "Tıbbi görüntülerde hücre ve doku analizi için derin öğrenme yöntemleri geliştiriyor. Sayfasında yayınlar ve kod paketleri yer alıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://mysite.ku.edu.tr/cgunduz/"
+   }
+  ]
+ },
+ {
+  "ad": "John A. Rogers",
+  "unvan": "Northwestern Üniversitesi malzeme bilimi, biyomedikal mühendislik ve nörolojik cerrahi profesörü",
+  "ulke": "ABD",
+  "konular": [
+   "giyilebilir"
+  ],
+  "neden": "Cilde yapışan yumuşak elektronik ve ter sensörleri geliştiriyor. Esnek tıbbi cihazların laboratuvardan kliniğe geçişi izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/rogers-john.html"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://rogersgroup.northwestern.edu/"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/john-rogers-60b4269b/"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/ProfJohnARogers"
+   }
+  ]
+ },
+ {
+  "ad": "Aydogan Ozcan",
+  "unvan": "UCLA Elektrik ve Bilgisayar Mühendisliği profesörü",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "neden": "Hesaplamalı mikroskopi, optik yapay zekâ ve taşınabilir tanı araçları üzerine çalışıyor. Laboratuvar görüntülemesinin nasıl değiştiği izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://samueli.ucla.edu/people/aydogan-ozcan/"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://research.seas.ucla.edu/ozcan/"
+   }
+  ]
+ },
+ {
+  "ad": "Fırat Güder",
+  "unvan": "Imperial College London Biyomühendislik Bölümü profesörü",
+  "ulke": "Birleşik Krallık",
+  "konular": [
+   "giyilebilir"
+  ],
+  "neden": "Biyolojik ve kimyasal sistemleri bilgisayara bağlayan sensörler geliştiriyor. Giyilebilir ve düşük maliyetli algılayıcılara dair yayınlar paylaşılıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://profiles.imperial.ac.uk/f.guder"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://grg.ac/"
+   },
+   {
+    "tur": "X (laboratuvar)",
+    "url": "https://x.com/guderesearch"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/f%C4%B1rat-g%C3%BCder-8a986b66/"
+   },
+   {
+    "tur": "YouTube (laboratuvar)",
+    "url": "https://www.youtube.com/@guderresearchgroup"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?user=BNqAGkYAAAAJ&hl=en"
+   }
+  ]
+ },
+ {
+  "ad": "Can Dincer",
+  "unvan": "Münih Teknik Üniversitesi (TUM) Sağlık için Sensörler ve Giyilebilir Teknolojiler profesörü",
+  "ulke": "Almanya",
+  "konular": [
+   "giyilebilir"
+  ],
+  "neden": "Tek kullanımlık ve giyilebilir biyosensörler ile hasta başı testler üzerine çalışıyor. Biyosensörlerin neyi ölçebildiğini anlamaya yarıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.professoren.tum.de/en/dincer-can"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.de/citations?hl=en&user=tpM50n4AAAAJ"
+   }
+  ]
+ },
+ {
+  "ad": "Volkan Patoğlu",
+  "unvan": "Sabancı Üniversitesi Mekatronik Mühendisliği profesörü",
+  "ulke": "Türkiye",
+  "konular": [
+   "robotik"
+  ],
+  "neden": "Kuvvet geri beslemeli dış iskeletler ve fizik tedavi robotları tasarlıyor. İnsan-robot etkileşiminin rehabilitasyondaki yerini gösteriyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://fens.sabanciuniv.edu/en/faculty-members/detail/1109"
+   },
+   {
+    "tur": "Kişisel site",
+    "url": "https://myweb.sabanciuniv.edu/vpatoglu/"
+   }
+  ]
+ },
+ {
+  "ad": "Hatice Köse",
+  "unvan": "İstanbul Teknik Üniversitesi Yapay Zekâ ve Veri Mühendisliği profesörü",
+  "ulke": "Türkiye",
+  "konular": [
+   "robotik",
+   "yapay-zeka"
+  ],
+  "neden": "Otizmli ve işitme engelli çocuklarla kullanılan sosyal robotları araştırıyor. Robotların çocuk rehabilitasyonunda nasıl denendiğini gösteriyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://humanoid.itu.edu.tr/about-us/people"
+   },
+   {
+    "tur": "Instagram (laboratuvar)",
+    "url": "https://www.instagram.com/roborehab"
+   }
+  ]
+ },
+ {
+  "ad": "Hakkı Muammer Karakaş",
+  "unvan": "Türkiye Sağlık Veri Araştırmaları ve Yapay Zekâ Uygulamaları Enstitüsü (TÜYZE) Başkanı",
+  "ulke": "Türkiye",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "neden": "Sağlık verisi ve yapay zekâ alanında kamu Ar-Ge’si yürüten enstitüyü yönetiyor. Enstitü sayfasında projeler, raporlar ve etkinlikler duyuruluyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://tuyze.tuseb.gov.tr/kurumsal/ekibimiz"
+   },
+   {
+    "tur": "Merkez sitesi",
+    "url": "https://tuyze.tuseb.gov.tr/"
+   }
+  ]
+ },
+ {
+  "ad": "Ulaş Bağcı",
+  "unvan": "Northwestern Üniversitesi radyoloji doçenti, Machine and Hybrid Intelligence Lab yöneticisi",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "neden": "Radyoloji görüntülerinde yapay zekâ ile uzman kararını birleştiren yöntemler geliştiriyor. Pankreas ve prostat görüntüleme çalışmaları izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://bagcilab.com/people"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/ulasbagci/"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?user=9LUdPM4AAAAJ&hl=en"
+   }
+  ]
+ },
+ {
+  "ad": "Barış Türkbey",
+  "unvan": "ABD Ulusal Kanser Enstitüsü (NCI) Moleküler Görüntüleme Birimi kıdemli klinisyeni",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "neden": "Prostat MR görüntüleme ve makine öğrenmesi üzerine çalışıyor. Yapay zekânın kanser görüntülemede nasıl sınandığını gösteren yayınlar yapıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://ccr.cancer.gov/staff-directory/ismail-baris-turkbey"
+   }
+  ]
+ },
+ {
+  "ad": "Özlem Uzuner",
+  "unvan": "George Mason Üniversitesi Bilgi Bilimleri ve Teknolojisi Bölümü başkanı, profesör",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "neden": "Doktor notlarından bilgi çıkaran doğal dil işleme yöntemleri geliştiriyor. Hasta kayıtlarında gizlilik ve kimliksizleştirme konularını da çalışıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://ist.gmu.edu/profiles/ouzuner"
+   }
+  ]
+ },
+ {
+  "ad": "Hatice Ceylan Koydemir",
+  "unvan": "Texas A&M Üniversitesi Biyomedikal Mühendisliği doktor öğretim üyesi",
+  "ulke": "ABD",
+  "konular": [
+   "giyilebilir",
+   "dijital-saglik"
+  ],
+  "neden": "Taşınabilir ve giyilebilir algılama ile görüntüleme cihazları geliştiriyor. Enfeksiyon takibi için sensör çalışmaları izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://engineering.tamu.edu/biomedical/profiles/koydemir-hatice.html"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://integrateddevices.engr.tamu.edu/"
+   },
+   {
+    "tur": "LinkedIn (laboratuvar)",
+    "url": "https://www.linkedin.com/in/integrated-biomedical-sensing-and-imaging-laboratory-7a2054239/"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?user=TK6ctt4AAAAJ&hl=en"
+   }
+  ]
+ },
+ {
+  "ad": "Robert Wachter",
+  "unvan": "UCSF Tıp Bölümü başkanı ve profesörü",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "neden": "Yapay zekânın hastanelere girişini anlatan “A Giant Leap” kitabının yazarı. Bülteninde bu araçların klinikteki kullanımını tartışıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://profiles.ucsf.edu/robert.wachter"
+   },
+   {
+    "tur": "Bülten",
+    "url": "https://robertwachter.substack.com/"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/bob_wachter"
+   },
+   {
+    "tur": "Bluesky",
+    "url": "https://bsky.app/profile/bobwachter.bsky.social"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/robert-wachter-3102b963/"
+   }
+  ]
+ },
+ {
+  "ad": "Bertalan Meskó",
+  "unvan": "The Medical Futurist Institute direktörü",
+  "ulke": "Macaristan",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "neden": "Dijital sağlık teknolojilerinin hekimliğe etkisini inceliyor. Genel okura yönelik yazı, video ve analizler yayımlıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kişisel site",
+    "url": "https://medicalfuturist.com/about-bertalan-mesko"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/bertalanmesko"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/Berci"
+   },
+   {
+    "tur": "YouTube",
+    "url": "https://www.youtube.com/c/medicalfuturist"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/themedicalfuturist/"
+   }
+  ]
+ },
+ {
+  "ad": "Zhenan Bao",
+  "unvan": "Stanford Üniversitesi kimya mühendisliği profesörü, eWEAR girişiminin direktörü",
+  "ulke": "ABD",
+  "konular": [
+   "giyilebilir"
+  ],
+  "neden": "Deriden esinlenen esnek elektronik malzemeler geliştiriyor. Yapay deri ve giyilebilir sensörlerin malzeme tarafını öğrenmeye yarıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://profiles.stanford.edu/zhenan-bao"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://baogroup.stanford.edu/"
+   }
+  ]
+ },
+ {
+  "ad": "Wei Gao",
+  "unvan": "Caltech Tıp Mühendisliği profesörü",
+  "ulke": "ABD",
+  "konular": [
+   "giyilebilir",
+   "robotik"
+  ],
+  "neden": "Terdeki biyobelirteçleri ölçen giyilebilir sensörler ve mikrorobotlar geliştiriyor. Kan almadan ölçüm araştırmalarının durumunu gösteriyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.eas.caltech.edu/people/weigao"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://www.gao.caltech.edu/"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/wei-gao-8baba723/"
+   },
+   {
+    "tur": "X (laboratuvar)",
+    "url": "https://x.com/WeiGaoLab"
+   }
+  ]
+ },
+ {
+  "ad": "Rosalind Picard",
+  "unvan": "MIT Media Lab profesörü, Affective Computing grubunun kurucusu ve yöneticisi",
+  "ulke": "ABD",
+  "konular": [
+   "giyilebilir",
+   "yapay-zeka"
+  ],
+  "neden": "Giyilebilir sensörlerle stres, duygu durumu ve nöbet takibi üzerine çalışıyor. Bilek cihazı verisinin nasıl yorumlandığını gösteriyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.media.mit.edu/people/picard/overview/"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/rosalindpicard"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?hl=en&user=1-hcASEAAAAJ"
+   }
+  ]
+ },
+ {
+  "ad": "Suchi Saria",
+  "unvan": "Johns Hopkins Üniversitesi Machine Learning and Healthcare Lab direktörü, Bayesian Health kurucusu ve CEO’su",
+  "ulke": "ABD",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "neden": "Hastanede sepsis gibi durumları erken fark etmeye yönelik yapay zekâ sistemleri geliştiriyor. Bu alanda kurduğu bir şirketi de var.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.cs.jhu.edu/faculty/suchi-saria/"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/suchisaria"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?user=FZLHMv8AAAAJ&hl=en"
+   }
+  ]
+ },
+ {
+  "ad": "Allison Okamura",
+  "unvan": "Stanford Üniversitesi makine mühendisliği profesörü, CHARM Lab",
+  "ulke": "ABD",
+  "konular": [
+   "robotik"
+  ],
+  "neden": "Dokunma geri bildirimi, cerrahi robotlar ve rehabilitasyon robotları üzerine çalışıyor. Robotla ameliyatta dokunma hissi konusunu açıklıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://profiles.stanford.edu/allison-okamura"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://charm.stanford.edu/Main/AllisonOkamura"
+   },
+   {
+    "tur": "YouTube (laboratuvar)",
+    "url": "https://www.youtube.com/channel/UC_L3pNslH0J3znNsL3CbFYQ"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?user=lD4Yjn4AAAAJ&hl=en"
+   }
+  ]
+ },
+ {
+  "ad": "Conor Walsh",
+  "unvan": "Harvard Üniversitesi mühendislik ve uygulamalı bilimler profesörü, Harvard Biodesign Lab",
+  "ulke": "ABD",
+  "konular": [
+   "robotik",
+   "giyilebilir"
+  ],
+  "neden": "Yürümeye ve kol hareketine destek olan yumuşak giyilebilir robotlar geliştiriyor. İnme sonrası rehabilitasyon teknolojileri izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://seas.harvard.edu/person/conor-walsh"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://biodesign.seas.harvard.edu/"
+   },
+   {
+    "tur": "X (laboratuvar)",
+    "url": "https://x.com/harbiodeslab"
+   },
+   {
+    "tur": "YouTube (laboratuvar)",
+    "url": "https://www.youtube.com/user/HarvardBiodesignLab"
+   }
+  ]
+ },
+ {
+  "ad": "Anthony Smith",
+  "unvan": "Queensland Üniversitesi Centre for Online Health direktörü, profesör",
+  "ulke": "Avustralya",
+  "konular": [
+   "telesaglik"
+  ],
+  "neden": "Telesağlık hizmetlerinin uygulanması ve değerlendirilmesi üzerine çalışıyor. Journal of Telemedicine and Telecare dergisinin baş editörü.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://about.uq.edu.au/experts/1081"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://au.linkedin.com/in/anthony-smith-4a29a520"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?user=oa6M3z0AAAAJ&hl=en"
+   }
+  ]
+ },
+ {
+  "ad": "Joseph Kvedar",
+  "unvan": "Harvard Tıp Fakültesi dermatoloji profesörü, npj Digital Medicine baş editörü",
+  "ulke": "ABD",
+  "konular": [
+   "telesaglik",
+   "dijital-saglik"
+  ],
+  "neden": "Evden izlem ve telesağlık üzerine yazıyor. Dijital tıp araştırmalarında hangi kanıtların tartışıldığını izlemeye yarıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kişisel site",
+    "url": "https://www.joekvedar.com/"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/jkvedar"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/joekvedar/"
+   },
+   {
+    "tur": "Instagram",
+    "url": "https://www.instagram.com/drkvedar/"
+   }
+  ]
+ },
+ {
+  "ad": "Eleni Linos",
+  "unvan": "Stanford Dijital Sağlık Merkezi direktörü, dermatoloji ve epidemiyoloji profesörü",
+  "ulke": "ABD",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik"
+  ],
+  "neden": "Teknolojinin sağlık hizmetine ve yaşlı hastalara etkisini araştırıyor. Merkezin hesaplarında dijital sağlık raporları ve etkinlikleri duyuruluyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://profiles.stanford.edu/eleni-linos"
+   },
+   {
+    "tur": "Merkez sitesi",
+    "url": "https://cdh.stanford.edu/"
+   },
+   {
+    "tur": "X (merkez)",
+    "url": "https://x.com/StanfordCDH"
+   },
+   {
+    "tur": "Bluesky (merkez)",
+    "url": "https://bsky.app/profile/stanfordcdh.bsky.social"
+   },
+   {
+    "tur": "LinkedIn (merkez)",
+    "url": "https://www.linkedin.com/company/stanford-center-for-digital-health/"
+   }
+  ]
+ },
+ {
+  "ad": "Alain Labrique",
+  "unvan": "Dünya Sağlık Örgütü Veri, Dijital Sağlık, Analitik ve Yapay Zekâ Bölümü direktörü",
+  "ulke": "İsviçre",
+  "konular": [
+   "dijital-saglik",
+   "telesaglik",
+   "yapay-zeka"
+  ],
+  "neden": "DSÖ’nün dijital sağlık ve yapay zekâ çalışmalarını yönetiyor. Ülkelere yönelik rehber, strateji ve toplantı duyurularını paylaşıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://www.who.int/teams/digital-health-and-innovation"
+   },
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/in/alain-labrique-a678a7/"
+   }
+  ]
+ }
+]
