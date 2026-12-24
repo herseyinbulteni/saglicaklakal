@@ -1,0 +1,10 @@
+---
+permalink: /akis.xml
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="tr">
+<title>{{ site.ad }}</title><subtitle>{{ site.aciklama }}</subtitle>
+<link href="{{ site.url }}/akis.xml" rel="self"/><link href="{{ site.url }}/"/><id>{{ site.url }}/</id>
+<updated>{{ collections.haberler[0].date | iso }}</updated><author><name>{{ site.ad }}</name></author>
+{% for h in collections.haberler | ilk(30) %}<entry><title>{{ h.data.title }}</title><link href="{{ site.url }}{{ h.url }}"/><id>{{ site.url }}{{ h.url }}</id><updated>{{ h.date | iso }}</updated><summary>{{ h.data.ozet }}</summary></entry>
+{% endfor %}</feed>

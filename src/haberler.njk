@@ -1,0 +1,14 @@
+---
+layout: temel.njk
+title: Tüm haberler
+permalink: /haberler/
+---
+<header class="sayfa-bas"><h1>Tüm haberler</h1>
+<form class="ara genis" role="search"><label for="q">Başlıkta ve özette ara</label><input id="q" name="q" type="search" autocomplete="off"></form></header>
+<p id="durum" class="bos" role="status" hidden></p>
+<ul class="satirlar arsiv">
+{% for h in collections.haberler %}{% set k = h.data.kategori | kategori %}
+  <li data-ara="{{ h.data.title }} {{ h.data.ozet }} {{ k.ad }}"><a href="{{ h.url }}"><span class="minik">{% kapak h %}</span><span><strong>{{ h.data.title }}</strong><span>{{ h.data.ozet }}</span><small>{{ k.ad }}, {{ h.date | tarih }}</small></span></a></li>
+{% endfor %}
+</ul>
+<script src="/assets/ara.js" defer></script>

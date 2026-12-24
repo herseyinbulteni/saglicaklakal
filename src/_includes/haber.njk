@@ -1,0 +1,31 @@
+---
+layout: temel.njk
+---
+{% set k = kategori | kategori %}
+{% set ben = { data: { cizim: cizim, kategori: kategori }, fileSlug: page.fileSlug } %}
+<article class="haber">
+  <header>
+    <p class="kunye"><a href="/konu/{{ k.slug }}/" style="--k:{{ k.renk }}">{{ k.ad }}</a> <time datetime="{{ page.date | iso }}">{{ page.date | tarih }}</time>{% if tur %} <span>{{ tur }}</span>{% endif %}</p>
+    <h1>{{ title }}</h1>
+    <p class="spot">{{ ozet }}</p>
+  </header>
+  <div class="haber-gorsel" style="background:{{ ben | zemin }}">{% kapak ben %}</div>
+  <div class="metin">
+    {{ content | safe }}
+    <p class="imza">Sağlıcakla kal.<svg viewBox="0 0 100 50" aria-hidden="true"><path d="M12 4A38 38 0 0 0 88 4" fill="none" stroke="currentColor" stroke-width="22"/></svg></p>
+    {% if kaynaklar %}
+    <section class="kaynaklar">
+      <h2>{{ "Daha fazla okuma" if tur == "Rehber" else "Kaynaklar" }}</h2>
+      <ul>{% for s in kaynaklar %}<li><a href="{{ s.url }}" rel="noopener">{{ s.ad }}</a></li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+  </div>
+</article>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"{{ 'Article' if tur == 'Rehber' else 'NewsArticle' }}","headline":{{ title | json | safe }},"description":{{ ozet | json | safe }},"datePublished":"{{ page.date | iso }}","inLanguage":"tr","image":"{{ site.url }}/paylasim/{{ page.fileSlug }}.png","mainEntityOfPage":"{{ site.url }}{{ page.url }}","publisher":{"@type":"Organization","name":"{{ site.ad }}","url":"{{ site.url }}"}}</script>
+{% from "kart.njk" import kart %}
+<section class="devam">
+  <h2>Sıradaki haberler</h2>
+  <div class="uclu">
+  {% for h in collections.haberler | haric(page.url) | ilk(3) %}{{ kart(h, h.data.kategori | kategori) }}{% endfor %}
+  </div>
+</section>

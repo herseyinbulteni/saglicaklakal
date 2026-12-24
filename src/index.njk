@@ -1,0 +1,41 @@
+---
+layout: temel.njk
+---
+{% from "kart.njk" import kart %}
+{% set m = collections.haberler | oneCikan %}
+{% set kalan = collections.haberler | haric(m.url) %}
+<h1 class="gizli">Sağlıcakla Kal: sağlık teknolojilerinden haberler</h1>
+<article class="manset {{ m | yaziRengi }}" style="background:{{ m | zemin }}">
+  <div class="manset-yazi">
+    <h2><a href="{{ m.url }}">{{ m.data.title }}</a></h2>
+    <p>{{ m.data.ozet }}</p>
+  </div>
+  <div class="manset-gorsel">{% kapak m %}</div>
+</article>
+
+<section class="ikili" aria-label="Öne çıkanlar">
+{% for h in kalan | ilk(2) %}{{ kart(h, h.data.kategori | kategori, "buyuk") }}{% endfor %}
+</section>
+
+<section class="uclu ana" aria-label="Son haberler">
+{% for h in kalan | atla(2) | ilk(3) %}{{ kart(h, h.data.kategori | kategori) }}{% endfor %}
+</section>
+
+<div class="son">
+  <section>
+    <h2>Gözden kaçmasın</h2>
+    <ul class="satirlar">
+    {% for h in kalan | atla(5) | ilk(8) %}
+      <li><a href="{{ h.url }}"><span class="minik">{% kapak h %}</span><span><strong>{{ h.data.title }}</strong><span>{{ h.data.ozet }}</span></span></a></li>
+    {% endfor %}
+    </ul>
+  </section>
+  <section class="konular">
+    <h2>Konular</h2>
+    <ul>
+    {% for k in kategoriler %}
+      <li><a href="/konu/{{ k.slug }}/"><svg viewBox="0 0 100 50" aria-hidden="true"><path d="M12 4A38 38 0 0 0 88 4" fill="none" stroke="{{ k.renk }}" stroke-width="22"/></svg>{{ k.ad }}</a></li>
+    {% endfor %}
+    </ul>
+  </section>
+</div>

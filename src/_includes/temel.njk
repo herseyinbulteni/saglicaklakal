@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set baslikTam = (title + " | " + site.ad) if title else (site.ad + ": sağlık teknolojilerinden haberler") %}
+{%- set ozetTam = ozet or site.aciklama %}
+<title>{{ baslikTam }}</title>
+<meta name="description" content="{{ ozetTam }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:site_name" content="{{ site.ad }}">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="{{ title or site.ad }}">
+<meta property="og:description" content="{{ ozetTam }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="{{ 'article' if kategori else 'website' }}">
+{%- set paylasim = page.fileSlug if kategori else (collections.haberler | oneCikan).fileSlug %}
+<meta property="og:image" content="{{ site.url }}/paylasim/{{ paylasim }}.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/assets/simge.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="{{ site.ad }}" href="/akis.xml">
+<link rel="preload" href="/assets/fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/stil.css">
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <a class="logo" href="/" aria-label="Sağlıcakla Kal, ana sayfa">{% include "logo.njk" %}</a>
+  <form class="ara" action="/haberler/" role="search">
+    <label class="gizli" for="ara-ust">Haberlerde ara</label>
+    <input id="ara-ust" name="q" type="search" placeholder="Haberlerde ara">
+  </form>
+  <nav aria-label="Konular">
+    <ul>
+      {%- for k in kategoriler %}
+      <li><a href="/konu/{{ k.slug }}/" style="--k:{{ k.renk }}"{% if page.url == "/konu/" + k.slug + "/" or kategori == k.slug %} aria-current="true"{% endif %}>{{ k.ad }}</a></li>
+      {%- endfor %}
+      <li class="hepsi"><a href="/haberler/"{% if page.url == "/haberler/" %} aria-current="true"{% endif %}>Tüm haberler</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="icerik">
+{{ content | safe }}
+</main>
+<footer class="alt">
+  <div class="alt-ust">
+    <p>{{ site.ad }}, sağlık teknolojilerindeki gelişmeleri kaynağıyla birlikte aktarır. Buradaki yazılar bilgilendirme içindir, hekim muayenesinin ve tıbbi tavsiyenin yerini tutmaz.</p>
+    <ul>
+      <li><a href="/hakkinda/">Hakkında ve yayın ilkeleri</a></li>
+      <li><a href="/haberler/">Tüm haberler</a></li>
+      <li><a href="/akis.xml">RSS</a></li>
+    </ul>
+  </div>
+  <p class="veda" aria-hidden="true">{% include "logo.njk" %}</p>
+</footer>
+</body>
+</html>

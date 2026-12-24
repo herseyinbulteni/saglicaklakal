@@ -1,0 +1,14 @@
+---
+layout: temel.njk
+pagination: { data: kategoriler, size: 1, alias: k }
+permalink: "/konu/{{ k.slug }}/"
+eleventyComputed:
+  title: "{{ k.ad }}"
+  ozet: "{{ k.aciklama }}"
+---
+{% from "kart.njk" import kart %}
+{% set liste = collections.haberler | kategoride(k.slug) %}
+<header class="sayfa-bas"><h1>{{ k.ad }}</h1><p>{{ k.aciklama }}</p></header>
+{% if liste.length %}
+<section class="{{ 'ikili' if liste.length < 3 else 'uclu ana' }}" aria-label="Haberler">{% for h in liste %}{{ kart(h, k, "buyuk" if liste.length < 3 else "") }}{% endfor %}</section>
+{% else %}<p class="bos">Bu konuda henüz haber yok. <a href="/haberler/">Tüm haberlere göz atın.</a></p>{% endif %}
