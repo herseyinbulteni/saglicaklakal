@@ -22,6 +22,17 @@ for (const ad of fs.readdirSync(HABER).filter((a) => a.endsWith(".md"))) {
 }
 if (manset > 1) hata(HABER, `${manset} haberde manset: true var, en çok bir tane olmalı`);
 
+// Girişimcilik kayıtları
+const veri = (ad) => JSON.parse(fs.readFileSync(`src/_data/${ad}.json`, "utf8"));
+for (const [bolum, liste] of Object.entries(veri("girisimcilik"))) for (const x of liste) {
+  const yer = `girisimcilik.json, ${bolum}, ${x.ad ?? x.sirket}`;
+  if (!/^https?:\/\//.test(x.url ?? "")) hata(yer, "bağlantı yok");
+  if (!x.aciklama) hata(yer, "açıklama yok");
+  if (bolum !== "raporlar" && (!x.ulke || !x.konular?.length || x.konular.some((k) => !konular.has(k)))) hata(yer, "ülke ya da konu eksik veya hatalı");
+  if (bolum === "yatirimlar") for (const k of ["tarih", "tutar", "tur", "kaynak"]) if (!x[k]) hata(yer, `${k} eksik`);
+  if (x.tarih && Number.isNaN(Date.parse(x.tarih))) hata(yer, "tarih okunamıyor");
+}
+
 // Derlenmiş sayfalar
 const sayfalar = new Map();
 for (const f of fs.readdirSync(SITE, { recursive: true }).filter((f) => f.endsWith(".html"))) {
@@ -29,7 +40,7 @@ for (const f of fs.readdirSync(SITE, { recursive: true }).filter((f) => f.endsWi
   const metin = fs.readFileSync(path.join(SITE, f), "utf8");
   sayfalar.set(yol, { metin, kimlik: new Set([...metin.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1])) });
 }
-for (const y of ["/", "/haberler/", "/bilim/", "/uzmanlar/", "/kurumlar/", "/takvim/"]) if (!sayfalar.has(y)) hata(y, "sayfa üretilmedi");
+for (const y of ["/", "/haberler/", "/bilim/", "/uzmanlar/", "/kurumlar/", "/girisimcilik/", "/takvim/"]) if (!sayfalar.has(y)) hata(y, "sayfa üretilmedi");
 for (const [yol, { metin }] of sayfalar) {
   if (/\[object Object\]|>undefined<|>NaN</.test(metin)) hata(yol, "boş ya da bozuk değer basılmış");
   for (const [, ham] of metin.matchAll(/(?:href|src)="([/#][^"]*)"/g)) {

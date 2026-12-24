@@ -1,5 +1,21 @@
 [
  {
+  "ad": "Biotech Showcase ve DigiMed Showcase",
+  "baslangic": "2027-01-11",
+  "bitis": "2027-01-13",
+  "sehir": "San Francisco",
+  "ulke": "ABD",
+  "bicim": "Karma",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "DigiMed bölümünde sağlık teknolojisi şirketleri yatırımcılara sunum yapıyor. Çevrim içi görüşmeler 19 ve 20 Ocak’ta.",
+  "url": "https://informaconnect.com/biotech-showcase/digimed-showcase/",
+  "sonBasvuru": "",
+  "girisim": true
+ },
+ {
   "ad": "Endourology Summit Istanbul 2027",
   "baslangic": "2027-01-13",
   "bitis": "2027-01-16",
@@ -12,6 +28,21 @@
   "aciklama": "Ürologlar için böbrek taşı, robotik ve laparoskopik üroloji alanlarında uygulamalı kurslar, canlı ameliyatlar ve sempozyum.",
   "url": "https://endouroistanbul.org/",
   "sonBasvuru": ""
+ },
+ {
+  "ad": "Where Health Innovation Meets Capital",
+  "baslangic": "2027-01-20",
+  "bitis": "2027-01-20",
+  "sehir": "Madrid",
+  "ulke": "İspanya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Barcelona ve Madrid Health Hub’ın sağlık girişimlerini yatırımcılarla buluşturduğu yarım günlük toplantı.",
+  "url": "https://barcelonahealthhub.com/en/events/next-events/",
+  "sonBasvuru": "",
+  "girisim": true
  },
  {
   "ad": "WHX Dubai 2027 (eski adıyla Arab Health)",
@@ -59,6 +90,22 @@
   "sonBasvuru": ""
  },
  {
+  "ad": "health.tech global summit",
+  "baslangic": "2027-03-02",
+  "bitis": "2027-03-04",
+  "sehir": "Basel",
+  "ulke": "İsviçre",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Hastane, girişim ve yatırımcıları buluşturan zirve. Girişimler ücretli katılım paketleri için çevrim içi başvuruyor.",
+  "url": "https://www.health.tech/",
+  "sonBasvuru": "",
+  "girisim": true
+ },
+ {
   "ad": "ATTD 2027: Diyabette İleri Teknolojiler ve Tedaviler Konferansı",
   "baslangic": "2027-03-03",
   "bitis": "2027-03-06",
@@ -72,6 +119,38 @@
   "aciklama": "Diyabet alanında çalışan hekim, araştırmacı ve firmalar için yeni tedavi, cihaz ve teknolojilerin ele alındığı konferans.",
   "url": "https://attd2027.kenes.com/",
   "sonBasvuru": ""
+ },
+ {
+  "ad": "ViVE 2027",
+  "baslangic": "2027-03-14",
+  "bitis": "2027-03-17",
+  "sehir": "Nashville",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Dijital sağlık yöneticileri ve yatırımcılar için etkinlik. Girişim alanı, sunum yarışması ve bire bir görüşmeler var.",
+  "url": "https://hlth.com/events/vive/",
+  "sonBasvuru": "",
+  "girisim": true
+ },
+ {
+  "ad": "LSI USA ’27 Emerging Medtech Summit",
+  "baslangic": "2027-03-15",
+  "bitis": "2027-03-19",
+  "sehir": "Dana Point",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "robotik"
+  ],
+  "aciklama": "Tıbbi teknoloji girişimlerinin yatırımcılara ve büyük üreticilere sunum yaptığı zirve. Sunum için başvuru alınıyor.",
+  "url": "https://www.lsiusasummit.com/",
+  "sonBasvuru": "",
+  "girisim": true
  },
  {
   "ad": "Uluslararası Sağlıkta Yapay Zekâ Sempozyumu",
@@ -101,7 +180,8 @@
   ],
   "aciklama": "Sağlık bilişimi yöneticileri, klinisyenler ve girişimler için eğitim oturumları ve fuarı bir araya getiren konferans.",
   "url": "https://www.himssconference.com/",
-  "sonBasvuru": ""
+  "sonBasvuru": "",
+  "girisim": true
  },
  {
   "ad": "DMEA 2027",
@@ -144,7 +224,8 @@
   ],
   "aciklama": "Harvard’ın yapay zekâ ve sağlık sistemleri hackathonu; İTÜ ve Koç Üniversitesi merkez, genel başvuru 30 Ocak’a kadar.",
   "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
-  "sonBasvuru": ""
+  "sonBasvuru": "",
+  "girisim": true
  },
  {
   "ad": "Bilişimsel Patoloji Çalıştayı 5",
@@ -202,7 +283,24 @@
   ],
   "aciklama": "Giyilebilir teknoloji üreticileri, girişimler ve yatırımcılar için pazar gelişmeleri ve tıbbi uygulamalar konferansı.",
   "url": "https://wearable-technologies.com/events/wt-wearable-technologies-conference-2027-hong-kong",
-  "sonBasvuru": ""
+  "sonBasvuru": "",
+  "girisim": true
+ },
+ {
+  "ad": "Health Revolution Congress",
+  "baslangic": "2027-05-25",
+  "bitis": "2027-05-26",
+  "sehir": "Barselona",
+  "ulke": "İspanya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Dijital sağlık girişimlerini ve sektör kurumlarını buluşturan kongre. Etkinlik dili İngilizce.",
+  "url": "https://healthrevolutioncongress.com/en/",
+  "sonBasvuru": "",
+  "girisim": true
  },
  {
   "ad": "KlinBiS 2027: 1. Ulusal Klinik Kanıt Bilimleri Kongresi",
@@ -259,7 +357,8 @@
   ],
   "aciklama": "Avrupa’daki sağlık kuruluşları, girişimler, yatırımcılar ve teknoloji firmaları için sağlıkta yenilik buluşması.",
   "url": "https://hlth.com/events/europe",
-  "sonBasvuru": ""
+  "sonBasvuru": "",
+  "girisim": true
  },
  {
   "ad": "SRS 2027: Dünya Robotik Cerrahi Kongresi",
@@ -274,6 +373,22 @@
   "aciklama": "Robotik Cerrahi Derneği’nin (SRS) robotik cerrahiyle ilgilenen cerrahlar ve ekipleri için yıllık dünya kongresi.",
   "url": "https://srsrome2027.com/",
   "sonBasvuru": "2027-01-18"
+ },
+ {
+  "ad": "Take Off İstanbul 2027",
+  "baslangic": "2027-06-23",
+  "bitis": "2027-06-24",
+  "sehir": "İstanbul",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Girişimleri ve yatırımcıları buluşturan genel teknoloji zirvesi. Tarih düzenleyicinin basın bülteninden alındı.",
+  "url": "https://takeoffistanbul.com/tr/",
+  "sonBasvuru": "",
+  "girisim": true
  },
  {
   "ad": "AIME 2027: Tıpta Yapay Zekâ Konferansı",

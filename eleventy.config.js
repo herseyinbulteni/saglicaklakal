@@ -55,6 +55,10 @@ export default function (cfg) {
     }
     return [...g].map(([ad, ogeler]) => ({ ad, ogeler }));
   });
+  cfg.addFilter("yerde", (liste, yer) => liste.filter((x) => (x.ulke === "Türkiye") === (yer === "turkiye")));
+  cfg.addFilter("yeniden", (liste) => [...liste].sort((a, b) => b.tarih.localeCompare(a.tarih)));
+  cfg.addFilter("girisimci", (liste) => liste.filter((e) => e.girisim).sort((a, b) => a.baslangic.localeCompare(b.baslangic)));
+  cfg.addFilter("ayYil", (d) => gun(d, { month: "long", year: "numeric" }));
   cfg.addFilter("icsGun", (d, ek = 0) => new Date(Date.parse(d) + ek * 864e5).toISOString().slice(0, 10).replace(/-/g, ""));
   cfg.addFilter("icsMetin", (s) => s.replace(/([\\;,])/g, "\\$1"));
   cfg.addFilter("kategoride", (liste, slug) => liste.filter((h) => h.data.kategori === slug));

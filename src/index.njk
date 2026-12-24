@@ -1,7 +1,7 @@
 ---
 layout: temel.njk
 ---
-{% from "parca.njk" import kart, kunye, etkinlik %}
+{% from "parca.njk" import kart, kunye, etkinlik, yatirim %}
 {% set guncel = collections.haberler | guncel %}
 {% set m = guncel | oneCikan %}
 {% set bilimsel = guncel | bilim | adsiz([m.url]) | ilk(12) %}
@@ -54,6 +54,17 @@ layout: temel.njk
   </div>
 </section>
 {% endif %}
+
+<div class="bolum ikiye">
+  <section>
+    <div class="bolum-bas"><h2>Sağlık girişimciliği: son yatırımlar</h2><a href="/girisimcilik/">Tümü</a></div>
+    <ul class="yatirimlar">{% for y in girisimcilik.yatirimlar | yeniden | ilk(4) %}{{ yatirim(y) }}{% endfor %}</ul>
+  </section>
+  <section>
+    <div class="bolum-bas"><h2>Girişimcilik kümeleri</h2><a href="/girisimcilik/#kumeler-turkiye">Türkiye ve dünya</a></div>
+    <ul class="rehber-mini">{% for k in girisimcilik.kumeler | yerde("turkiye") | ilk(3) | concat(girisimcilik.kumeler | yerde("dunya") | ilk(2)) %}<li><a href="{{ k.url }}" rel="noopener">{{ k.ad }}</a><p>{{ k.aciklama }}</p></li>{% endfor %}</ul>
+  </section>
+</div>
 
 <section class="bolum">
   <div class="bolum-bas"><h2>Konulara göre</h2></div>

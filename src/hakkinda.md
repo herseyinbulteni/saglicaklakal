@@ -11,6 +11,7 @@ Sağlıcakla Kal, sağlık teknolojilerini Türkçe izlemek isteyenler için bir
 - [Yapay zekânın sağlığa etkisi](/yapay-zeka-ve-saglik/), olumlu ve olumsuz bulgularla
 - [Takip edilecek kişiler](/uzmanlar/) ve [kurumlar](/kurumlar/)
 - [Podcast, bülten, dergi, kurs ve kitaplar](/kaynaklar/)
+- [Sağlık girişimciliği](/girisimcilik/): girişimler, yatırımlar, kümeler ve destekler
 - [Etkinlik takvimi](/takvim/), [rehberler](/rehberler/) ve [sözlük](/sozluk/)
 
 ## Yayın ilkeleri
