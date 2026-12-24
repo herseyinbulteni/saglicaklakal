@@ -18,10 +18,10 @@
 <meta property="og:image" content="{{ site.url }}/paylasim/{{ paylasim }}.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" href="/assets/simge.svg" type="image/svg+xml">
+<link rel="icon" href="{{ '/assets/simge.svg' | surum }}" type="image/svg+xml">
 <link rel="alternate" type="application/atom+xml" title="{{ site.ad }}" href="/akis.xml">
 <link rel="preload" href="/assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/stil.css">
+<link rel="stylesheet" href="{{ '/assets/stil.css' | surum }}">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -64,6 +64,6 @@
     <nav aria-label="Alt menü, portal"><h2>Portal</h2><ul><li><a href="/hakkinda/">Hakkında ve yayın ilkeleri</a></li><li><a href="/akis.xml">RSS</a></li><li><a href="/takvim.ics">Takvim dosyası (ICS)</a></li><li><a href="https://github.com/herseyinbulteni/saglicaklakal/issues">Hata ya da öneri bildir</a></li></ul></nav>
   </div>
 </footer>
-<script src="/assets/portal.js" defer></script>
+<script src="{{ '/assets/portal.js' | surum }}" defer></script>
 </body>
 </html>

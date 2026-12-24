@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import { Resvg } from "@resvg/resvg-js";
@@ -9,6 +10,9 @@ export default function (cfg) {
   cfg.addPlugin(HtmlBasePlugin);
   cfg.addPassthroughCopy("src/assets");
   cfg.addWatchTarget("./lib/");
+
+  // Dosya değişince adresi de değişir; tarayıcı yeni sayfayı eski stille açamaz
+  cfg.addFilter("surum", (adres) => `${adres}?v=${createHash("sha1").update(fs.readFileSync(path.join("src", adres), "utf8").replace(/\r/g, "")).digest("hex").slice(0, 10)}`);
 
   let hepsi = [];
   cfg.addCollection("haberler", (api) => {
