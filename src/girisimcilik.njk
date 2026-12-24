@@ -1,0 +1,22 @@
+---
+layout: temel.njk
+title: Sağlık girişimciliği
+ozet: Türkiye’den ve dünyadan sağlık teknolojisi girişimleri, yatırımlar, girişimcilik kümeleri, destek programları ve etkinlikler.
+permalink: /girisimcilik/
+---
+{% from "parca.njk" import yatirim, girisimKaydi, etkinlik, suzgec %}
+{% set g = girisimcilik %}
+{% set bulusmalar = etkinlikler | girisimci %}
+<header class="sayfa-bas"><h1>Sağlık girişimciliği</h1><p>{{ ozet }}</p><ul class="sayfa-ici"><li><a href="#yatirimlar">Yatırımlar</a></li><li><a href="#girisimler-turkiye">Girişimler</a></li><li><a href="#kumeler-turkiye">Kümeler</a></li><li><a href="#programlar-turkiye">Programlar ve destekler</a></li><li><a href="#etkinlikler">Etkinlikler</a></li>{% if g.raporlar.length %}<li><a href="#raporlar">Raporlar</a></li>{% endif %}</ul></header>
+<div class="sayfa-govde">
+{{ suzgec(kategoriler, "Girişim, yatırımcı, küme ya da şehir ara", true) }}
+<section data-grup id="yatirimlar"><h2>Son yatırımlar ve satın almalar</h2><p class="altbilgi">Tarih, haberin ya da duyurunun yayımlandığı gündür. Tutarlar kaynakta yazdığı gibidir.</p><ul class="yatirimlar">{% for y in g.yatirimlar | yeniden %}{{ yatirim(y) }}{% endfor %}</ul></section>
+{% for b in [["girisimler", "Türkiye’den girişimler", "Dünyadan girişimler"], ["kumeler", "Türkiye’deki kümeler ve merkezler", "Dünyadaki kümeler"], ["programlar", "Türkiye’deki programlar ve destekler", "Uluslararası programlar ve destekler"]] %}
+{% for yer in ["turkiye", "dunya"] %}
+<section data-grup id="{{ b[0] }}-{{ yer }}"><h2>{{ b[1] if yer == "turkiye" else b[2] }}</h2><ul class="kaynaklar">{% for x in g[b[0]] | yerde(yer) %}{{ girisimKaydi(x) }}{% endfor %}</ul></section>
+{% endfor %}
+{% endfor %}
+<section data-grup id="etkinlikler"><h2>Girişimciler için etkinlikler</h2><ul class="etkinlikler">{% for e in bulusmalar %}{{ etkinlik(e) }}{% endfor %}</ul></section>
+{% if g.raporlar.length %}<section id="raporlar"><h2>Pazarı izlemek için raporlar</h2><ul class="kaynaklar">{% for x in g.raporlar %}<li class="kaynak"><h3><a href="{{ x.url }}" rel="noopener">{{ x.ad }}</a></h3><p>{{ x.aciklama }}</p><p class="not">{{ x.kaynak }}, {{ x.tarih | ayYil }}</p></li>{% endfor %}</ul></section>{% endif %}
+<p class="aciklama">Bu sayfa bilgilendirme içindir, yatırım tavsiyesi değildir. Bir girişimin burada yer alması ürününün önerildiği ya da onaylı olduğu anlamına gelmez. Başvuru koşulları değişebilir, programın kendi sayfasından kontrol edin. Eksik ya da yanlış bir bilgi görürseniz <a href="https://github.com/herseyinbulteni/saglicaklakal/issues">bize bildirin</a>.</p>
+</div>

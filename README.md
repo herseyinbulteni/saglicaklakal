@@ -38,6 +38,7 @@ Listeler `src/_data/` klasöründe durur. Yeni kayıt eklemek için dosyadaki bi
 |---|---|
 | `uzmanlar.json` | Kimi takip etmeli? |
 | `kurumlar.json` | Kurumlar ve resmî hizmetler |
+| `girisimcilik.json` | Sağlık girişimciliği: girişimler, yatırımlar, kümeler, programlar, raporlar. Etkinlikleri `etkinlikler.json` içinde `"girisim": true` olan kayıtlardan gelir |
 | `yayinlar.json` | Podcast, bülten, dergi, kurs, kitap |
 | `etkinlikler.json` | Takvim (tarihi geçenler kendiliğinden gizlenir) |
 | `etki.json` | Yapay zekânın sağlığa etkisi |

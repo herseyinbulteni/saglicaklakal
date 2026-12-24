@@ -38,6 +38,21 @@
 </li>
 {% endmacro %}
 
+{% macro yatirim(y) %}
+<li class="yatirim" data-ogeler data-konu="{{ y.konular | join(' ') }}" data-yer="{{ 'turkiye' if y.ulke == 'Türkiye' else 'dunya' }}" data-ara="{{ y.sirket }} {{ y.aciklama }} {{ y.yatirimci }} {{ y.tur }} {{ y.ulke }}">
+  <p class="tutar">{{ y.tutar }}</p>
+  <div><h3>{{ y.sirket }}</h3><p>{{ y.aciklama }}</p><p class="not">{{ y.tur }}, {{ y.ulke }}.{% if y.yatirimci %} {{ 'Alıcı' if y.tur == 'Satın alma' else 'Yatırımcı' }}: {{ y.yatirimci }}.{% endif %}</p><p class="not"><time datetime="{{ y.tarih }}">{{ y.tarih | gunAy }}</time>. Kaynak: <a href="{{ y.url }}" rel="noopener">{{ y.kaynak }}</a></p></div>
+</li>
+{% endmacro %}
+
+{% macro girisimKaydi(x) %}
+<li class="kaynak" data-ogeler{% if x.bitis %} data-bitis="{{ x.bitis }}"{% endif %} data-konu="{{ x.konular | join(' ') }}" data-yer="{{ 'turkiye' if x.ulke == 'Türkiye' else 'dunya' }}" data-ara="{{ x.ad }} {{ x.aciklama }} {{ x.sehir }} {{ x.ulke }} {{ x.tur }}">
+  <h3><a href="{{ x.url }}" rel="noopener">{{ x.ad }}</a></h3>
+  <p>{{ x.aciklama }}</p>
+  <p class="not">{% if x.tur %}{{ x.tur }}{% if x.ulke != "Türkiye" %}, {{ x.ulke }}{% endif %}{% else %}{% if x.sehir and x.sehir != x.ulke %}{{ x.sehir }}{% if x.ulke != "Türkiye" %}, {% endif %}{% endif %}{% if x.ulke != "Türkiye" or not x.sehir %}{{ x.ulke }}{% endif %}{% if x.kurulus %}. Kuruluş: {{ x.kurulus }}{% endif %}{% endif %}</p>
+</li>
+{% endmacro %}
+
 {% macro etkinlik(e) %}
 <li class="etkinlik" data-ogeler data-bitis="{{ e.bitis }}" data-konu="{{ e.konular | join(' ') }}" data-yer="{{ 'turkiye' if e.ulke == 'Türkiye' else 'dunya' }}" data-ara="{{ e.ad }} {{ e.aciklama }} {{ e.sehir }} {{ e.ulke }}">
   <p class="gun"><time datetime="{{ e.baslangic }}">{{ e | aralik }}</time></p>

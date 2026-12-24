@@ -1,0 +1,1030 @@
+{
+  "yatirimlar": [
+    {
+      "tarih": "2026-12-17",
+      "sirket": "Ellipsis Health",
+      "ulke": "ABD",
+      "tutar": "70 milyon dolar",
+      "tur": "Seri B",
+      "yatirimci": "CVS Health Ventures ve Salesforce (eş lider)",
+      "aciklama": "Hastaları arayıp takip eden yapay zekâ bakım yöneticisi Sage’i geliştiriyor. Kasımda Kouper Health’i satın almıştı.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://hitconsultant.net/2026/12/17/ellipsis-health-raises-70-million-series-b-ai-clinical-operating-system-continuous-care/",
+      "kaynak": "HIT Consultant"
+    },
+    {
+      "tarih": "2026-12-14",
+      "sirket": "Breathment",
+      "ulke": "Almanya",
+      "tutar": "1,2 milyon euro",
+      "tur": "Tohum",
+      "yatirimci": "Diffusion Capital Partners, APY Ventures, ZOHO VC, İTÜ ARI Teknokent GSYF ve melek yatırımcılar",
+      "aciklama": "Türk girişimcilerin Münih’te kurduğu şirket, solunum hastalarının evde rehabilitasyonu için uygulama geliştiriyor.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka",
+        "telesaglik"
+      ],
+      "url": "https://webrazzi.com/2026/12/14/dijital-saglik-girisimi-breathment-12-milyon-euro-tohum-yatirim-aldi",
+      "kaynak": "Webrazzi"
+    },
+    {
+      "tarih": "2026-11-30",
+      "sirket": "Müthiş Psikoloji",
+      "ulke": "Türkiye",
+      "tutar": "150 bin dolar",
+      "tur": "Melek yatırım",
+      "yatirimci": "Ahmet Gönüllü",
+      "aciklama": "Ruh sağlığı platformu yatırımı 5 milyon dolar değerleme üzerinden aldı.",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "url": "https://webrazzi.com/2026/11/30/muthis-psikoloji-5-milyon-dolar-degerleme-uzerinden-150-bin-dolar-yatirim-aldi/",
+      "kaynak": "Webrazzi"
+    },
+    {
+      "tarih": "2026-11-17",
+      "sirket": "Isomorphic Labs",
+      "ulke": "Birleşik Krallık",
+      "tutar": "5 milyar dolar",
+      "tur": "Seri C",
+      "yatirimci": "Greenoaks ve Sequoia Capital (eş lider)",
+      "aciklama": "Yapay zekâ ile ilaç tasarlayan şirket, kaynağı modellerini geliştirmek ve ilaç adaylarını klinik aşamaya taşımak için kullanacak.",
+      "konular": [
+        "yapay-zeka"
+      ],
+      "url": "https://www.pharmaceutical-technology.com/news/isomorphic-labs-5bn-advance-drug-pipeline/",
+      "kaynak": "Pharmaceutical Technology"
+    },
+    {
+      "tarih": "2026-11-10",
+      "sirket": "Counsel Health",
+      "ulke": "ABD",
+      "tutar": "625 milyon dolar",
+      "tur": "Satın alma",
+      "yatirimci": "Oura",
+      "aciklama": "Akıllı yüzük üreticisi Oura, yapay zekâ destekli birinci basamak hizmeti veren şirketi aldı. İşlem 11 Aralık 2026’da tamamlandı.",
+      "konular": [
+        "giyilebilir",
+        "telesaglik",
+        "yapay-zeka"
+      ],
+      "url": "https://athletechnews.com/oura-to-acquire-counsel-health-for-625-million-ai-powered-healthcare/",
+      "kaynak": "Athletech News"
+    },
+    {
+      "tarih": "2026-11-03",
+      "sirket": "For Physician",
+      "ulke": "Türkiye",
+      "tutar": "267.200 dolar",
+      "tur": "Dönüştürülebilir borç",
+      "yatirimci": "ÜNLÜ & Co, Dr. Orhan Mutlu Topal ve akademisyen hekimler",
+      "aciklama": "Hekimlere yönelik yapay zekâ platformu yatırımı 4 milyon dolar değerleme üzerinden aldı.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://www.techinside.com/for-physician-267-bin-dolar-yatirim",
+      "kaynak": "TechInside"
+    },
+    {
+      "tarih": "2026-10-08",
+      "sirket": "MMI (Medical Microinstruments)",
+      "ulke": "ABD",
+      "tutar": "125 milyon dolar",
+      "tur": "Seri D",
+      "yatirimci": "BioStar Capital (lider)",
+      "aciklama": "Mikrocerrahi robotu Symani’nin yeni pazarlara açılması ve klinik kanıt çalışmaları için kullanılacak.",
+      "konular": [
+        "robotik"
+      ],
+      "url": "https://www.mmimicro.com/blog/2026/10/08/mmi-series-d-raises-125m/",
+      "kaynak": "MMI"
+    },
+    {
+      "tarih": "2026-09-22",
+      "sirket": "Heidi",
+      "ulke": "Avustralya",
+      "tutar": "340 milyon dolar",
+      "tur": "Seri C ve büyüme finansmanı",
+      "yatirimci": "Blackbird (Seri C lideri), General Catalyst",
+      "aciklama": "Tutarın 100 milyon doları Seri C, 240 milyon doları General Catalyst’in büyüme finansmanı. Şirket klinik yapay zekâ asistanı geliştiriyor.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://thenextweb.com/news/heidi-340m-series-c-900m-valuation",
+      "kaynak": "The Next Web"
+    },
+    {
+      "tarih": "2026-09-14",
+      "sirket": "Tandem Health",
+      "ulke": "İsveç",
+      "tutar": "100 milyon dolar",
+      "tur": "Seri B",
+      "yatirimci": "Scaleup Europe Fund (lider)",
+      "aciklama": "Muayene notu hazırlayan yapay zekâ asistanını Avrupa’da yaygınlaştıracak. Toplam yatırım 160 milyon dolara ulaştı.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://tech.eu/2026/09/14/swedish-healthtech-tandem-health-scores-100m-series-b-led-by-eus-eur5bn-tech-startup-fund/",
+      "kaynak": "Tech.eu"
+    },
+    {
+      "tarih": "2026-09-08",
+      "sirket": "Cylinder Health",
+      "ulke": "ABD",
+      "tutar": "105 milyon dolar",
+      "tur": "Satın alma",
+      "yatirimci": "Hinge Health",
+      "aciklama": "Uzaktan fizik tedavi sunan Hinge Health, sindirim sağlığında uzaktan bakım veren şirketi nakit ödemeyle satın aldı.",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "url": "https://hlth.com/insights/news/hinge-health-completes-105m-acquisition-of-cylinder-health",
+      "kaynak": "HLTH"
+    },
+    {
+      "tarih": "2026-09-03",
+      "sirket": "Ultrahuman",
+      "ulke": "Hindistan",
+      "tutar": "70 milyon dolar",
+      "tur": "Özsermaye ve borç",
+      "yatirimci": "Qualcomm Ventures, Labcorp, Alpha Wave, Blume Ventures, Nexus Venture Partners, Alteria Capital",
+      "aciklama": "Tutarın 65 milyon doları özsermaye, 5 milyon doları borç. Şirket, Qualcomm yongalı yeni bir akıllı yüzük üzerinde çalışıyor.",
+      "konular": [
+        "giyilebilir",
+        "yapay-zeka"
+      ],
+      "url": "https://techcrunch.com/2026/09/03/qualcomm-backs-ultrahuman-in-70m-round-on-bet-to-turn-smart-rings-into-computers/",
+      "kaynak": "TechCrunch"
+    },
+    {
+      "tarih": "2026-07-15",
+      "sirket": "Neko Health",
+      "ulke": "İsveç",
+      "tutar": "700 milyon dolar",
+      "tur": "Seri C",
+      "yatirimci": "Lightspeed Venture Partners ve O.G. Venture Partners (eş lider)",
+      "aciklama": "Tüm vücut sağlık taraması sunan şirket ABD’ye açılıyor. İlk klinik için New York seçildi.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://hitconsultant.net/2026/07/15/neko-health-raises-700-million-series-c/",
+      "kaynak": "HIT Consultant"
+    },
+    {
+      "tarih": "2026-05-21",
+      "sirket": "Viseur AI",
+      "ulke": "Türkiye",
+      "tutar": "350 bin dolar",
+      "tur": "Girişim sermayesi",
+      "yatirimci": "APY Ventures",
+      "aciklama": "Radyoloji ve dijital patoloji platformu yatırımı ürün geliştirme ve büyüme için kullanacak.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://egirisim.com/2026/05/21/yerli-saglik-teknolojisi-girisimi-viseur-ai-350-bin-dolar-yatirim-aldi/",
+      "kaynak": "egirişim"
+    },
+    {
+      "tarih": "2026-04-29",
+      "sirket": "Aidoc",
+      "ulke": "İsrail",
+      "tutar": "150 milyon dolar",
+      "tur": "Seri E",
+      "yatirimci": "Goldman Sachs Alternatives (lider)",
+      "aciklama": "Tıbbi görüntülemede yapay zekâ geliştiren şirketin toplam yatırımı 500 milyon doları aştı.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://am.gs.com/en-us/advisors/news/press-release/2026/aidoc-raises-150-million-series-e-goldman-sachs",
+      "kaynak": "Goldman Sachs Asset Management"
+    },
+    {
+      "tarih": "2026-04-08",
+      "sirket": "PhiTech",
+      "ulke": "Türkiye",
+      "tutar": "2,4 milyon dolar",
+      "tur": "Üçüncü yatırım turu",
+      "yatirimci": "Entertech GSYF (lider), Eksim Ventures, Founder One, İTK Ventures, TechnoBee, mevcut ve bireysel yatırımcılar",
+      "aciklama": "Nadir hastalık ve kanser tanısına destek veren genetik analiz platformu geliştiriyor.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://egirisim.com/2026/04/08/yerli-saglik-biyoteknolojisi-girisimi-phitech-ucuncu-turda-2-4-milyon-dolar-yatirim-aldi/",
+      "kaynak": "egirişim"
+    },
+    {
+      "tarih": "2025-11-11",
+      "sirket": "Traick AI",
+      "ulke": "Türkiye",
+      "tutar": "1,5 milyon dolar",
+      "tur": "Girişim sermayesi",
+      "yatirimci": "iLab",
+      "aciklama": "Meme ve tiroid nodüllerinin değerlendirilmesine destek olan yazılımın geliştirme ve sertifikasyonu için kullanılacak.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://www.cnbce.com/girisim/saglik-teknolojileri-girisimi-traick-ai-ilabden-15-milyon-dolarlik-yatirim-aldi-h19565",
+      "kaynak": "CNBC-e"
+    },
+    {
+      "tarih": "2025-09-16",
+      "sirket": "Diştedavim",
+      "ulke": "Türkiye",
+      "tutar": "440 bin dolar",
+      "tur": "Girişim sermayesi",
+      "yatirimci": "Casta Healthcare’in kurduğu fon (lider) ve önceki yatırımcılar",
+      "aciklama": "Diş kliniklerinin randevu, ödeme ve hasta yönetimini dijitalleştiren şirket 15 milyon dolar değerlemeyle yatırım aldı.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://egirisim.com/2025/09/16/distedavim-15-milyon-dolar-degerleme-uzerinden-440-bin-dolar-yatirim-aldi/",
+      "kaynak": "egirişim"
+    }
+  ],
+  "girisimler": [
+    {
+      "ad": "Hevi AI",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "2020",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Radyologlar için mamografi, inme, prostat ve akciğer görüntülerini değerlendirmeye yardımcı yapay zekâ yazılımları geliştirir.",
+      "url": "https://hevi.ai",
+      "kanit": "https://hevi.ai/about"
+    },
+    {
+      "ad": "Albert Health",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "2018",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka",
+        "telesaglik"
+      ],
+      "aciklama": "Kronik hastaların tedavi, ilaç ve günlük sağlık takibini sesli komutla yapmasına yardımcı olan dijital sağlık asistanı sunar.",
+      "url": "https://www.albert.health",
+      "kanit": "https://startupmarket.co/albert-health"
+    },
+    {
+      "ad": "Virasoft",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "2015",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Patoloji laboratuvarları için dijital patoloji iş akışı ve yapay zekâ destekli analiz yazılımları geliştirir.",
+      "url": "https://www.virasoft.com.tr",
+      "kanit": "https://egirisim.com/2021/09/27/kanser-tani-ve-tedavisinde-yapay-zeka-cozumleri-gelistiren-yerli-girisim-virasoft-2-5-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "ad": "PhiTech",
+      "ulke": "Türkiye",
+      "sehir": "",
+      "kurulus": "2013",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Nadir hastalıklar ve kalıtsal kanserlerde DNA ve RNA verisini birlikte inceleyen, tanıya destek veren bir yazılım platformu sunar.",
+      "url": "https://www.phitech.bio",
+      "kanit": "https://foundern.com/2026/04/phitech-2-4-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "ad": "Traick AI",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Tiroid ultrasonunda nodülleri TI-RADS ölçütlerine göre puanlayan ve radyoloğun kararına destek olan yapay zekâ yazılımı geliştirir.",
+      "url": "https://traick.ai/tr",
+      "kanit": "https://www.cnbce.com/girisim/saglik-teknolojileri-girisimi-traick-ai-ilabden-15-milyon-dolarlik-yatirim-aldi-h19565"
+    },
+    {
+      "ad": "Viseur AI",
+      "ulke": "Türkiye",
+      "sehir": "Ankara",
+      "kurulus": "2024",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Hastaneler için radyoloji ve dijital patoloji görüntülerini yöneten, yapay zekâ uygulamalarını hastane sistemlerine bağlayan bir platform sunar.",
+      "url": "https://viseur.ai/en",
+      "kanit": "https://egirisim.com/2026/05/21/yerli-saglik-teknolojisi-girisimi-viseur-ai-350-bin-dolar-yatirim-aldi/"
+    },
+    {
+      "ad": "For Physician",
+      "ulke": "Türkiye",
+      "sehir": "",
+      "kurulus": "",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Kimliği doğrulanmış hekimlere yapay zekâ araçları ve 20’den fazla branştan uzman hekimlere danışma imkânı sunan bir platformdur.",
+      "url": "https://apps.apple.com/tr/app/for-physician/id1637965979",
+      "kanit": "https://www.techinside.com/for-physician-267-bin-dolar-yatirim"
+    },
+    {
+      "ad": "Müthiş Psikoloji",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "2024",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "aciklama": "Danışanların psikolog ve psikiyatristlerden yüz yüze ya da çevrim içi randevu almasını sağlayan ruh sağlığı platformudur.",
+      "url": "https://muthispsikoloji.com",
+      "kanit": "https://webrazzi.com/2026/11/30/muthis-psikoloji-5-milyon-dolar-degerleme-uzerinden-150-bin-dolar-yatirim-aldi/"
+    },
+    {
+      "ad": "Bulut Klinik",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "2016",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "aciklama": "Hastaların uzman doktorlarla çevrim içi görüntülü görüşme yapabildiği, kliniklere de yazılım sunan bir uzaktan sağlık platformudur.",
+      "url": "https://bulutklinik.com",
+      "kanit": "https://bulutklinik.com/kurumsal"
+    },
+    {
+      "ad": "Hiwell",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "aciklama": "Kullanıcıları klinik psikolog ve diyetisyenlerle çevrim içi görüşmede buluşturan bir platformdur.",
+      "url": "https://www.hiwellapp.com",
+      "kanit": "https://www.hiwellapp.com/hakkimizda"
+    },
+    {
+      "ad": "Beebird",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "2019",
+      "konular": [
+        "dijital-saglik",
+        "telesaglik"
+      ],
+      "aciklama": "Hastaneler ve danışan takibi yapan uzmanlar için bağlantılı ölçüm cihazları ve uzaktan takip yazılımı geliştirir.",
+      "url": "https://beebird.io",
+      "kanit": "https://beebird.io/pages/about-us"
+    },
+    {
+      "ad": "Livewell",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "",
+      "konular": [
+        "giyilebilir",
+        "telesaglik"
+      ],
+      "aciklama": "Taşınabilir EKG cihazı, EKG tişörtü ve yama gibi giyilebilir ürünlerle kalp verisi toplar ve bu verileri analiz eden yazılımlar sunar.",
+      "url": "https://www.livewell.com.tr/tr",
+      "kanit": "https://www.livewell.com.tr/tr"
+    },
+    {
+      "ad": "BAMA Teknoloji",
+      "ulke": "Türkiye",
+      "sehir": "Ankara",
+      "kurulus": "2010",
+      "konular": [
+        "robotik",
+        "giyilebilir"
+      ],
+      "aciklama": "Yürüme güçlüğü yaşayan kişilerin rehabilitasyonu için RoboGait yürüme robotunu ve FreeGait giyilebilir dış iskeletini geliştirir.",
+      "url": "https://www.bamateknoloji.com/tr",
+      "kanit": "https://www.aa.com.tr/tr/ekonomi/turk-start-up-sirketi-abdye-robotik-sistem-ihrac-edecek/2187561"
+    },
+    {
+      "ad": "Auto Train Brain",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "",
+      "konular": [
+        "giyilebilir",
+        "dijital-saglik"
+      ],
+      "aciklama": "Öğrenme farklılığı yaşayan çocuklar ve yetişkinler için EEG başlığıyla ya da başlıksız kullanılan zihin egzersizi uygulamaları sunar.",
+      "url": "https://autotrainbrain.com",
+      "kanit": "https://autotrainbrain.com"
+    },
+    {
+      "ad": "Oura",
+      "ulke": "Finlandiya",
+      "sehir": "Oulu",
+      "kurulus": "2013",
+      "konular": [
+        "giyilebilir",
+        "dijital-saglik"
+      ],
+      "aciklama": "Uyku, kalp atışı ve günlük hareketi izleyen akıllı yüzükler geliştiriyor. Ölçümler telefondaki uygulamada kullanıcıya özetleniyor.",
+      "url": "https://ouraring.com/",
+      "kanit": "https://thenextweb.com/news/oura-ipo-launch-2-2bn-selling-stockholders-14-1bn"
+    },
+    {
+      "ad": "Ultrahuman",
+      "ulke": "Hindistan",
+      "sehir": "Bengaluru",
+      "kurulus": "2019",
+      "konular": [
+        "giyilebilir",
+        "dijital-saglik"
+      ],
+      "aciklama": "Akıllı yüzük, sürekli glikoz takibi ve kan testi verilerini tek uygulamada birleştiriyor. Sağlığını izlemek isteyen bireylere yönelik.",
+      "url": "https://www.ultrahuman.com/",
+      "kanit": "https://inc42.com/buzz/ultrahuman-bags-70-mn-to-build-an-integrated-healthtech-platform/"
+    },
+    {
+      "ad": "Neko Health",
+      "ulke": "İsveç",
+      "sehir": "Stockholm",
+      "kurulus": "2018",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "aciklama": "Cilt, kalp, dolaşım ve kan değerlerini yaklaşık bir saatte inceleyen koruyucu sağlık taraması sunuyor. Cihazlarını kendisi geliştiriyor.",
+      "url": "https://www.nekohealth.com/",
+      "kanit": "https://www.nekohealth.com/gb/en/about"
+    },
+    {
+      "ad": "Kry",
+      "ulke": "İsveç",
+      "sehir": "Stockholm",
+      "kurulus": "",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "aciklama": "Hastaları doktor, hemşire ve psikologlarla çevrim içi görüştürüyor. Dijital hizmeti yüz yüze sağlık merkezleriyle birlikte yürütüyor.",
+      "url": "https://kry.health/",
+      "kanit": "https://tracxn.com/d/companies/kry/__Y-_BpQmGUIRMgm3DPTCQ7bojiLt82zclPcdMmpDKAkw"
+    },
+    {
+      "ad": "Wandercraft",
+      "ulke": "Fransa",
+      "sehir": "Paris",
+      "kurulus": "2012",
+      "konular": [
+        "robotik",
+        "giyilebilir"
+      ],
+      "aciklama": "Yürüme güçlüğü olanlar için dengesini kendi sağlayan dış iskelet robotları geliştiriyor. Ürünleri rehabilitasyon merkezlerinde kullanılıyor.",
+      "url": "https://www.wandercraft.eu/",
+      "kanit": "https://www.wandercraft.eu/about-us"
+    },
+    {
+      "ad": "Distalmotion",
+      "ulke": "İsviçre",
+      "sehir": "Lozan",
+      "kurulus": "2012",
+      "konular": [
+        "robotik"
+      ],
+      "aciklama": "DEXTER adlı cerrahi robotu geliştiriyor. Sistem, ameliyathanelerin mevcut iş akışını bozmadan robotik cerrahiye geçmesini amaçlıyor.",
+      "url": "https://www.distalmotion.com/",
+      "kanit": "https://www.distalmotion.com/"
+    },
+    {
+      "ad": "MMI (Medical Microinstruments)",
+      "ulke": "ABD",
+      "sehir": "Jacksonville",
+      "kurulus": "2015",
+      "konular": [
+        "robotik"
+      ],
+      "aciklama": "Çok küçük damar ve lenf damarlarının onarımı için Symani mikrocerrahi robotunu üretiyor. Şirket İtalya’da, Pisa yakınında kuruldu.",
+      "url": "https://www.mmimicro.com/",
+      "kanit": "https://www.mmimicro.com/blog/2026/10/08/mmi-series-d-raises-125m/"
+    },
+    {
+      "ad": "Aidoc",
+      "ulke": "İsrail",
+      "sehir": "",
+      "kurulus": "2016",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Tıbbi görüntülerdeki acil bulguları yapay zekâ ile işaretleyip hekimin önüne getiriyor. Radyoloji ekiplerine yönelik.",
+      "url": "https://www.aidoc.com/",
+      "kanit": "https://www.calcalistech.com/ctechnews/article/by2ox4yczx"
+    },
+    {
+      "ad": "Qure.ai",
+      "ulke": "Hindistan",
+      "sehir": "Mumbai",
+      "kurulus": "2016",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Göğüs röntgeni ve tomografi gibi görüntülerde verem, akciğer kanseri ve inme bulgularını yapay zekâ ile saptamaya yardımcı oluyor.",
+      "url": "https://www.qure.ai/",
+      "kanit": "https://radiologybusiness.com/topics/artificial-intelligence/radiology-vendor-qureai-completes-65m-series-d-funding-round"
+    },
+    {
+      "ad": "Heidi",
+      "ulke": "Avustralya",
+      "sehir": "Melbourne",
+      "kurulus": "",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Muayene görüşmesinden klinik not hazırlayan yapay zekâ asistanı sunuyor. Hekimlerin kayıt ve evrak yükünü azaltmayı hedefliyor.",
+      "url": "https://www.heidihealth.com/",
+      "kanit": "https://thenextweb.com/news/heidi-340m-series-c-900m-valuation"
+    }
+  ],
+  "kumeler": [
+    {
+      "ad": "Türkiye Sağlık Vadisi Endüstri Bölgesi",
+      "sehir": "Ankara",
+      "ulke": "Türkiye",
+      "aciklama": "Kızılcahamam’da 24 Aralık 2026’da ilan edildi. İlaç, tıbbi cihaz ve sağlık teknolojileri yatırımları için planlanıyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.aa.com.tr/tr/gundem/ankaranin-kizilcahamam-ilcesinde-bazi-alanlar-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4169347"
+    },
+    {
+      "ad": "OSTİM Medikal Sanayi Kümelenmesi",
+      "sehir": "Ankara",
+      "ulke": "Türkiye",
+      "aciklama": "2007’de kuruldu, 2011’de dernek oldu. Tıbbi alanda üretim yapan 120’den fazla üyeyi bir araya getiriyor.",
+      "konular": [
+        "robotik",
+        "dijital-saglik"
+      ],
+      "url": "https://www.medikalkume.com/kurumsal/hakkinda"
+    },
+    {
+      "ad": "DEPARK",
+      "sehir": "İzmir",
+      "ulke": "Türkiye",
+      "aciklama": "Dokuz Eylül Üniversitesi’nin teknoparkı. Sağlık temalı alanında biyoteknoloji ve biyomedikal gibi dallarda 40’tan fazla firma bulunuyor.",
+      "konular": [
+        "dijital-saglik",
+        "giyilebilir",
+        "yapay-zeka"
+      ],
+      "url": "https://www.depark.com/en/odakalanlarimiz/"
+    },
+    {
+      "ad": "İzmir Biyotıp ve Genom Merkezi (İBG)",
+      "sehir": "İzmir",
+      "ulke": "Türkiye",
+      "aciklama": "Yaşam bilimleri araştırma merkezi. Dokuz hizmet biriminden altısı kamu ve özel sektör kuruluşlarına açık.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://ibg.edu.tr/hakkimizda"
+    },
+    {
+      "ad": "Hacettepe Teknokent",
+      "sehir": "Ankara",
+      "ulke": "Türkiye",
+      "aciklama": "350 firmaya ev sahipliği yapıyor. Sağlık, medikal ve ilaç, firma sayısında dördüncü sektör. Kuluçka merkezi de var.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.hacettepeteknokent.com.tr/tr/hakkimizda_-1"
+    },
+    {
+      "ad": "Boğaziçi LifeSci",
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "aciklama": "Boğaziçi Üniversitesi’nin yaşam bilimleri merkezi. Temiz oda, test ve analiz birimi gibi altyapılarla sağlık araştırmalarını destekliyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://lifesci.bogazici.edu.tr/tr/pages/hakkimizda/5069"
+    },
+    {
+      "ad": "İstanbul Sağlık Endüstrisi Kümelenmesi (İSEK)",
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "aciklama": "Sağlık girişimlerine ürünleştirme, hastanede saha denemesi, pazar doğrulama ve yatırıma hazırlık desteği veren kümelenme derneği.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://itucekirdek.com/bio-medtech-programi/"
+    },
+    {
+      "ad": "Cube Incubation",
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "aciklama": "Teknopark İstanbul’un kuluçka merkezi. Sağlık girişimlerinin de yer aldığı merkez laboratuvar, temiz oda ve mentorluk sunuyor.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.cubeincubation.com/tr/altyapi-imkanlarimiz"
+    },
+    {
+      "ad": "Samsun Medikal Sanayi Kümelenmesi (MEDİKÜM)",
+      "sehir": "Samsun",
+      "ulke": "Türkiye",
+      "aciklama": "Samsun’daki cerrahi alet ve tıbbi cihaz üreticilerini bir araya getiren kümelenme derneği.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://10haber.net/bilim-teknoloji/samsun-cerrahi-alet-uretiminde-dunya-ikincisi-120-ulkede-kapis-kapis-gidiyor-755106/"
+    },
+    {
+      "ad": "Medicon Valley",
+      "sehir": "Kopenhag, Malmö ve Lund",
+      "ulke": "Danimarka ve İsveç",
+      "aciklama": "Doğu Danimarka ile Güney İsveç’i kapsayan yaşam bilimleri kümesi. Üye birliği MVA şirket, üniversite ve kamuyu etkinlik ve ortak projelerde buluşturuyor.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://mva.org/medicon-valley/"
+    },
+    {
+      "ad": "Basel Area Business & Innovation",
+      "sehir": "Basel",
+      "ulke": "İsviçre",
+      "aciklama": "Yaşam bilimleri ve teknoloji girişimlerine mentorluk, hızlandırıcı program, çalışma alanı ve 500 bin İsviçre frangına kadar kaynak sunuyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://baselarea.swiss/services/launch/"
+    },
+    {
+      "ad": "Medical Valley EMN",
+      "sehir": "Erlangen",
+      "ulke": "Almanya",
+      "aciklama": "Nürnberg bölgesinde 250’den fazla üyeli sağlık teknolojisi ağı. Girişimlere belgelendirme, geri ödeme, fon başvurusu ve yatırımcı erişiminde destek veriyor.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.medical-valley-emn.de/en/"
+    },
+    {
+      "ad": "Barcelona Health Hub",
+      "sehir": "Barselona",
+      "ulke": "İspanya",
+      "aciklama": "Dijital sağlık girişimlerini kurumlar ve yatırımcılarla buluşturan üyelik ağı. Tarihi Sant Pau yerleşkesinde ofis ve ortak çalışma alanı sunuyor.",
+      "konular": [
+        "dijital-saglik",
+        "telesaglik"
+      ],
+      "url": "https://barcelonahealthhub.com/en/"
+    },
+    {
+      "ad": "PariSanté Campus",
+      "sehir": "Paris",
+      "ulke": "Fransa",
+      "aciklama": "Dijital sağlığa ayrılmış yerleşke. Inserm, Inria, PSL Üniversitesi ve kamu sağlık verisi kurumlarını girişimlerle aynı çatı altında topluyor.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://parisantecampus.fr/"
+    },
+    {
+      "ad": "MedCity",
+      "sehir": "Londra",
+      "ulke": "Birleşik Krallık",
+      "aciklama": "Londra ve çevresinin yaşam bilimleri küme kuruluşu. Şirketleri üniversiteler, NHS ve yatırımcılarla buluşturuyor, laboratuvar yeri bulmaya yardım ediyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://medcity.london/"
+    },
+    {
+      "ad": "Health Valley",
+      "sehir": "Nijmegen ve Zwolle",
+      "ulke": "Hollanda",
+      "aciklama": "Doğu Hollanda’da yaklaşık 200 ortaklı sağlık inovasyon ağı. Kanıtlanmış teknolojilerin hastane ve bakım kurumlarında kullanıma girmesine destek oluyor.",
+      "konular": [
+        "dijital-saglik",
+        "telesaglik"
+      ],
+      "url": "https://www.healthvalley.nl/en"
+    },
+    {
+      "ad": "MassRobotics",
+      "sehir": "Boston",
+      "ulke": "ABD",
+      "aciklama": "Kâr amacı gütmeyen robotik merkezi. Girişimlere çalışma alanı, test olanağı ve yatırımcı bağlantısı sunuyor, sağlık robotları için ayrı program yürütüyor.",
+      "konular": [
+        "robotik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.massrobotics.org/"
+    },
+    {
+      "ad": "TMC Innovation",
+      "sehir": "Houston",
+      "ulke": "ABD",
+      "aciklama": "Texas Medical Center’ın inovasyon kolu. Dünyanın farklı ülkelerinden girişimleri üye kurumlarla buluşturuyor. Bugüne kadar 500’den fazla girişimi destekledi.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.tmc.edu/innovation/"
+    },
+    {
+      "ad": "ARC, Sheba Tıp Merkezi",
+      "sehir": "Ramat Gan",
+      "ulke": "İsrail",
+      "aciklama": "Sheba hastanesinin inovasyon merkezi. Girişimlere hekimlere, pilot uygulama alanlarına, veriye ve sermayeye erişim sağlıyor.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://arcglobal.health/"
+    },
+    {
+      "ad": "Biopolis",
+      "sehir": "Singapur",
+      "ulke": "Singapur",
+      "aciklama": "Kamu kuruluşu JTC’nin one-north bölgesindeki biyomedikal araştırma yerleşkesi. Kamu ve özel araştırma kurumlarını bir arada barındırıyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.jtc.gov.sg/find-space/biopolis"
+    },
+    {
+      "ad": "Seoul Bio Hub",
+      "sehir": "Seul",
+      "ulke": "Güney Kore",
+      "aciklama": "Seul Belediyesi’nin kurduğu, KIST ve Kore Üniversitesi’nin işlettiği biyoteknoloji ve tıp girişimciliği merkezi. Hongneung kümesinde yer alıyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.seoulbiohub.kr/front/user/main.do"
+    }
+  ],
+  "programlar": [
+    {
+      "ad": "Bio&MedTech Programı",
+      "ulke": "Türkiye",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Sağlık teknolojisi ve biyoteknoloji girişimlerine eğitim, mentorluk, laboratuvar ve yatırımcı erişimi sunar. İTÜ ARI Teknokent, İSEK ve Boğaziçi HTTM yürütür.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://itucekirdek.com/bio-medtech-programi/"
+    },
+    {
+      "ad": "AZ LAB",
+      "ulke": "Türkiye",
+      "tur": "Hızlandırıcı",
+      "aciklama": "AstraZeneca ve İTÜ Çekirdek’in sağlık girişimleri programı. Ürün geliştirme, mevzuat, pazara erişim ve mentorluk desteği verir.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.paradergi.com.tr/girisimcilik/2025/05/09/saglik-girisimcilerine-stratejik-destek"
+    },
+    {
+      "ad": "Sağlık İnovasyonu Programı",
+      "ulke": "Türkiye",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Novartis Türkiye öncülüğünde yürütülür. Sağlık girişimlerini kamu, yatırımcı ve sektörle buluşturur. 2026’da 20 ülkeden 103 başvuru aldı.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.dha.com.tr/saglik-yasam/saglik-inovasyon-programinin-kazananlari-belli-oldu-2890058"
+    },
+    {
+      "ad": "Bayer G4A",
+      "ulke": "Türkiye",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Prototipi olan sağlık ve tarım girişimlerine 100 gün eğitim ve mentorluk, seçilenlere 500 bin TL hibe verir. 2026 başvuruları kapandı.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://egirisim.com/2026/01/27/bayerin-500-bin-tl-hibeli-g4a-girisim-hizlandirma-programi-basvurulari-1-subatta-sona-eriyor/"
+    },
+    {
+      "ad": "Acıbadem Üniversitesi Kuluçka Merkezi",
+      "ulke": "Türkiye",
+      "tur": "Kuluçka",
+      "aciklama": "Sağlık alanındaki iş fikirlerine ve şirketlere ön kuluçka, kuluçka ve hızlandırma aşamalarında destek verir.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.acibademkulucka.com/"
+    },
+    {
+      "ad": "TÜSEB B Grubu Proje Desteği",
+      "ulke": "Türkiye",
+      "tur": "Hibe ve destek",
+      "aciklama": "Tıbbi cihaz ve tanı kiti gibi alanlardaki Ar-Ge projelerine 3 milyon TL’ye kadar hibe verir. 2026’nın ikinci dönem başvuruları kapandı.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://projekoord.sdu.edu.tr/tr/haber/tuseb-2026-b-grubu-ii-donem-proje-destek-programi-basvurulari-basladi-61685h.html"
+    },
+    {
+      "ad": "TÜBİTAK 1812 BiGG Yatırım",
+      "ulke": "Türkiye",
+      "tur": "Hibe ve destek",
+      "aciklama": "İş fikri olan girişimcilere açık. 2026-2 çağrısında yüzde 3 hisse karşılığı 1.350.000 TL yatırım öngörüldü, başvurular kapandı.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://tubitak.gov.tr/tr/duyuru/turkiyenin-ilk-yatirim-tabanli-girisimcilik-destek-programi-olan-bigg-yatirim-programinin-2026-2-cagrisi-acildi"
+    },
+    {
+      "ad": "TÜBİTAK 1501",
+      "ulke": "Türkiye",
+      "tur": "Hibe ve destek",
+      "aciklama": "KOBİ ölçeğindeki sermaye şirketlerinin Ar-Ge projelerine proje başına en fazla 20 milyon TL hibe verir. Çağrı dönemlerinde başvurulur.",
+      "konular": [
+        "dijital-saglik",
+        "giyilebilir",
+        "robotik"
+      ],
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi"
+    },
+    {
+      "ad": "TÜBİTAK 1507",
+      "ulke": "Türkiye",
+      "tur": "Hibe ve destek",
+      "aciklama": "KOBİ’lerin ilk Ar-Ge projeleri için yüzde 75 oranında hibe verir. Proje süresi en fazla 18 aydır. Çağrı dönemlerinde başvurulur.",
+      "konular": [
+        "dijital-saglik",
+        "giyilebilir",
+        "robotik"
+      ],
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi"
+    },
+    {
+      "ad": "KOSGEB Girişimci Destek Programı",
+      "ulke": "Türkiye",
+      "tur": "Hibe ve destek",
+      "aciklama": "Yeni kurulan işletmelere açık. İş geliştirme desteği 2.250.000 TL’ye kadar, yüzde 80 oranında ve geri ödemeli.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimcilik-destek-programi"
+    },
+    {
+      "ad": "BioScience Managers GSYF",
+      "ulke": "Türkiye",
+      "tur": "Yatırım fonu",
+      "aciklama": "Maxis yönetiminde, hedef büyüklüğü 100 milyon dolar olan sağlık fonu. İlk yatırımlarda 5 ila 10 milyon dolar hedefliyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.dha.com.tr/saglik-yasam/bioscience-managers-ve-maxisten-saglik-teknolojileri-fonu-2778988"
+    },
+    {
+      "ad": "TEKNOFEST Sağlıkta Yapay Zeka Yarışması",
+      "ulke": "Türkiye",
+      "tur": "Yarışma",
+      "aciklama": "Lise ve üniversite öğrencileri ile mezunları 2 ila 5 kişilik takımlarla başvurur, sağlık verileriyle yapay zekâ modelleri geliştirir.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://teknofest.org/tr/yarismalar/saglikta-yapay-zeka-yarismasi/"
+    },
+    {
+      "ad": "EIC Accelerator",
+      "ulke": "Avrupa Birliği",
+      "tur": "Hibe ve destek",
+      "aciklama": "AB’de veya Ufuk Avrupa’ya ortak ülkelerde kurulu KOBİ’lere 2,5 milyon avroya kadar hibe ve 10 milyon avroya kadar yatırım. Türkiye ortak ülkeler arasında.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka",
+        "robotik"
+      ],
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+    },
+    {
+      "ad": "EIT Health Catapult",
+      "ulke": "Avrupa Birliği",
+      "tur": "Yarışma",
+      "aciklama": "Ufuk Avrupa ülkelerinde kurulu, en çok 10 yıllık sağlık girişimlerine eğitim ve 30 bin avro ödül. Türkiye ortak ülke. Son dönemin başvuruları kapandı.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://eithealth.eu/programmes/catapult/"
+    },
+    {
+      "ad": "MassRobotics Healthcare Robotics Startup Catalyst",
+      "ulke": "ABD",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Sağlık robotu girişimlerine ücretsiz ve hisse almadan mentorluk. Tüm ülkelerden ekiplere açık. Son başvuru 31 Aralık 2026.",
+      "konular": [
+        "robotik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.massrobotics.org/opportunities/healthcare-robotics-catalyst/",
+      "bitis": "2026-12-31"
+    },
+    {
+      "ad": "MedTech Innovator",
+      "ulke": "ABD",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Tıbbi cihaz, tanı ve dijital sağlık girişimlerine beş aylık program. Her ülkeden şirket başvurabiliyor. Katılım ücreti 15 bin dolar.",
+      "konular": [
+        "dijital-saglik",
+        "robotik"
+      ],
+      "url": "https://medtechinnovator.org/apply/"
+    },
+    {
+      "ad": "Y Combinator",
+      "ulke": "ABD",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Sağlık dahil her alandan girişime 500 bin dolar yatırım. ABD dışından başvurulabiliyor. 2027 bahar dönemi için son tarih 22 Şubat.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.ycombinator.com/apply"
+    },
+    {
+      "ad": "Creative Destruction Lab, Sağlık",
+      "ulke": "Kanada",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Erken aşama sağlık girişimlerine deneyimli girişimci ve hekimlerden mentorluk. Ücret ve hisse almıyor, tüm ülkelerden başvuru kabul ediyor.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka",
+        "robotik"
+      ],
+      "url": "https://creativedestructionlab.com/streams/health/"
+    },
+    {
+      "ad": "DayOne Accelerator",
+      "ulke": "İsviçre",
+      "tur": "Hızlandırıcı",
+      "aciklama": "İlaç araştırmasına yönelik teknoloji geliştiren girişimlere üç aylık program. Her ülkeden ekip başvurabiliyor, ücret ve hisse yok. 2026 çağrısı kapandı.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.dayone.swiss/accelerator/"
+    }
+  ],
+  "raporlar": [
+    {
+      "ad": "Rock Health 2026 üçüncü çeyrek pazar raporu",
+      "aciklama": "ABD’li dijital sağlık girişimleri 2026’nın üçüncü çeyreğinde 114 anlaşmada 3,7 milyar dolar topladı. Yılın ilk dokuz ayında toplam 11,1 milyar dolar oldu.",
+      "tarih": "2026-10",
+      "url": "https://rockhealth.com/insights/q3-2026-market-update-crystallizing-fifteen-years-of-digital-health/",
+      "kaynak": "Rock Health"
+    },
+    {
+      "ad": "State of Digital Health Q3’26",
+      "aciklama": "Dünyada dijital sağlık şirketleri 2026’nın üçüncü çeyreğinde 546 anlaşmada 7,7 milyar dolar topladı. Fonun yüzde 56’sı çok büyük turlara gitti.",
+      "tarih": "2026-10",
+      "url": "https://www.cbinsights.com/research/report/digital-health-trends-q3-2026/",
+      "kaynak": "CB Insights"
+    },
+    {
+      "ad": "Avrupa sağlık teknolojisi yatırımları 2026",
+      "aciklama": "Avrupa’da 413 şirket 2026’da 435 turda 12 milyar avro özsermaye yatırımı aldı. Veri 24 Aralık 2026 tarihli ve ilaç geliştirme şirketlerini de içeriyor.",
+      "tarih": "2026-12",
+      "url": "https://funding.tech.eu/sectors/healthtech/2026",
+      "kaynak": "Tech.eu Funding Explorer"
+    }
+  ]
+}
