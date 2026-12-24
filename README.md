@@ -28,7 +28,7 @@ Devamı.
 - `tur: Rehber`: haber değil, kalıcı bir rehber yazısı olduğunu gösterir.
 - `cizim`: `lib/kapak.js` içindeki hazır çizimlerden biri. Yazılmazsa çizim otomatik üretilir.
 
-Dosya `main` dalına eklenince site birkaç dakika içinde kendiliğinden güncellenir. GitHub'ın web arayüzünden **Add file** ile de eklenebilir.
+Dosyayı bir PR ile ekleyin. PR denetimi geçince kendiliğinden birleşir ve site birkaç dakika içinde güncellenir. GitHub'ın web arayüzünde **Add file** ile dosyayı yazıp **Propose changes** ve **Create pull request** düğmelerine basmak yeterlidir.
 
 ## Diğer bölümler
 
@@ -47,9 +47,21 @@ Listeler `src/_data/` klasöründe durur. Yeni kayıt eklemek için dosyadaki bi
 
 Sosyal medya hesabı eklerken adresi kişinin ya da kurumun kendi sitesinden alın.
 
+## Çalışma düzeni
+
+Issue, dal, PR, denetim, birleşme, yayın. Ayrıntılar [CLAUDE.md](CLAUDE.md) dosyasında.
+
+- **Bekletmek:** PR'a `beklet` etiketi koyun. Etiketi kaldırınca denetlenip birleşir.
+- **Geri almak:** Birleşmiş PR'ın sayfasında **Revert** düğmesine basıp açılan PR'ı oluşturun. Gerisi kendiliğinden olur.
+- **Yayındaki sürüm:** [saglicaklakal.com/surum.txt](https://saglicaklakal.com/surum.txt)
+
+Bu depoda yalnızca depo sahibi geliştirme yapar. Dışarıdan PR kabul edilmez. Hata ve düzeltme bildirmek için issue açabilirsiniz.
+
 ## Bilgisayarda çalıştırmak
 
 ```
 npm install
 npm start
 ```
+
+Göndermeden önce: `npm run build && npm test`

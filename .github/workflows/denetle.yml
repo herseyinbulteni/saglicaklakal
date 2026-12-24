@@ -1,0 +1,51 @@
+name: Denetle ve birleştir
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, unlabeled]
+permissions:
+  contents: read
+concurrency:
+  group: pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  denetle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+
+  # Yazma yetkisi olan bu iş PR'daki kodu indirmez ve çalıştırmaz.
+  # Yalnızca depo sahibinin, bu deponun içindeki bir daldan açtığı PR'lar birleşir.
+  birlestir:
+    needs: denetle
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == github.repository_owner &&
+      !github.event.pull_request.draft
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      SURUM: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Birleştir ve yayınla
+        run: |
+          if [ "$(gh pr view "$PR" --json isDraft,labels -q '.isDraft or any(.labels[]; .name == "beklet")')" = true ]; then
+            echo "PR taslak ya da 'beklet' etiketli, birleştirilmedi." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh pr merge "$PR" --squash --delete-branch --match-head-commit "$SURUM"
+          # GITHUB_TOKEN ile yapılan birleşme yayını kendiliğinden başlatmaz
+          gh workflow run yayinla.yml --ref main

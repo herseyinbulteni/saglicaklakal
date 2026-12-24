@@ -19,7 +19,9 @@ jobs:
         with: { node-version: 24, cache: npm }
       - uses: actions/configure-pages@v6
       - run: npm ci
-      - run: npx eleventy
+      - run: npm run build
+      - run: npm test
+      - run: echo "$GITHUB_SHA" > _site/surum.txt
       - uses: actions/upload-pages-artifact@v5
         with: { path: _site }
   yayinla:
@@ -31,3 +33,21 @@ jobs:
     steps:
       - id: dagit
         uses: actions/deploy-pages@v5
+  canli:
+    needs: yayinla
+    runs-on: ubuntu-latest
+    steps:
+      - name: Canlı siteyi kontrol et
+        run: |
+          site=https://saglicaklakal.com
+          for i in $(seq 24); do
+            [ "$(curl -s "$site/surum.txt?$i$RANDOM")" = "$GITHUB_SHA" ] && break
+            [ "$i" = 24 ] && { echo "::error::Yeni sürüm canlı sitede görünmüyor"; exit 1; }
+            sleep 5
+          done
+          curl -fsS "$site/sitemap.xml?$RANDOM" | grep -oE 'https://[^<]+' | sort -u > adresler
+          stil=$(curl -fsS "$site/?$RANDOM" | grep -oE '/assets/(stil|portal)[^"]+')
+          for a in $stil; do echo "$site$a"; done >> adresler
+          xargs -P 8 -I{} curl -s -o /dev/null -w '%{http_code} {}\n' {} < adresler > sonuc
+          echo "$(wc -l < sonuc) adres denendi"
+          if grep -v '^200 ' sonuc; then echo "::error::Açılmayan sayfa var"; exit 1; fi
