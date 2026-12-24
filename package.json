@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "eleventy --serve --port=8095",
-    "build": "eleventy"
+    "build": "eleventy",
+    "test": "node araclar/denetle.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.2.0",

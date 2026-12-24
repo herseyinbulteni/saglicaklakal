@@ -1,0 +1,12 @@
+name: Hata ya da düzeltme
+description: Bozuk görünen bir yer, yanlış ya da eski bir bilgi
+labels: [hata]
+body:
+  - type: input
+    id: sayfa
+    attributes: { label: Sayfanın adresi, placeholder: "https://saglicaklakal.com/..." }
+    validations: { required: true }
+  - type: textarea
+    id: sorun
+    attributes: { label: "Sorun nedir?", description: "Yanlış bilgi bildiriyorsanız doğrusunun kaynağını da ekleyin. Kişisel sağlık bilginizi yazmayın, bu sayfa herkese açıktır." }
+    validations: { required: true }

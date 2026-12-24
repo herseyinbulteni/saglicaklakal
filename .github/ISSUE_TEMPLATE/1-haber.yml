@@ -1,0 +1,16 @@
+name: Haber ya da rehber
+description: Yayınlanacak yeni bir yazı
+title: "Haber: "
+labels: [haber]
+body:
+  - type: input
+    id: konu
+    attributes: { label: Konu, description: "Bir cümleyle ne hakkında?" }
+    validations: { required: true }
+  - type: textarea
+    id: kaynak
+    attributes: { label: Kaynaklar, description: "Resmî duyuru, makale ya da haber bağlantıları" }
+    validations: { required: true }
+  - type: textarea
+    id: not
+    attributes: { label: Not, description: Emin olunmayan ya da araştırılacak noktalar }

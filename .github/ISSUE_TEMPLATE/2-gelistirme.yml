@@ -1,0 +1,12 @@
+name: Geliştirme
+description: Yeni özellik, tasarım ya da içerik düzeni değişikliği
+labels: [geliştirme]
+body:
+  - type: textarea
+    id: amac
+    attributes: { label: Amaç, description: "Ne değişsin, neden?" }
+    validations: { required: true }
+  - type: textarea
+    id: bitti
+    attributes: { label: Bitti sayılması için, description: "Her satıra bir koşul", value: "- [ ] " }
+    validations: { required: true }
