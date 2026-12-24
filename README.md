@@ -65,3 +65,5 @@ npm start
 ```
 
 Göndermeden önce: `npm run build && npm test`
+
+Bu satır geri alma denemesi için eklendi.
