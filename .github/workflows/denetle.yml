@@ -47,5 +47,8 @@ jobs:
             exit 0
           fi
           gh pr merge "$PR" --squash --delete-branch --match-head-commit "$SURUM"
-          # GITHUB_TOKEN ile yapılan birleşme yayını kendiliğinden başlatmaz
+          # GITHUB_TOKEN ile yapılan birleşme yayını başlatmaz, bağlı issue'ları da kapatmaz
           gh workflow run yayinla.yml --ref main
+          for n in $(gh pr view "$PR" --json closingIssuesReferences -q '.closingIssuesReferences[].number'); do
+            gh issue close "$n" --reason completed --comment "#$PR ile tamamlandı."
+          done
