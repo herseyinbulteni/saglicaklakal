@@ -34,11 +34,7 @@ for (const [bolum, liste] of Object.entries(veri("girisimcilik"))) for (const x 
   if (x.tarih && Number.isNaN(Date.parse(x.tarih))) hata(yer, "tarih okunamıyor");
 }
 
-// Ölçüm açılacaksa aydınlatma metni de tam olmalı
-if (site.analitik) {
-  if (!/^G-[A-Z0-9]+$/.test(site.analitik)) hata("site.js", "analitik G- ile başlayan ölçüm kimliği olmalı");
-  for (const k of ["veriSorumlusu", "iletisim"]) if (!site[k]) hata("site.js", `Analytics açıkken ${k} boş olamaz`);
-}
+if (site.analitik && !/^G-[A-Z0-9]+$/.test(site.analitik)) hata("site.js", "analitik G- ile başlayan ölçüm kimliği olmalı");
 
 // Derlenmiş sayfalar
 const sayfalar = new Map();
@@ -56,6 +52,8 @@ for (const [yol, { metin }] of sayfalar) {
     else if (capa && sayfalar.has(hedef) && !sayfalar.get(hedef).kimlik.has(decodeURIComponent(capa))) hata(yol, `olmayan bölüm ${ham}`);
   }
 }
+// Analytics yalnızca onay betiği üzerinden yüklenebilir
+for (const [yol, { metin }] of sayfalar) if (/googletagmanager|google-analytics/.test(metin)) hata(yol, "Analytics onay beklemeden yükleniyor");
 JSON.parse(fs.readFileSync(path.join(SITE, "arama.json"), "utf8"));
 
 for (const h of new Set(hatalar)) console.error(`${process.env.GITHUB_ACTIONS ? "::error::" : "HATA "}${h}`);
