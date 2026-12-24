@@ -257,6 +257,20 @@
   ],
   "girisimler": [
     {
+      "ad": "Kendine İyi Bak",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "2022",
+      "konular": [
+        "dijital-saglik",
+        "telesaglik",
+        "giyilebilir"
+      ],
+      "aciklama": "Özel hastanelerden randevu almayı, tıbbi sonuçları görmeyi ve doktorla görüntülü görüşmeyi tek uygulamada toplar. Akıllı yüzükle sağlık takibi de sunar.",
+      "url": "https://kendineiyibak.app/",
+      "kanit": "https://www.kendineiyibak.app/about"
+    },
+    {
       "ad": "Hevi AI",
       "ulke": "Türkiye",
       "sehir": "İstanbul",
