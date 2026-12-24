@@ -314,6 +314,10 @@
   "neden": "Uzaktan ve görüntülü muayenenin aile hekimliğinde nasıl işlediğini araştırıyor. Uzaktan muayenenin güvenliği ve sınırları üzerine yayın yapıyor.",
   "baglantilar": [
    {
+    "tur": "Kurum sayfası",
+    "url": "https://www.gtc.ox.ac.uk/about/fellows/trish-greenhalgh/"
+   },
+   {
     "tur": "LinkedIn",
     "url": "https://www.linkedin.com/in/trish-greenhalgh-08752569/"
    }
@@ -471,6 +475,130 @@
    {
     "tur": "Instagram (laboratuvar)",
     "url": "https://www.instagram.com/roborehab"
+   }
+  ]
+ },
+ {
+  "ad": "Levent Beker",
+  "unvan": "Koç Üniversitesi Makine Mühendisliği doçenti, Bio-Integrated Microdevices Laboratory direktörü",
+  "ulke": "Türkiye",
+  "konular": [
+   "giyilebilir"
+  ],
+  "neden": "Giyilebilir ve vücuda yerleştirilebilen tıbbi cihazlar ile biyosensörler geliştiriyor. Mikroiğneli ve ultrasonlu sensör araştırmaları izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://bmdl.bio/people/levent-beker/"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://bmdl.bio/"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?hl=en&user=vJzNWWUAAAAJ"
+   }
+  ]
+ },
+ {
+  "ad": "Özgür Atalay",
+  "unvan": "İstanbul Teknik Üniversitesi Tekstil Mühendisliği profesörü, Soft Sensors Lab kurucularından",
+  "ulke": "Türkiye",
+  "konular": [
+   "giyilebilir",
+   "robotik"
+  ],
+  "neden": "Tekstil tabanlı giyilebilir sensörler ve yumuşak robotik üzerine çalışıyor. Laboratuvarın sayfasında projeler, yayınlar ve haberler yer alıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://softsensorslab.itu.edu.tr/people/labmembers"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://softsensorslab.itu.edu.tr/"
+   },
+   {
+    "tur": "X (laboratuvar)",
+    "url": "https://x.com/softsensorslab"
+   },
+   {
+    "tur": "Instagram (laboratuvar)",
+    "url": "https://www.instagram.com/softsensorslab/"
+   },
+   {
+    "tur": "YouTube (laboratuvar)",
+    "url": "https://www.youtube.com/@softsensorslab"
+   }
+  ]
+ },
+ {
+  "ad": "İlkay Öksüz",
+  "unvan": "İstanbul Teknik Üniversitesi Bilgisayar Mühendisliği doçenti, PIMI Lab yöneticisi",
+  "ulke": "Türkiye",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "neden": "Tıbbi görüntülerin kalitesini ölçen ve MR çekimini hızlandırmayı amaçlayan yapay zekâ yöntemleri geliştiriyor. Yayınları sayfasında yer alıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://akademi.itu.edu.tr/oksuzilkay/"
+   },
+   {
+    "tur": "Kişisel site",
+    "url": "https://sites.google.com/view/oksuzilkay"
+   },
+   {
+    "tur": "X",
+    "url": "https://x.com/oksuzilkay"
+   },
+   {
+    "tur": "Google Akademik",
+    "url": "https://scholar.google.com/citations?user=tQdO94EAAAAJ&hl=en"
+   }
+  ]
+ },
+ {
+  "ad": "Barkan Uğurlu",
+  "unvan": "Özyeğin Üniversitesi Makine Mühendisliği doçenti, Biyomekatronik Laboratuvarı yöneticisi",
+  "ulke": "Türkiye",
+  "konular": [
+   "robotik"
+  ],
+  "neden": "Yönettiği laboratuvar, fiziksel güçlük yaşayan kişilere destek olacak robotik sistemler geliştiriyor. Projeler ve yayınlar izlenebilir.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://biomech.ozyegin.edu.tr/members/"
+   },
+   {
+    "tur": "Araştırma grubu",
+    "url": "https://biomech.ozyegin.edu.tr/"
+   }
+  ]
+ },
+ {
+  "ad": "Kemal Turhan",
+  "unvan": "Tıp Bilişimi Derneği (TURKMIA) Başkanı",
+  "ulke": "Türkiye",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "neden": "Tıp bilişimi alanındaki derneği yönetiyor. Kongre bildiri kitapları ve sempozyum haberleri derneğin sayfasında yayımlanıyor.",
+  "baglantilar": [
+   {
+    "tur": "Kurum sayfası",
+    "url": "https://turkmia.net/yonetim/"
+   },
+   {
+    "tur": "X (dernek)",
+    "url": "https://x.com/tipbilisimi"
+   },
+   {
+    "tur": "Instagram (dernek)",
+    "url": "https://www.instagram.com/tipbilisimi/"
    }
   ]
  },
@@ -685,7 +813,6 @@
     "tur": "X",
     "url": "https://x.com/rosalindpicard"
    }
-   
   ]
  },
  {

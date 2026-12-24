@@ -70,6 +70,26 @@
   "url": "https://doi.org/10.1056/AIoa2400802"
  },
  {
+  "yon": "olumlu",
+  "alan": "Kişiye göre tarama",
+  "baslik": "Yapay zekânın seçtiği riskli kadınlara ek MR, geç yakalanan kanseri azalttı",
+  "bulgu": "İsveç’te mamografisi temiz çıkan ama yapay zekânın yüksek riskli bulduğu 1.315 kadın kurayla ikiye ayrıldı. Erken yakalanamayan kanser, ek MR önerilenlerde binde 4,8, önerilmeyenlerde binde 26,1 oldu.",
+  "sinir": "Tek hastanede yapıldı; davet edilen 4.103 kadının üçte birinden azı katıldı. Fark, yapay zekâdan çok ek MR’ın etkisini gösteriyor.",
+  "calisma": "Salim ve ark., The Lancet, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1016/S0140-6736(26)01728-9"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "Hastanede kötüleşme uyarısı",
+  "baslik": "Yapay zekâ uyarısıyla ekip çağırmak, daha düşük ölüm oranıyla ilişkili",
+  "bulgu": "ABD’de 11 hastanede durumu kötüleşme riski taşıyan 23.132 hasta incelendi. Uyarının hızlı müdahale ekibine otomatik iletilmesinden önce hastanede ölüm oranı yüzde 23,1, sonrasında yüzde 18,6 oldu.",
+  "sinir": "Kura yoktu, önceki ve sonraki dönem karşılaştırıldı; aradaki farkın başka nedenleri de olabilir. Uyarıların hepsi ekibin çağrılmasıyla sonuçlanmadı.",
+  "calisma": "Nahass ve ark., NEJM AI, 2026",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1056/AIoa2500973"
+ },
+ {
   "yon": "olumsuz",
   "alan": "Kaçan tanı, uyarı yükü",
   "baslik": "Yaygın kullanılan sepsis uyarı sistemi hastaların üçte ikisini kaçırdı",
@@ -148,6 +168,26 @@
   "calisma": "Li ve ark., Nature Communications, 2026",
   "tur": "Laboratuvar/simülasyon",
   "url": "https://doi.org/10.1038/s41467-026-73779-6"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Mamografide yanlış yönlendirme",
+  "baslik": "Yapay zekânın kaçırdığı kanseri, onu kullanan uzmanlar da daha çok kaçırdı",
+  "bulgu": "Mamografi okuyan 10 uzman, 60 incelemeyi önce yapay zekâsız, altı hafta sonra yapay zekâyla değerlendirdi. Aracın işaretlemediği kanserlerde duyarlılık yüzde 71’den 39’a düştü.",
+  "sinir": "Az sayıda uzmanla ve seçilmiş görüntülerle yapılan bir sınama; gerçek taramadaki oranı göstermez. Aracın yanlış alarm verdiği görüntülerde ise özgüllük yüzde 21’den 39’a çıktı.",
+  "calisma": "Taib ve ark., Radiology, 2026",
+  "tur": "Laboratuvar/simülasyon",
+  "url": "https://doi.org/10.1148/radiol.252590"
+ },
+ {
+  "yon": "olumsuz",
+  "alan": "Muayene notunda hata",
+  "baslik": "Muayene notu yazan yapay zekâda tedaviyi etkileyebilecek hatalar bildirildi",
+  "bulgu": "Norveç’te bir hastanede 28 klinisyen, yapay zekânın yazdığı notlar için 355 değerlendirme formu doldurdu. Formların yüzde 11,8’inde düzeltilmezse tedaviyi ya da tanıyı etkileyebilecek en az bir hata vardı.",
+  "sinir": "Tek hastanede 5 hafta sürdü ve 578 notun yalnızca yüzde 61’i için form dolduruldu; tüm notlardaki hata oranı bilinmiyor. Hiçbir hatanın olası zararı ağır bulunmadı.",
+  "calisma": "Alfsen ve ark., NEJM AI, 2026",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1056/AIcs2600962"
  },
  {
   "yon": "karma",

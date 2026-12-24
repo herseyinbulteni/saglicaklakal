@@ -163,6 +163,16 @@
   "sosyal": []
  },
  {
+  "ad": "e-Rapor",
+  "grup": "Türkiye: resmî hizmetler",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık Bakanlığı’nın elektronik sağlık raporu sistemini tanıyabilir, rapor mevzuatını okuyabilir ve doğrulama sayfasına ulaşabilirsiniz.",
+  "url": "https://erapor.saglik.gov.tr/portal",
+  "sosyal": []
+ },
+ {
   "ad": "Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB)",
   "grup": "Türkiye: kurum, dernek ve merkezler",
   "konular": [
@@ -396,6 +406,32 @@
   ]
  },
  {
+  "ad": "Koç Üniversitesi İş Bankası Yapay Zekâ Merkezi (KUIS AI)",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "yapay-zeka",
+   "robotik"
+  ],
+  "aciklama": "Hesaplamalı biyoloji ve tıp dahil yapay zekâ araştırmalarını, projeleri, yayınları ve burs olanaklarını inceleyebilirsiniz.",
+  "url": "https://ai.ku.edu.tr/",
+  "sosyal": []
+ },
+ {
+  "ad": "Ulusal Manyetik Rezonans Araştırma Merkezi (UMRAM), Bilkent Üniversitesi",
+  "grup": "Türkiye: kurum, dernek ve merkezler",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "MR donanımı, görüntüleme yazılımı ve yapay zekâ araştırmalarını, yayınları ve Türkçe MR sözlüğünü inceleyebilirsiniz.",
+  "url": "https://umram.bilkent.edu.tr/",
+  "sosyal": [
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/umram/"
+   }
+  ]
+ },
+ {
   "ad": "Dünya Sağlık Örgütü: Dijital Sağlık",
   "grup": "Dünya: kurum ve düzenleyiciler",
   "konular": [
@@ -593,6 +629,17 @@
     "url": "https://www.youtube.com/user/MHRAgovuk"
    }
   ]
+ },
+ {
+  "ad": "Sağlık için Yapay Zekâ Küresel Girişimi (GI-AI4H)",
+  "grup": "Dünya: kurum ve düzenleyiciler",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "DSÖ ile iki BM kuruluşunun sağlıkta yapay zekâ için yürüttüğü ortak girişimin yayınlarını ve toplantı raporlarını okuyabilirsiniz.",
+  "url": "https://www.who.int/initiatives/global-initiative-on-ai-for-health",
+  "sosyal": []
  },
  {
   "ad": "Hamlyn Centre, Imperial College London",
@@ -807,6 +854,21 @@
    {
     "tur": "YouTube",
     "url": "https://www.youtube.com/c/IEEEEMBS"
+   }
+  ]
+ },
+ {
+  "ad": "Coalition for Health AI (CHAI)",
+  "grup": "Dünya: araştırma merkezleri ve topluluklar",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Sağlıkta sorumlu yapay zekâ kullanımı için hazırlanan rehberlere, model kartı örneğine ve açık kayıt listesine ulaşabilirsiniz.",
+  "url": "https://www.chai.org/",
+  "sosyal": [
+   {
+    "tur": "LinkedIn",
+    "url": "https://www.linkedin.com/company/coalition-for-health-ai/"
    }
   ]
  }
