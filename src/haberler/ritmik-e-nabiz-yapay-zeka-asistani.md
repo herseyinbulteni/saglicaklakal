@@ -4,7 +4,6 @@ ozet: Sağlık Bakanlığı’nın tanıttığı asistan tahlil ve reçeteleri s
 date: 2026-12-24T12:00:00+03:00
 kategori: dijital-saglik
 cizim: mesaj
-manset: true
 kaynaklar:
   - { ad: "Son Dakika / AA, 26 Kasım 2026", url: "https://www.sondakika.com/saglik/haber-saglik-bakanligi-e-nabiz-i-yapay-zeka-asistani-rit-20465852/" }
   - { ad: "gdh dijital, 3 Aralık 2026", url: "https://gdhdijital.com/haber/saglikta-yapay-zek-donemi-86-milyon-vatandasin-kisisel-saglik-asistani-olacak-6cudeg6qiv3" }
