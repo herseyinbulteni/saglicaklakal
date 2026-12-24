@@ -1,6 +1,7 @@
 ---
 layout: temel.njk
 title: Rehberler
+seo: "Dijital sağlık ve giyilebilir cihaz rehberleri"
 ozet: Cihaz seçerken, bir çalışmayı okurken ya da muayeneye hazırlanırken işinize yarayacak yazılar.
 permalink: /rehberler/
 ---
@@ -8,5 +9,6 @@ permalink: /rehberler/
 <header class="sayfa-bas"><h1>Rehberler</h1><p>Cihaz seçerken, bir çalışmayı okurken ya da muayeneye hazırlanırken işinize yarayacak yazılar.</p></header>
 <div class="sayfa-govde">
 {{ suzgec(kategoriler, "Başlıkta ve özette ara") }}
+<h2 class="gizli">Tüm yazılar</h2>
 <ul class="satirlar">{% for h in collections.haberler | rehber %}{{ satir(h, h.data.kategori | kategori) }}{% endfor %}</ul>
 </div>

@@ -7,11 +7,13 @@ layout: temel.njk
 <div class="haber-duzen">
 <article class="haber">
   <header>
+    {% gezinme %}
     {{ kunye(ben, k) }}
     <h1>{{ title }}</h1>
     <p class="spot">{{ ozet }}</p>
+    {% if guncelleme %}<p class="guncel">Güncellendi: <time datetime="{{ guncelleme | iso }}">{{ guncelleme | tarih }}</time></p>{% endif %}
   </header>
-  <div class="haber-gorsel">{% kapak ben %}</div>
+  <div class="haber-gorsel"><img src="/paylasim/{{ page.fileSlug }}.png" width="1200" height="630" alt="{{ title }}, temsilî çizim" fetchpriority="high"></div>
   <div class="metin">
     {{ content | safe }}
     <p class="imza">Sağlıcakla kal.</p>
@@ -33,7 +35,6 @@ layout: temel.njk
   <p><a class="git" href="/konu/{{ k.slug }}/">{{ k.ad }} sayfasına git</a></p>
 </aside>
 </div>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"{{ 'Article' if tur == 'Rehber' else 'NewsArticle' }}","headline":{{ title | json | safe }},"description":{{ ozet | json | safe }},"datePublished":"{{ page.date | iso }}","inLanguage":"tr","image":"{{ site.url }}/paylasim/{{ page.fileSlug }}.png","mainEntityOfPage":"{{ site.url }}{{ page.url }}","publisher":{"@type":"Organization","name":"{{ site.ad }}","url":"{{ site.url }}"}}</script>
 {% set ayni = collections.haberler | adsiz([page.url]) | kategoride(kategori) | ilk(4) %}
 <section class="bolum">
   <div class="bolum-bas"><h2>{{ k.ad }} konusunda diğer yazılar</h2><a href="/konu/{{ k.slug }}/">Tümü</a></div>
