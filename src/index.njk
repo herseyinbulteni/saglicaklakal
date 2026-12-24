@@ -4,7 +4,7 @@ layout: temel.njk
 {% from "parca.njk" import kart, kunye, etkinlik %}
 {% set guncel = collections.haberler | guncel %}
 {% set m = guncel | oneCikan %}
-{% set bilimsel = guncel | bilim | adsiz([m.url]) | ilk(5) %}
+{% set bilimsel = guncel | bilim | adsiz([m.url]) | ilk(12) %}
 {% set bilimUrl = bilimsel | adresler %}
 {% set bilimTum = guncel | bilim | adresler %}
 {% set haber = guncel | adsiz([m.url]) | adsiz(bilimTum) %}
@@ -13,9 +13,9 @@ layout: temel.njk
 <h1 class="gizli">Sağlıcakla Kal: sağlık teknolojileri portalı</h1>
 <div class="giris">
   <section class="g-manset akis" aria-label="Güncel haberler">
-    <ul class="akis-kutu">
+    <ul class="akis-kutu" tabindex="-1">
     {% for h in akan %}
-      <li class="manset{% if loop.first %} etkin{% endif %}">
+      <li class="manset">
         <div class="akis-gorsel" aria-hidden="true">{% kapak h %}</div>
         <div class="akis-yazi">{{ kunye(h, h.data.kategori | kategori) }}
         <h2><a href="{{ h.url }}">{{ h.data.title }}</a></h2>
@@ -25,16 +25,18 @@ layout: temel.njk
     </ul>
     <div class="akis-alt">
       {% for h in akan %}<button type="button" class="akis-git" aria-label="{{ loop.index }}. haber: {{ h.data.title }}"{% if loop.first %} aria-current="true"{% endif %}><span></span></button>{% endfor %}
+      <button type="button" class="akis-ok" data-yon="-1" aria-label="Önceki haber">↑</button><button type="button" class="akis-ok" data-yon="1" aria-label="Sonraki haber">↓</button>
       <button type="button" class="akis-dur">Durdur</button>
     </div>
   </section>
-  <section class="g-liste">
-    <div class="bolum-bas"><h2>Son haberler</h2><a href="/haberler/">Tümü</a></div>
-    <ul>{% for h in haber | atla(4) | ilk(5) %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul>
+  {# Liste döngüsel aktığı için kutudaki haberler sona gelir #}
+  <section class="g-liste" aria-label="Son haberler">
+    <div class="bolum-bas"><h2>Son haberler</h2><button type="button" class="akis-dur" aria-label="Son haberler akışını durdur">Durdur</button><a href="/haberler/">Tümü</a></div>
+    <div class="kayan" tabindex="0" role="group" aria-label="Son haberler, kaydırılabilir liste"><ul>{% for h in haber | atla(4) | concat(haber | ilk(4)) | ilk(12) %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul></div>
   </section>
-  <section class="g-liste">
-    <div class="bolum-bas"><h2>Bilimsel gelişmeler</h2><a href="/bilim/">Tümü</a></div>
-    <ul>{% for h in bilimsel %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul>
+  <section class="g-liste" aria-label="Bilimsel gelişmeler">
+    <div class="bolum-bas"><h2>Bilimsel gelişmeler</h2><button type="button" class="akis-dur" aria-label="Bilimsel gelişmeler akışını durdur">Durdur</button><a href="/bilim/">Tümü</a></div>
+    <div class="kayan" tabindex="0" role="group" aria-label="Bilimsel gelişmeler, kaydırılabilir liste"><ul>{% for h in bilimsel %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul></div>
   </section>
 </div>
 

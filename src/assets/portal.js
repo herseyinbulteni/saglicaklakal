@@ -10,22 +10,100 @@ dugme?.addEventListener("click", () => {
   document.getElementById("menu").classList.toggle("acik", acik);
 });
 
-// Üstteki haber kutusu: süreyi etkin çubuğun CSS animasyonu tutar, bitince sıradaki haber gelir
+const azHareket = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Üstteki haber kutusu: okur da kaydırabilir. Süreyi etkin çubuğun CSS animasyonu tutar, bitince sıradaki haber gelir.
 const akis = document.querySelector(".akis");
 if (akis) {
-  const haberler = [...akis.querySelectorAll(".manset")], cubuklar = [...akis.querySelectorAll(".akis-git")], dur = akis.querySelector(".akis-dur");
-  let sira = 0;
-  const goster = (n) => {
+  const kutu = akis.querySelector(".akis-kutu"), haberler = [...kutu.children], cubuklar = [...akis.querySelectorAll(".akis-git")], dur = akis.querySelector(".akis-dur");
+  let sira = 0, boy = 0, kopya = null;
+  const isaretle = (n) => {
     if (n === sira) return;
-    haberler.forEach((h, i) => { h.classList.toggle("cikan", i === sira); h.classList.toggle("etkin", i === n); });
     cubuklar.forEach((c, i) => (i === n ? c.setAttribute("aria-current", "true") : c.removeAttribute("aria-current")));
     sira = n;
   };
+  const git = (n) => kutu.scrollTo({ top: n * boy, behavior: azHareket ? "instant" : "smooth" });
+  const kopyayiAt = () => { if (!kopya) return; kopya.remove(); kopya = null; kutu.scrollTo({ top: 0, behavior: "instant" }); };
+  const sonraki = () => {
+    if (sira < haberler.length - 1) return git(sira + 1);
+    // Sondan başa dönerken de aşağıdan yukarı aksın
+    kopya = haberler[0].cloneNode(true);
+    kopya.setAttribute("aria-hidden", "true");
+    kopya.querySelectorAll("a").forEach((a) => (a.tabIndex = -1));
+    kutu.append(kopya);
+    git(haberler.length);
+  };
+  const olc = () => {
+    kutu.style.height = "auto";
+    kutu.style.setProperty("--boy", "auto");
+    const yeni = Math.ceil(Math.max(...haberler.map((h) => h.getBoundingClientRect().height)));
+    kutu.style.height = `${yeni + kutu.offsetHeight - kutu.clientHeight}px`;
+    kutu.style.setProperty("--boy", `${yeni}px`);
+    boy = yeni;
+    kutu.scrollTo({ top: sira * boy, behavior: "instant" });
+  };
+  let en = 0;
+  new ResizeObserver(() => { if (kutu.clientWidth !== en) { en = kutu.clientWidth; olc(); } }).observe(kutu);
+  document.fonts?.ready.then(olc);
+  kutu.addEventListener("scroll", () => {
+    if (!boy) return;
+    const n = Math.round(kutu.scrollTop / boy);
+    isaretle(n % haberler.length);
+    if (kopya && kutu.scrollTop >= haberler.length * boy - 1) kopyayiAt();
+  }, { passive: true });
+  kutu.addEventListener("touchstart", () => akis.classList.add("tutuldu"), { passive: true });
+  for (const o of ["touchend", "touchcancel"]) kutu.addEventListener(o, () => akis.classList.remove("tutuldu"), { passive: true });
   cubuklar.forEach((c, i) => {
-    c.addEventListener("click", () => goster(i));
-    c.addEventListener("animationend", () => goster((sira + 1) % haberler.length));
+    c.addEventListener("click", () => git(i));
+    c.addEventListener("animationend", sonraki);
   });
+  for (const o of akis.querySelectorAll(".akis-ok")) o.addEventListener("click", () => (o.dataset.yon === "1" ? sonraki() : git((sira || haberler.length) - 1)));
   dur.addEventListener("click", () => { dur.textContent = akis.classList.toggle("durdu") ? "Devam et" : "Durdur"; });
+}
+
+// Yavaşça akan listeler. Okur kaydırınca akış durur, bırakınca kaldığı yerden sürer.
+for (const bolum of document.querySelectorAll(".g-liste")) {
+  const kap = bolum.querySelector(".kayan"), liste = kap?.firstElementChild, dur = bolum.querySelector(".akis-dur");
+  if (!kap) continue;
+  if (azHareket) { dur.hidden = true; continue; }
+  const HIZ = 22, BEKLE = 2500;
+  let durdu = false, uzerinde = false, gorunur = false, bekle = 0, konum = 0, once = 0, kopya = null;
+  const kopyala = () => {
+    kopya?.remove(); kopya = null;
+    if (liste.offsetHeight <= kap.clientHeight) return;
+    kopya = liste.cloneNode(true);
+    kopya.setAttribute("aria-hidden", "true");
+    kopya.querySelectorAll("a").forEach((a) => (a.tabIndex = -1));
+    kap.append(kopya);
+  };
+  const adim = (t) => {
+    const gecen = Math.min(t - once, 100);
+    once = t;
+    if (!gorunur) return;
+    if (kopya && !durdu && !uzerinde && t > bekle && !kap.matches(":focus-visible, :has(:focus-visible)")) {
+      konum += (HIZ * gecen) / 1000;
+      const tur = kopya.offsetTop - liste.offsetTop;
+      if (konum >= tur) konum -= tur;
+      kap.scrollTop = konum;
+    }
+    requestAnimationFrame(adim);
+  };
+  const elle = () => { bekle = performance.now() + BEKLE; };
+  kap.addEventListener("scroll", () => { if (Math.abs(kap.scrollTop - konum) > 2) { konum = kap.scrollTop; elle(); } }, { passive: true });
+  for (const o of ["wheel", "touchstart", "touchmove", "touchend", "pointerdown", "keydown"]) kap.addEventListener(o, elle, { passive: true });
+  kap.addEventListener("pointerenter", (e) => { uzerinde = e.pointerType === "mouse"; });
+  kap.addEventListener("pointerleave", () => { uzerinde = false; });
+  dur.addEventListener("click", () => {
+    durdu = !durdu;
+    dur.textContent = durdu ? "Devam et" : "Durdur";
+    dur.setAttribute("aria-label", `${bolum.getAttribute("aria-label")} akışını ${durdu ? "sürdür" : "durdur"}`);
+  });
+  new ResizeObserver(kopyala).observe(kap);
+  new IntersectionObserver(([g]) => {
+    const vardi = gorunur;
+    gorunur = g.isIntersecting;
+    if (gorunur && !vardi) requestAnimationFrame((t) => { once = t; adim(t); });
+  }).observe(kap);
 }
 
 // Tarihi geçen etkinlikleri gizle
