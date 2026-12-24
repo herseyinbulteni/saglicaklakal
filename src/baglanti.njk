@@ -8,23 +8,34 @@ eleventyComputed:
   title: "{{ b.ad | safe }}"
   ozet: "{{ b.metin | safe }}"
 ---
-{% from "parca.njk" import kart %}
+{% from "parca.njk" import kart, kunye %}
+{% macro yerler(b) %}{% for y in b.yerler %}<a href="{{ y.url }}">{{ y.ad }}</a>{{ ", " if not loop.last }}{% endfor %}{% endmacro %}
+{% set yazi = collections.haberler | yaziBul(b) %}
 <div class="bag-sayfa">
-<article class="bag{% if not b.cerceve %} bag-kart{% endif %}">
+<article class="bag">
   <header class="bag-ust">
     <div><h1>{{ b.ad }}</h1><p>{{ b.alan }}</p></div>
-    <div class="bag-dugme"><button type="button" data-paylas="{{ b.sayfa }}">Bağlantıyı paylaş</button>{% if b.cerceve %}<a href="{{ b.url }}" target="_blank" rel="noopener" data-disari>Sitesinde aç</a>{% endif %}</div>
+    <div class="bag-dugme"><button type="button" data-paylas="{{ b.sayfa }}">Bağlantıyı paylaş</button>{% if b.cerceve or b.okuyucu %}<a href="{{ b.url }}" target="_blank" rel="noopener" data-disari>Sitesinde aç</a>{% endif %}</div>
   </header>
-  {% if b.cerceve %}<div class="bag-cerceve"><iframe src="{{ b.url }}" title="{{ b.ad }}" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox" credentialless referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe></div>
-  <p class="bag-not">Bu sayfa {{ b.alan }} sitesine aittir. Görünmüyorsa “Sitesinde aç” düğmesini kullanın.</p>
-  {% else %}<div class="bag-metin"><p>{{ b.metin }}</p>
-  <p class="bag-nerede">Geçtiği yer: {% for y in b.yerler %}<a href="{{ y.url }}">{{ y.ad }}</a>{{ ", " if not loop.last }}{% endfor %}</p>
-  <p><a class="bag-git" href="{{ b.url }}" target="_blank" rel="noopener" data-disari>{{ b.alan }} sitesinde aç</a></p>
-  <p class="bag-not">Bu sayfa pencere içinde gösterilemiyor. Düğme onu yeni sekmede açar.</p></div>{% endif %}
+  {% if b.cerceve %}<div class="bag-cerceve"><iframe src="{{ b.cerceve }}" title="{{ b.ad }}" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-presentation" credentialless referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; encrypted-media; picture-in-picture"></iframe></div>
+  <p class="bag-not">İçerik {{ b.alan }} sitesine aittir. Görünmüyorsa “Sitesinde aç” düğmesini kullanın.</p>
+  {% elif b.okuyucu %}<div class="bag-govde" tabindex="0"><div class="bag-metin" data-okuyucu="{{ b.okuyucu }}" data-betik="{{ '/assets/okuyucu.js' | surum }}">
+    <p class="bag-nerede">{{ "Türkçe anlatımı" if "bsky" not in b.okuyucu else "Geçtiği yer" }}: {{ yerler(b) }}</p>
+    <p class="ok-bekle"><span class="js-var">Yükleniyor</span><noscript>Bu içerik için JavaScript gerekir. “Sitesinde aç” düğmesini kullanabilirsiniz.</noscript></p>
+  </div></div>
+  {% else %}<div class="bag-govde" tabindex="0"><div class="bag-metin">
+    {% if not yazi %}<p>{{ b.metin }}</p>{% endif %}
+    <p><a class="bag-git" href="{{ b.url }}" target="_blank" rel="noopener" data-disari>{{ b.alan }} sayfasını aç</a></p>
+    <p class="bag-not">Bu sayfa başka bir sitenin içinde gösterilemiyor. Düğme onu ayrı bir pencerede açar, Sağlıcakla Kal arkada açık kalır.</p>
+    {% if b.kardesler.length %}<h2>Burada açabileceğiniz diğer bağlantılar</h2><ul class="bag-liste">{% for x in b.kardesler %}<li><a href="{{ x.url }}" rel="noopener">{{ x.ad }}</a></li>{% endfor %}</ul>{% endif %}
+    {% if yazi %}<p class="bag-nerede bag-ara">Bu kaynağa dayanan yazımız:</p><h2 class="bag-yazi">{{ yazi.data.title }}</h2><p class="spot">{{ yazi.data.ozet }}</p><div class="metin">{{ yazi.templateContent | safe }}</div>
+    {% else %}<p class="bag-nerede">Geçtiği yer: {{ yerler(b) }}</p>
+    {% set yakin = collections.haberler | yakinHaber(b.konular) %}{% if yakin.length %}<h2>Aynı konudaki haberler</h2><div class="bag-kartlar">{% for h in yakin %}{{ kart(h, h.data.kategori | kategori) }}{% endfor %}</div>{% endif %}{% endif %}
+  </div></div>{% endif %}
 </article>
 </div>
 <section class="bolum bag-devam">
-  {% if b.cerceve %}<p class="bag-nerede">{{ b.metin }} Geçtiği yer: {% for y in b.yerler %}<a href="{{ y.url }}">{{ y.ad }}</a>{{ ", " if not loop.last }}{% endfor %}</p>{% endif %}
+  {% if b.cerceve %}<p class="bag-nerede">{{ b.metin }} Geçtiği yer: {{ yerler(b) }}</p>{% endif %}
   <div class="bolum-bas"><h2>Sağlıcakla Kal’dan son haberler</h2><a href="/haberler/">Tümü</a></div>
   <div class="dortlu">{% for h in collections.haberler | guncel | ilk(4) %}{{ kart(h, h.data.kategori | kategori) }}{% endfor %}</div>
 </section>

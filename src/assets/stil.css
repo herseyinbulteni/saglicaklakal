@@ -247,14 +247,28 @@ form.iletisim{display:none;margin-top:1.75rem;background:var(--zemin2);border-ra
 .bag-git{display:inline-flex;align-items:center;min-height:2.75rem;padding:.4rem 1.1rem;border-radius:4px;font:600 1rem var(--ui);text-decoration:none}
 .bag-not{font:500 .9375rem/1.45 var(--ui);color:var(--ikincil)}.bag>.bag-not{padding:.55rem 1.25rem}
 .bag-nerede{font:500 1rem/1.5 var(--ui)}.bag-nerede a{color:var(--bag)}.bag-devam>.bag-nerede{max-width:48rem;margin-bottom:2rem}.bag-devam{margin-top:1.5rem}
-.bag-sayfa{padding:1.5rem var(--kenar) 0}.bag-sayfa .bag{border:1px solid var(--cizgi);border-radius:6px;overflow:hidden}.bag-sayfa .bag-cerceve{flex:none;height:75vh}.bag-sayfa .bag-kart{max-width:44rem}
-.pencere{width:min(76rem,100vw - 2rem);height:min(62rem,100dvh - 2rem);max-width:none;max-height:none;margin:auto;padding:0;border:0;border-radius:6px;overflow:hidden;color:inherit;background:#fff}
-.pencere .bag{height:100%}.pencere:has(.bag-kart){width:min(42rem,100vw - 2rem);height:fit-content;max-height:calc(100dvh - 2rem);overflow:auto}
+.bag-sayfa{padding:1.5rem var(--kenar) 0}.bag-sayfa .bag{border:1px solid var(--cizgi);border-radius:6px;overflow:hidden}.bag-sayfa .bag-cerceve{flex:none;height:85vh}
+.pencere{width:calc(100vw - 2rem);height:calc(100dvh - 2rem);max-width:none;max-height:none;margin:auto;padding:0;border:0;border-radius:6px;overflow:hidden;color:inherit;background:#fff}
+.pencere .bag{height:100%}.pencere .bag-govde{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+.pencere .bag-ust{padding-block:.6rem}.pencere .bag>.bag-not{padding-block:.35rem;font-size:.875rem}
+.bag-govde .bag-metin{max-width:50rem;margin:0 auto;padding:1.75rem 1.25rem 3rem}
+.bag-metin>h2{font-size:1.375rem;margin:2rem 0 .6rem}.bag-metin>h2.bag-yazi{font-size:1.875rem;margin:.3rem 0 .6rem}.bag-metin .bag-ara{margin-top:2.25rem;padding-top:1.5rem;border-top:1px solid var(--cizgi)}.bag-metin .metin{margin-top:1.4rem}
+.bag-liste{list-style:none;padding:0;margin:0}.bag-liste a{display:block;padding:.6rem 0;border-top:1px solid var(--cizgi);font:600 1.0625rem var(--ui);color:var(--bag)}
+.bag-kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}.bag-kartlar .kart h3{font-size:1.0625rem}
+html:not(.js) .js-var{display:none}
+.ok-metin{margin-top:1.5rem;font-size:1.125rem;line-height:1.7;overflow-wrap:break-word}.ok-metin a,.ok-not a{color:var(--bag)}
+.ok-metin h2{font-size:1.75rem;line-height:1.25;margin:1.6em 0 .5em}.ok-metin>h2:first-child{margin-top:0}.ok-metin h3{font-size:1.3125rem;margin:1.5em 0 .4em}.ok-metin :is(h4,h5,h6){font-size:1.125rem;margin:1.3em 0 .3em}
+.ok-metin p+p{margin-top:1em}.ok-metin :is(ul,ol){padding-left:1.5em;margin:1em 0}.ok-metin li+li{margin-top:.4em}
+.ok-metin .ok-not,.ok-not{font:500 .9375rem/1.5 var(--ui);color:var(--ikincil)}.ok-metin .ok-not+.ok-not{margin-top:.3rem}.ok-bilgi{padding:.8rem 0;border-block:1px solid var(--cizgi)}
+.ok-metin figure{margin:1.6em 0;padding:1rem 0;border-block:1px solid var(--cizgi)}.ok-metin figcaption{font:500 1rem/1.5 var(--ui);margin-bottom:.7rem}
+.ok-tablo{overflow-x:auto}.ok-tablo table{border-collapse:collapse;font:500 .9375rem/1.4 var(--ui);min-width:100%}.ok-tablo :is(td,th){padding:.4rem .6rem;border-bottom:1px solid var(--cizgi);text-align:left;vertical-align:top}.ok-tablo th{font-weight:700}
+.ok-metin details{margin-top:2rem}.ok-metin summary{font:700 1.125rem var(--ui);cursor:pointer;padding:.5rem 0}.ok-metin details li{font-size:.9688rem;line-height:1.5}
+.ok-gonderi{padding:1.1rem 0;margin-top:1.1rem;border-top:1px solid var(--cizgi)}.ok-metin .ok-yazi{white-space:pre-line;margin-top:.3rem}.ok-resim{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}.ok-resim img{max-width:100%;max-height:22rem;border-radius:4px}
 .pencere::backdrop{background:rgb(29 20 32/.6)}
 html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
 @media (max-width:48rem){
   .bag-ust{flex-direction:column;align-items:stretch;padding:.8rem 1rem}.bag-dugme :is(a,button){flex:1 1 auto;padding:0 .6rem;font-size:.9375rem}
-  .pencere:not(:has(.bag-kart)){width:100vw;height:100dvh;border-radius:0}
+  .pencere{width:100vw;height:100dvh;border-radius:0}.bag-kartlar{grid-template-columns:1fr}
 }
 
 @media (max-width:70rem){

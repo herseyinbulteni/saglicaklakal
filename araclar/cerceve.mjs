@@ -1,4 +1,5 @@
 // Hangi dış sayfaların site içindeki pencerede açılabildiğini ölçer, src/_data/cerceve.json dosyasına yazar.
+// YouTube kanal kimliklerini ve makalelerin Europe PMC kayıtlarını da bulup src/_data/gomme.json dosyasına yazar.
 // Yanıt vermeyen sitelerde önceki sonuç korunur.
 import fs from "node:fs";
 import { baglantilar } from "../lib/baglantilar.js";
@@ -6,7 +7,7 @@ import { baglantilar } from "../lib/baglantilar.js";
 const DOSYA = "src/_data/cerceve.json", onceki = new Set(JSON.parse(fs.readFileSync(DOSYA, "utf8")));
 // Başlıkları izin verse de çerçeve içinde boş ya da bozuk açılan siteler (24 Aralık 2026’da Chrome ile denendi)
 const OLMAZ = new Set([
-  "doi.org", "pubmed.ncbi.nlm.nih.gov", "jmir.org", "ai.jmir.org", "mhealth.jmir.org", "drerictopol.com", "humanoid.itu.edu.tr", "softsensorslab.itu.edu.tr", "lhustek.com", "neyimvar.gov.tr", "samueli.ucla.edu", "uhds.saglik.gov.tr", "utsuygulama.saglik.gov.tr", "albert.health", "dayone.swiss", "depark.com", "gibtu.edu.tr", "acibademkulucka.com", "ec.europa.eu", "sdplatform.com",
+  "doi.org", "pubmed.ncbi.nlm.nih.gov", "jmir.org", "ai.jmir.org", "mhealth.jmir.org", "albert.health", "dayone.swiss", "sdplatform.com",
 ]);
 const izinli = [], sorunlu = [], kuyruk = baglantilar();
 const toplam = kuyruk.length;
@@ -22,6 +23,42 @@ const olc = async ({ url, alan }) => {
     if (acik && r.url.startsWith("https:") && /text\/html/.test(r.headers.get("content-type") ?? "")) izinli.push(url);
   } catch (e) { sorunlu.push(`${e.cause?.code ?? e.name} ${url}`); if (onceki.has(url)) izinli.push(url); }
 };
+// Kaynağın kendi sunduğu gösterim yolları
+const GOMME = "src/_data/gomme.json", eskiGomme = fs.existsSync(GOMME) ? JSON.parse(fs.readFileSync(GOMME, "utf8")) : {}, gomme = {};
+const gommeBul = async ({ url, alan }) => {
+  const doi = url.match(/^https:\/\/doi\.org\/(.+)/)?.[1], pmid = url.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)?.[1];
+  if (alan !== "youtube.com" && !doi && !pmid) return;
+  try {
+    if (alan === "youtube.com") {
+      const kanal = (await (await fetch(url, { signal: AbortSignal.timeout(12000), headers: { "accept-language": "tr" } })).text()).match(/"externalId":"(UC[\w-]{22})"/)?.[1];
+      if (kanal) gomme[url] = { kanal };
+    } else {
+      const sorgu = doi ? `DOI:"${decodeURIComponent(doi)}"` : `EXT_ID:${pmid} AND SRC:MED`;
+      const k = (await (await fetch(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=${encodeURIComponent(sorgu)}`, { signal: AbortSignal.timeout(12000) })).json()).resultList?.result?.[0];
+      // Tam metin yalnızca açık erişimli ve lisansı belli makalelerde gösterilir
+      const tam = k?.isOpenAccess === "Y" && k.pmcid && /^cc/i.test(k.license ?? "");
+      if (tam || k?.abstractText) gomme[url] = { kaynak: k.source, no: k.id, ...(tam ? { pmc: k.pmcid, lisans: k.license.toUpperCase() } : {}) };
+    }
+  } catch { /* eski kayıt aşağıda korunur */ }
+  if (!gomme[url] && eskiGomme[url]) gomme[url] = eskiGomme[url];
+};
+const gommeKuyruk = baglantilar();
+await Promise.all(Array.from({ length: 6 }, async () => { while (gommeKuyruk.length) await gommeBul(gommeKuyruk.shift()); }));
+fs.writeFileSync(GOMME, `${JSON.stringify(Object.fromEntries(Object.entries(gomme).sort(([a], [b]) => (a < b ? -1 : 1))), null, 1)}\n`);
+console.log(`${Object.keys(gomme).length} bağlantı için gömme kaydı bulundu.`);
+
+// Açık erişimli makalelerin metni siteye alınır. Lisansları (CC BY, CC BY-NC, CC BY-NC-ND) atıfla ve ticari olmayan kullanımda buna izin verir
+fs.mkdirSync("src/makale", { recursive: true });
+const metinler = Object.values(gomme).filter((k) => k.pmc && !fs.existsSync(`src/makale/${k.pmc}.xml`)).map((k) => k.pmc);
+await Promise.all(Array.from({ length: 4 }, async () => { while (metinler.length) {
+  const pmc = metinler.shift();
+  try {
+    const y = await fetch(`https://www.ebi.ac.uk/europepmc/webservices/rest/${pmc}/fullTextXML`, { signal: AbortSignal.timeout(90000) }), x = await y.text();
+    if (!y.ok || !x.trimEnd().endsWith("</article>")) throw new Error(y.status);
+    fs.writeFileSync(`src/makale/${pmc}.xml`, x);
+  } catch (e) { console.log(`Makale metni alınamadı, komutu yeniden çalıştırın: ${pmc} (${e.message})`); }
+} }));
+
 await Promise.all(Array.from({ length: 24 }, async () => { while (kuyruk.length) await olc(kuyruk.shift()); }));
 fs.writeFileSync(DOSYA, `${JSON.stringify(izinli.sort(), null, 1)}\n`);
 console.log(`${toplam} bağlantının ${izinli.length} tanesi pencerede açılabiliyor.`);
