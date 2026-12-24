@@ -1,0 +1,29 @@
+---
+layout: sayfa.njk
+title: İletişim
+ozet: Hata bildirmek, düzeltme ya da kaldırma istemek ve öneri göndermek için Sağlıcakla Kal’a yazın.
+permalink: /iletisim/
+---
+<p>Bir hata gördüyseniz, bir bilginin düzeltilmesini ya da kaldırılmasını istiyorsanız veya öneriniz varsa bize yazın. Yazdıklarınız yalnızca site yöneticisine ulaşır, sitede yayımlanmaz.</p>
+<p><strong>Kişisel sağlık sorularına yanıt veremiyoruz.</strong> Sağlık bilgilerinizi ya da kimlik numaranızı yazmayın. Acil durumda 112’yi arayın.</p>
+<form class="iletisim" method="post" data-form="1FAIpQLSdwXS8eh54gr1El7fe9sXI8TTonVEhDW7LMgVhYPEzY7f_vtw">
+  <label for="i-konu">Konu</label>
+  <select id="i-konu" name="entry.1862139555">
+    <option>Hata bildirimi</option>
+    <option>Düzeltme ya da kaldırma isteği</option>
+    <option>Kişisel veri başvurusu (KVKK)</option>
+    <option>Öneri</option>
+    <option>Diğer</option>
+  </select>
+  <label for="i-sayfa">İlgili sayfa <span>(isteğe bağlı)</span></label>
+  <input id="i-sayfa" name="entry.121063105" maxlength="300" autocomplete="off" placeholder="Sayfanın adı ya da adresi">
+  <label for="i-ileti">İletiniz</label>
+  <textarea id="i-ileti" name="entry.101554353" rows="7" maxlength="4000" required></textarea>
+  <label for="i-eposta">E-posta adresiniz <span>(isteğe bağlı, yanıt isterseniz yazın)</span></label>
+  <input id="i-eposta" name="entry.1054024183" type="email" maxlength="200" autocomplete="email">
+  <div class="gizli" aria-hidden="true"><label>Bu alanı boş bırakın<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
+  <p class="not">Form Google Forms ile kaydedilir. Ayrıntılar <a href="/gizlilik/#iletisim-formu">gizlilik sayfasında</a>.</p>
+  <button>Gönder</button>
+  <p class="durum" role="status"></p>
+</form>
+<noscript><p>Form için JavaScript gerekir. Dilerseniz <a href="https://github.com/herseyinbulteni/saglicaklakal/issues">GitHub üzerinden</a> yazabilirsiniz. Oradaki yazışmalar herkese açıktır.</p></noscript>

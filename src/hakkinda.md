@@ -26,7 +26,7 @@ Sitedeki metinler ve çizimler yapay zekâ ile üretilir, haberler site yönetic
 
 ## Düzeltme ve öneri
 
-Bir hata görürseniz ya da listelerdeki bilginizin değişmesini isterseniz [GitHub üzerinden bildirin](https://github.com/herseyinbulteni/saglicaklakal/issues).
+Bir hata görürseniz ya da listelerdeki bilginizin değişmesini isterseniz [iletişim formundan yazın](/iletisim/).
 
 ## Sağlık uyarısı
 

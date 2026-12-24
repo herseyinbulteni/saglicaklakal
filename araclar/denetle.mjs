@@ -43,7 +43,7 @@ for (const f of fs.readdirSync(SITE, { recursive: true }).filter((f) => f.endsWi
   const metin = fs.readFileSync(path.join(SITE, f), "utf8");
   sayfalar.set(yol, { metin, kimlik: new Set([...metin.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1])) });
 }
-for (const y of ["/", "/haberler/", "/bilim/", "/uzmanlar/", "/kurumlar/", "/girisimcilik/", "/takvim/", "/yasal-uyari/", "/yapay-zeka-beyani/", "/gizlilik/"]) if (!sayfalar.has(y)) hata(y, "sayfa üretilmedi");
+for (const y of ["/", "/haberler/", "/bilim/", "/uzmanlar/", "/kurumlar/", "/girisimcilik/", "/takvim/", "/yasal-uyari/", "/yapay-zeka-beyani/", "/gizlilik/", "/iletisim/"]) if (!sayfalar.has(y)) hata(y, "sayfa üretilmedi");
 for (const [yol, { metin }] of sayfalar) {
   if (/\[object Object\]|>undefined<|>NaN</.test(metin)) hata(yol, "boş ya da bozuk değer basılmış");
   for (const [, ham] of metin.matchAll(/(?:href|src)="([/#][^"]*)"/g)) {

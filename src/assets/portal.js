@@ -155,3 +155,30 @@ if (arama) {
   arama.addEventListener("submit", (e) => { e.preventDefault(); history.replaceState(null, "", `?q=${encodeURIComponent(alan.value)}`); bul(); });
   bul();
 }
+
+// İletişim formu: sayfadan ayrılmadan Google Forms'a gönderir. Robotlara karşı tuzak alan ve en az doldurma süresi var.
+const yazi = document.querySelector("form.iletisim");
+if (yazi) {
+  const durum = yazi.querySelector(".durum"), dugme = yazi.querySelector("button"), alan = yazi.querySelector("textarea"), sayfa = yazi.querySelector("#i-sayfa");
+  let basladi = 0;
+  try {
+    const u = new URL(document.referrer);
+    if (u.origin === location.origin && !["/", "/ara/", location.pathname].includes(u.pathname)) sayfa.value = u.origin + u.pathname;
+  } catch { /* nereden gelindiği bilinmiyor */ }
+  yazi.addEventListener("input", () => { basladi ||= Date.now(); });
+  yazi.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!alan.value.trim()) { durum.textContent = "Önce iletinizi yazın."; alan.focus(); return; }
+    if (yazi.querySelector("[data-tuzak]").value || Date.now() - basladi < 3000) { durum.textContent = "Gönderilemedi. Birkaç saniye bekleyip yeniden deneyin."; return; }
+    dugme.disabled = true;
+    durum.textContent = "Gönderiliyor";
+    try {
+      // Google yanıtı okutmaz (no-cors), yalnızca bağlantı hatası fark edilir
+      await fetch(`https://docs.google.com/forms/d/e/${yazi.dataset.form}/formResponse`, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(yazi)) });
+      yazi.reset();
+      basladi = 0;
+      durum.textContent = "İletiniz gönderildi, teşekkür ederiz.";
+    } catch { durum.textContent = "Gönderilemedi. Yazdıklarınız duruyor, bağlantınızı kontrol edip yeniden deneyin."; }
+    dugme.disabled = false;
+  });
+}

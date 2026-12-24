@@ -10,5 +10,5 @@ permalink: /uzmanlar/
 {{ suzgec(kategoriler, "İsim, kurum ya da çalışma alanı ara", true) }}
 <section data-grup id="yetkililer"><h2>Resmî kurum yetkilileri</h2><ul class="kisiler">{% for u in uzmanlar | resmi(true) %}{{ kisi(u, kategoriler) }}{% endfor %}</ul></section>
 <section data-grup id="uzmanlar"><h2>Uzmanlar ve araştırmacılar</h2><ul class="kisiler">{% for u in uzmanlar | resmi(false) %}{{ kisi(u, kategoriler) }}{% endfor %}</ul></section>
-<p class="aciklama">Görev bilgileri Aralık 2026’da herkese açık kaynaklardan, çoğunlukla kurum sayfalarından kontrol edildi. Yalnızca kurum sayfasının, kişisel sitenin ya da başka bir açık kaynağın bağlantı verdiği hesaplar listelendi. Listede yer almak bir tıbbi öneri değildir. Bilginizin düzeltilmesini ya da kaldırılmasını isterseniz <a href="https://github.com/herseyinbulteni/saglicaklakal/issues">buradan bildirin</a>.</p>
+<p class="aciklama">Görev bilgileri Aralık 2026’da herkese açık kaynaklardan, çoğunlukla kurum sayfalarından kontrol edildi. Yalnızca kurum sayfasının, kişisel sitenin ya da başka bir açık kaynağın bağlantı verdiği hesaplar listelendi. Listede yer almak bir tıbbi öneri değildir. Bilginizin düzeltilmesini ya da kaldırılmasını isterseniz <a href="/iletisim/">buradan bildirin</a>.</p>
 </div>
