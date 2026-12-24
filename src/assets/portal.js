@@ -146,7 +146,7 @@ if (arama) {
     durum.textContent = !k.length ? "" : s.length ? `${s.length} sonuç` : `“${alan.value}” için sonuç yok. Daha kısa bir kelime deneyin.`;
     liste.replaceChildren(...s.slice(0, 60).map((x) => {
       const li = document.createElement("li"), a = document.createElement("a"), t = document.createElement("span"), p = document.createElement("p");
-      a.href = x.url; a.textContent = x.ad; t.textContent = x.tur; p.textContent = x.metin;
+      a.href = x.url; if (x.pencere) a.dataset.pencere = x.pencere; a.textContent = x.ad; t.textContent = x.tur; p.textContent = x.metin;
       li.append(t, a, p);
       return li;
     }));
@@ -182,3 +182,85 @@ if (yazi) {
     dugme.disabled = false;
   });
 }
+
+// Dış bağlantılar site içindeki pencerede açılır. Adres çubuğunda paylaşılabilir /baglanti/... adresi görünür.
+const ilkYol = location.pathname, dokunmatik = matchMedia("(hover: none)").matches;
+let pencere = null, acikMi = false, acan = null, sira = 0, eskiBaslik = "", eskiAdres = "", yuklenme = 0;
+const yap = (etiket, ozellik, ...ic) => { const e = Object.assign(document.createElement(etiket), ozellik); e.append(...ic); return e; };
+const cerceveyiIzle = (kok) => kok.querySelector("iframe")?.addEventListener("load", (e) => { yuklenme++; e.target.classList.add("yuklendi"); });
+cerceveyiIzle(document);
+
+const pencereyiKapat = () => {
+  if (!acikMi) return;
+  acikMi = false;
+  sira++;
+  pencere.close();
+  pencere.replaceChildren();
+  document.title = eskiBaslik;
+  acan?.focus({ preventScroll: true });
+};
+// Çerçevedeki sitede gezinildiyse geri gitmek o siteyi etkiler, bu durumda adres yerinde düzeltilir
+const kapatVeDon = () => {
+  if (yuklenme <= 1) return history.back();
+  history.replaceState(null, "", eskiAdres);
+  pencereyiKapat();
+};
+const pencereyiAc = async (sayfa, ad, disari) => {
+  if (!pencere) {
+    pencere = yap("dialog", { className: "pencere" });
+    pencere.setAttribute("aria-label", "Dış bağlantı");
+    // Esc: tarayıcı pencereyi kendisi kapatır, adres ardından düzeltilir
+    pencere.addEventListener("close", () => { if (acikMi) kapatVeDon(); });
+    pencere.addEventListener("click", (e) => { if (e.target === pencere || e.target.closest(".pencere-kapat")) kapatVeDon(); });
+    document.body.append(pencere);
+  }
+  const no = ++sira;
+  yuklenme = 0;
+  if (!acikMi) eskiBaslik = document.title;
+  acikMi = true;
+  const kapat = () => yap("button", { type: "button", className: "pencere-kapat", textContent: "Kapat" });
+  const goster = (dugmeler, ...ic) => {
+    pencere.replaceChildren(yap("article", { className: "bag bag-kart" }, yap("header", { className: "bag-ust" }, yap("div", {}, yap("h1", { textContent: ad })), yap("div", { className: "bag-dugme" }, ...dugmeler, kapat())), ...ic));
+  };
+  goster([], yap("p", { className: "bag-metin", textContent: "Yükleniyor" }));
+  if (!pencere.open) pencere.showModal();
+  try {
+    const y = await fetch(sayfa);
+    if (!y.ok) throw new Error(y.status);
+    const belge = new DOMParser().parseFromString(await y.text(), "text/html"), bag = document.adoptNode(belge.querySelector(".bag"));
+    if (no !== sira) return;
+    bag.querySelector(".bag-dugme").append(kapat());
+    cerceveyiIzle(bag);
+    pencere.replaceChildren(bag);
+    pencere.querySelector(".pencere-kapat").focus();
+    document.title = belge.title;
+  } catch {
+    if (no !== sira) return;
+    const a = yap("a", { className: "bag-git", href: disari ?? sayfa, target: "_blank", rel: "noopener", textContent: "Sayfayı yeni sekmede aç" });
+    goster([], yap("div", { className: "bag-metin" }, yap("p", { textContent: "Bağlantı bilgisi yüklenemedi. İnternet bağlantınızı kontrol edin ya da sayfayı doğrudan açın." }), yap("p", {}, a)));
+  }
+};
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("a[data-pencere]");
+  if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !window.HTMLDialogElement) return;
+  e.preventDefault();
+  eskiAdres = location.href;
+  acan = a;
+  const ad = a.getAttribute("aria-label") ?? a.textContent;
+  history.pushState({ pencere: a.dataset.pencere, ad, disari: a.href }, "", a.dataset.pencere);
+  pencereyiAc(a.dataset.pencere, ad, a.href);
+});
+addEventListener("popstate", (e) => {
+  if (e.state?.pencere && e.state.pencere !== ilkYol) return pencereyiAc(e.state.pencere, e.state.ad, e.state.disari);
+  pencereyiKapat();
+  // Bağlantı sayfası yenilendikten sonra geri gidilirse asıl sayfanın yeniden yüklenmesi gerekir
+  if (location.pathname !== ilkYol) location.reload();
+});
+document.addEventListener("click", async (e) => {
+  const d = e.target.closest?.("[data-paylas]");
+  if (!d) return;
+  const url = location.origin + d.dataset.paylas, yazisi = "Bağlantıyı paylaş";
+  if (dokunmatik && navigator.share) { try { await navigator.share({ title: document.title, url }); } catch { /* okur vazgeçti */ } return; }
+  try { await navigator.clipboard.writeText(url); d.textContent = "Kopyalandı"; } catch { prompt("Bağlantıyı kopyalayın", url); }
+  setTimeout(() => { d.textContent = yazisi; }, 2500);
+});

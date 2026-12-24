@@ -34,6 +34,10 @@ Dosyayı bir PR ile ekleyin. PR denetimi geçince kendiliğinden birleşir ve si
 
 `src/_data/site.js` içindeki `analitik` alanı ölçüm kimliğini tutar. Okur kabul etmeden Google'a istek gitmez. Alan boş bırakılırsa çerez bildirimi ve ölçüm kapanır, gizlilik metni de buna göre değişir. `veriSorumlusu` ve `iletisim` isteğe bağlıdır, yazılırsa yasal metinlerde görünür. `iletisim` boşsa okurlar `/iletisim/` sayfasındaki forma yönlendirilir. Bu form Google Forms'a yazar, yanıtlar yalnızca site yöneticisinin Google hesabında görünür. Google'daki sorular değişirse `src/iletisim.njk` içindeki `entry.` numaraları da değişmelidir. Gerçek sayılara karışmadan denemek için: `ANALITIK=G-TEST123 npx eleventy`.
 
+## Dış bağlantılar
+
+Dış bağlantılar site içindeki bir pencerede açılır, her birinin `/baglanti/...` altında paylaşılabilir bir adresi olur. Bu liste veri dosyalarından ve haberlerden kendiliğinden üretilir (`lib/baglantilar.js`). Yeni bağlantı ekledikten sonra `npm run cerceve` çalıştırın: hangi sitelerin pencerede açılmaya izin verdiğini ölçüp `src/_data/cerceve.json` dosyasına yazar, açılmayan bağlantıları da listeler. Listede olmayan bağlantılar için pencerede kısa bilgi ve siteye giden düğme çıkar.
+
 ## Diğer bölümler
 
 Listeler `src/_data/` klasöründe durur. Yeni kayıt eklemek için dosyadaki bir kaydı kopyalayıp değiştirin.

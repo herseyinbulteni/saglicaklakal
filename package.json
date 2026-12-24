@@ -7,7 +7,8 @@
   "scripts": {
     "start": "eleventy --serve --port=8095",
     "build": "eleventy",
-    "test": "node araclar/denetle.mjs"
+    "test": "node araclar/denetle.mjs",
+    "cerceve": "node araclar/cerceve.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.2.0",
