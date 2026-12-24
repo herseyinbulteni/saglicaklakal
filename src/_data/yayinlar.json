@@ -333,6 +333,18 @@
   "son": "2026-12"
  },
  {
+  "ad": "Eurasian Journal of Health Technology Assessment (EHTA)",
+  "grup": "Bilimsel dergi",
+  "dil": "Türkçe",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık teknolojisi değerlendirme, sağlık ekonomisi ve sağlık politikaları üzerine yılda iki sayı çıkan ücretsiz dergi; Türkçe ve İngilizce.",
+  "hazirlayan": "Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü",
+  "url": "https://dergipark.org.tr/tr/pub/ehta",
+  "son": "2026-06"
+ },
+ {
   "ad": "Journal of Medical Internet Research (JMIR)",
   "grup": "Bilimsel dergi",
   "dil": "İngilizce",
@@ -599,6 +611,44 @@
   "hazirlayan": "Can Özlü ve ark. (ed.), Akademisyen Kitabevi",
   "url": "https://books.akademisyen.net/index.php/akya/tr/catalog/book/112",
   "son": "2021-05"
+ },
+ {
+  "ad": "Tıpta Yapay Zeka: Koruma, Tanı, Tedavi ve Etik Boyutu",
+  "grup": "Kitap",
+  "dil": "Türkçe",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıp öğrencileri sempozyumunun ücretsiz tam metin kitabı; radyoloji, patoloji, kardiyoloji ve acil tıpta yapay zekâ üzerine bölümler içerir.",
+  "hazirlayan": "Yakup Baykuş, Ayşe Güldem Kilciler (ed.), Bandırma Onyedi Eylül Üniversitesi",
+  "url": "https://tipsempozyum2026.bandirma.edu.tr/tr/tipsempozyum2026/s/SEMPOZYUM-TAM-METIN-KITAPCIGI-36467",
+  "son": "2026-06"
+ },
+ {
+  "ad": "Sağlıkta Yapay Zeka Güncel Uygulamalar İle",
+  "grup": "Kitap",
+  "dil": "Türkçe",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık verisi analizi, klinik karar desteği, doğal dil işleme ve büyük dil modellerini ele alan 2025 tarihli derleme.",
+  "hazirlayan": "Leyla T. Şener, Murat Gezer (ed.)",
+  "url": "https://www.istanbultip.com.tr/urun/saglikta-yapay-zeka-guncel-uygulamalar-ile",
+  "son": ""
+ },
+ {
+  "ad": "Tıp Bilişimi ve Yapay Zeka: Biyoistatistik, Makine Öğrenmesi ve Sağlıkta Veri Analitiği",
+  "grup": "Kitap",
+  "dil": "Türkçe",
+  "konular": [
+   "yapay-zeka",
+   "dijital-saglik"
+  ],
+  "aciklama": "Tıp bilişimi, biyoistatistik ve makine öğrenmesinin sağlık verisinde kullanımını anlatan 2025 tarihli kitap; araştırmacı, hekim ve öğrenciler için.",
+  "hazirlayan": "Özel Sebetci, Nobel Bilimsel",
+  "url": "https://www.kitapyurdu.com/kitap/tip-bilisimi-ve-yapay-zeka-biyoistatistik-makine-ogrenmesi-ve-saglikta-veri-analitigi/723154.html",
+  "son": "2025-06"
  },
  {
   "ad": "Deep Medicine",

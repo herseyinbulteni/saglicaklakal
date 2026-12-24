@@ -90,6 +90,22 @@
   "sonBasvuru": ""
  },
  {
+  "ad": "4YFN 2027",
+  "baslangic": "2027-03-01",
+  "bitis": "2027-03-04",
+  "sehir": "Barselona",
+  "ulke": "İspanya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Mobil Dünya Kongresi içindeki girişim ve yatırımcı buluşması; ödüllerinde sağlık girişimleri için ayrı kategori var.",
+  "url": "https://www.4yfn.com/",
+  "sonBasvuru": "",
+  "girisim": true
+ },
+ {
   "ad": "health.tech global summit",
   "baslangic": "2027-03-02",
   "bitis": "2027-03-04",
@@ -153,6 +169,20 @@
   "girisim": true
  },
  {
+  "ad": "Digital Health Rewired 2027",
+  "baslangic": "2027-03-16",
+  "bitis": "2027-03-17",
+  "sehir": "Birmingham",
+  "ulke": "Birleşik Krallık",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "İngiltere’nin kamu sağlık sistemi NHS yöneticileri ve teknoloji firmaları için dijital sağlık konferansı ve fuarı.",
+  "url": "https://digitalhealthrewired.com/",
+  "sonBasvuru": ""
+ },
+ {
   "ad": "Uluslararası Sağlıkta Yapay Zekâ Sempozyumu",
   "baslangic": "2027-03-23",
   "bitis": "2027-03-25",
@@ -198,6 +228,20 @@
   "sonBasvuru": ""
  },
  {
+  "ad": "IDEX İstanbul 2027",
+  "baslangic": "2027-04-14",
+  "bitis": "2027-04-17",
+  "sehir": "İstanbul",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Diş hekimleri, diş teknisyenleri ve dental firmalar için ağız ve diş sağlığı cihazları ve teknolojileri fuarı.",
+  "url": "https://idex.org.tr/",
+  "sonBasvuru": ""
+ },
+ {
   "ad": "Expomed Eurasia 2027",
   "baslangic": "2027-04-15",
   "bitis": "2027-04-18",
@@ -212,17 +256,17 @@
   "sonBasvuru": ""
  },
  {
-  "ad": "HSIL Hackathon 2027: İstanbul merkezleri",
+  "ad": "HSIL Hackathon 2027: Türkiye merkezleri",
   "baslangic": "2027-04-16",
   "bitis": "2027-04-17",
-  "sehir": "İstanbul",
+  "sehir": "İstanbul ve Kocaeli",
   "ulke": "Türkiye",
   "bicim": "Yüz yüze",
   "konular": [
    "yapay-zeka",
    "dijital-saglik"
   ],
-  "aciklama": "Harvard’ın yapay zekâ ve sağlık sistemleri hackathonu; İTÜ ve Koç Üniversitesi merkez, genel başvuru 30 Ocak’a kadar.",
+  "aciklama": "Harvard’ın yapay zekâ ve sağlık sistemleri hackathonu; merkezler İTÜ, Koç ve Gebze Teknik. İTÜ ve Koç başvurusu 30 Ocak’a kadar.",
   "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
   "sonBasvuru": "",
   "girisim": true
@@ -243,6 +287,20 @@
   "sonBasvuru": ""
  },
  {
+  "ad": "BIOMATSEN 2027: 12. Uluslararası Biyomalzeme ve Biyosensör Kongresi",
+  "baslangic": "2027-04-25",
+  "bitis": "2027-05-01",
+  "sehir": "Antalya",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "giyilebilir"
+  ],
+  "aciklama": "Biyosensör ve biyomalzeme alanındaki araştırmacılar ve mühendisler için uluslararası bilimsel kongre.",
+  "url": "https://www.biomatsencongress.org/",
+  "sonBasvuru": "2027-01-22"
+ },
+ {
   "ad": "MIE 2027: Avrupa Tıp Bilişimi Konferansı",
   "baslangic": "2027-04-26",
   "bitis": "2027-04-30",
@@ -253,7 +311,7 @@
    "dijital-saglik",
    "yapay-zeka"
   ],
-  "aciklama": "Tıp bilişimi araştırmacıları ve uygulayıcıları için sağlık verisi, birlikte çalışabilirlik ve yapay zekâ konferansı.",
+  "aciklama": "Sağlık verisi, birlikte çalışabilirlik ve yapay zekâ üzerine bilimsel konferans. Panel ve çalıştay önerileri 26 Ocak’a kadar gönderilebilir.",
   "url": "https://mie2027.efmi.org/",
   "sonBasvuru": ""
  },
@@ -478,6 +536,35 @@
   "aciklama": "Tıbbi görüntüleme, yapay zekâ ve bilgisayar destekli girişim araştırmacıları için yıllık bilimsel konferans.",
   "url": "https://conferences.miccai.org/2027/en/",
   "sonBasvuru": ""
+ },
+ {
+  "ad": "HLTH USA 2027",
+  "baslangic": "2027-10-17",
+  "bitis": "2027-10-20",
+  "sehir": "Las Vegas",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik"
+  ],
+  "aciklama": "Sağlık kuruluşları, girişimler, yatırımcılar ve teknoloji firmaları için ABD’deki sağlıkta yenilik buluşması.",
+  "url": "https://hlth.com/events/usa/",
+  "sonBasvuru": "",
+  "girisim": true
+ },
+ {
+  "ad": "21. Ulusal Medikal Fizik Kongresi",
+  "baslangic": "2027-11-10",
+  "bitis": "2027-11-14",
+  "sehir": "Antalya",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Radyoterapi, radyoloji ve nükleer tıpta çalışan medikal fizikçiler için kongre; yapay zekâ konu başlıkları arasında.",
+  "url": "https://medikalfizikkongresi2027.org/",
+  "sonBasvuru": "2027-08-23"
  },
  {
   "ad": "MEDICA 2027",

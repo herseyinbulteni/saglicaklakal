@@ -1,6 +1,20 @@
 {
   "yatirimlar": [
     {
+      "tarih": "2026-12-21",
+      "sirket": "Definitive Healthcare",
+      "ulke": "ABD",
+      "tutar": "Hisse başına 1,15 dolar",
+      "tur": "Satın alma",
+      "yatirimci": "Advent",
+      "aciklama": "Sağlık sektörü için veri ve analiz yazılımları sunuyor. Anlaşma imzalandı, 2027’nin ilk yarısında tamamlanması bekleniyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://hitconsultant.net/2026/12/21/definitive-healthcare-agrees-to-be-acquired-by-advent-1-15-cash/",
+      "kaynak": "HIT Consultant"
+    },
+    {
       "tarih": "2026-12-17",
       "sirket": "Ellipsis Health",
       "ulke": "ABD",
@@ -47,6 +61,53 @@
       "kaynak": "Webrazzi"
     },
     {
+      "tarih": "2026-12-14",
+      "sirket": "Current Health",
+      "ulke": "ABD",
+      "tutar": "17 milyon dolar",
+      "tur": "Büyüme turu",
+      "yatirimci": "LRVHealth (lider), FCA Venture Partners, MMC Ventures",
+      "aciklama": "İleri tedavi alan hastaları giyilebilir sensör ve yapay zekâyla evde izliyor. Kurucusu şirketi 2025’te Best Buy’dan geri almıştı.",
+      "konular": [
+        "giyilebilir",
+        "yapay-zeka",
+        "telesaglik"
+      ],
+      "url": "https://hitconsultant.net/2026/12/14/current-health-raises-17-million-scale-global-delivery-transformation-advanced-therapies/",
+      "kaynak": "HIT Consultant"
+    },
+    {
+      "tarih": "2026-12-04",
+      "sirket": "PlushCare",
+      "ulke": "ABD",
+      "tutar": "Açıklanmadı",
+      "tur": "Satın alma",
+      "yatirimci": "Fabric",
+      "aciklama": "Hastaların aynı doktorla çevrim içi görüşmeyi sürdürebildiği birinci basamak hizmeti. Bugüne kadar 1,4 milyondan fazla hastaya baktı.",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "url": "https://hitconsultant.net/2026/12/04/fabric-acquires-plushcare-longitudinal-virtual-primary-care-ai/",
+      "kaynak": "HIT Consultant"
+    },
+    {
+      "tarih": "2026-12-03",
+      "sirket": "Antidote Health",
+      "ulke": "ABD",
+      "tutar": "200 milyon dolar",
+      "tur": "Özsermaye ve kredi",
+      "yatirimci": "Flint Capital (lider)",
+      "aciklama": "Sağlık sigortasını çevrim içi doktor görüşmesiyle birleştiriyor. Özsermaye ve kredinin payları açıklanmadı.",
+      "konular": [
+        "telesaglik",
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://www.calcalistech.com/ctechnews/article/yrejivai5",
+      "kaynak": "CTech"
+    },
+    {
       "tarih": "2026-11-30",
       "sirket": "Müthiş Psikoloji",
       "ulke": "Türkiye",
@@ -62,6 +123,21 @@
       "kaynak": "Webrazzi"
     },
     {
+      "tarih": "2026-11-27",
+      "sirket": "Imagen",
+      "ulke": "ABD",
+      "tutar": "100 milyon doların üzerinde",
+      "tur": "Yatırım turu",
+      "yatirimci": "Açıklanmadı",
+      "aciklama": "Radyologları yapay zekâ araçlarıyla destekleyerek sağlık kuruluşlarına görüntüleme ve raporlama hizmeti veriyor.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://webrazzi.com/2026/11/27/yapay-zeka-destekli-tibbi-goruntuleme-girisimi-imagen-100-milyon-dolarin-uzerinde-yatirim-aldi/",
+      "kaynak": "Webrazzi"
+    },
+    {
       "tarih": "2026-11-17",
       "sirket": "Isomorphic Labs",
       "ulke": "Birleşik Krallık",
@@ -74,6 +150,21 @@
       ],
       "url": "https://www.pharmaceutical-technology.com/news/isomorphic-labs-5bn-advance-drug-pipeline/",
       "kaynak": "Pharmaceutical Technology"
+    },
+    {
+      "tarih": "2026-11-13",
+      "sirket": "AgileMD",
+      "ulke": "ABD",
+      "tutar": "100 milyon dolara kadar",
+      "tur": "Satın alma",
+      "yatirimci": "Wolters Kluwer",
+      "aciklama": "Hastane kayıt sistemi içinde çalışan klinik karar destek yazılımı geliştiriyor. Bedelin 40 milyon doları peşin, kalanı başarı koşullu.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://hitconsultant.net/2026/11/13/wolters-kluwer-to-acquire-ai-clinical-decision-support-platform-agilemd/",
+      "kaynak": "HIT Consultant"
     },
     {
       "tarih": "2026-11-10",
@@ -469,6 +560,46 @@
       "kanit": "https://autotrainbrain.com"
     },
     {
+      "ad": "SmartAlpha",
+      "ulke": "Türkiye",
+      "sehir": "Ankara",
+      "kurulus": "",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Ultrason sırasında görüntüyü anlık inceleyip hekime yol gösteren yapay zekâ yazılımları geliştirir. Ürünlerinin FDA izni ve CE işareti var.",
+      "url": "https://smartalpha.ai",
+      "kanit": "https://smartalpha.ai/about-us/"
+    },
+    {
+      "ad": "RareSum",
+      "ulke": "Türkiye",
+      "sehir": "İstanbul",
+      "kurulus": "",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Hastanın belirtilerini ve tıbbi kayıtlarını birlikte inceleyerek nadir hastalık tanısında hekime yardımcı olan karar destek yazılımı geliştirir.",
+      "url": "https://www.raresum.com",
+      "kanit": "https://upcorn.co/originals/hastaliklari-yapay-zeka-ile-tespit-eden-girisim-raresum"
+    },
+    {
+      "ad": "HaloScape",
+      "ulke": "Türkiye",
+      "sehir": "",
+      "kurulus": "",
+      "konular": [
+        "giyilebilir",
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Giyilebilir cihaz, laboratuvar ve klinik kayıt verilerini tek yerde birleştirip kişiler ve sağlık çalışanları için yorumlayan bir platform sunar.",
+      "url": "https://haloscape.health/",
+      "kanit": "https://egirisim.com/2026/08/25/haloscapein-ekgleri-dijitallestirerek-kalp-krizi-tarayan-calismasi-ieee-xploreda-yayimlandi/"
+    },
+    {
       "ad": "Oura",
       "ulke": "Finlandiya",
       "sehir": "Oulu",
@@ -595,6 +726,20 @@
       "aciklama": "Muayene görüşmesinden klinik not hazırlayan yapay zekâ asistanı sunuyor. Hekimlerin kayıt ve evrak yükünü azaltmayı hedefliyor.",
       "url": "https://www.heidihealth.com/",
       "kanit": "https://thenextweb.com/news/heidi-340m-series-c-900m-valuation"
+    },
+    {
+      "ad": "Breathment",
+      "ulke": "Almanya",
+      "sehir": "Münih",
+      "kurulus": "2022",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka",
+        "telesaglik"
+      ],
+      "aciklama": "Türk girişimcilerin kurduğu şirket, KOAH, astım ve akciğer kanseri hastalarının solunum tedavisini evde telefonla sürdürmesini sağlar.",
+      "url": "https://breathment.com/en/",
+      "kanit": "https://egirisim.com/2026/12/14/turk-girisimcilerin-almanyada-kurdugu-dijital-saglik-girisimi-breathment-1-2-milyon-euro-yatirim-aldi/"
     }
   ],
   "kumeler": [
@@ -693,6 +838,16 @@
         "dijital-saglik"
       ],
       "url": "https://10haber.net/bilim-teknoloji/samsun-cerrahi-alet-uretiminde-dunya-ikincisi-120-ulkede-kapis-kapis-gidiyor-755106/"
+    },
+    {
+      "ad": "AnkaTheraHub",
+      "sehir": "Ankara",
+      "ulke": "Türkiye",
+      "aciklama": "Ankara Üniversitesi’nin yürüttüğü merkez, kanser ve bulaşıcı hastalık ürünleri için üretim ve test altyapısı sunuyor. KOBİ’lere kuluçka alanı da var.",
+      "konular": [
+        "yapay-zeka"
+      ],
+      "url": "https://ankatherahub.com/about-us/who-we-are/"
     },
     {
       "ad": "Medicon Valley",
@@ -880,7 +1035,7 @@
       "ad": "TÜSEB B Grubu Proje Desteği",
       "ulke": "Türkiye",
       "tur": "Hibe ve destek",
-      "aciklama": "Tıbbi cihaz ve tanı kiti gibi alanlardaki Ar-Ge projelerine 3 milyon TL’ye kadar hibe verir. 2026’nın ikinci dönem başvuruları kapandı.",
+      "aciklama": "Tıbbi cihaz ve tanı kiti gibi alanlardaki Ar-Ge projelerine 3 milyon TL’ye kadar hibe verir. 2026’nın ikinci dönem sonuçları 18 Aralık’ta açıklandı.",
       "konular": [
         "dijital-saglik"
       ],
@@ -890,7 +1045,7 @@
       "ad": "TÜBİTAK 1812 BiGG Yatırım",
       "ulke": "Türkiye",
       "tur": "Hibe ve destek",
-      "aciklama": "İş fikri olan girişimcilere açık. 2026-2 çağrısında yüzde 3 hisse karşılığı 1.350.000 TL yatırım öngörüldü, başvurular kapandı.",
+      "aciklama": "İş fikri olan girişimcilere açık. Yüzde 3 hisse karşılığı 1.350.000 TL yatırım öngörülüyor. 2027-1 ön başvuruları bazı uygulayıcı kuruluşlarda kasımda kapandı.",
       "konular": [
         "dijital-saglik",
         "yapay-zeka"
@@ -956,7 +1111,7 @@
       "ad": "EIC Accelerator",
       "ulke": "Avrupa Birliği",
       "tur": "Hibe ve destek",
-      "aciklama": "AB’de veya Ufuk Avrupa’ya ortak ülkelerde kurulu KOBİ’lere 2,5 milyon avroya kadar hibe ve 10 milyon avroya kadar yatırım. Türkiye ortak ülkeler arasında.",
+      "aciklama": "AB’de ya da Türkiye dahil Ufuk Avrupa ortağı ülkelerde kurulu KOBİ’lere 2,5 milyon avroya kadar hibe, 10 milyon avroya kadar yatırım. 2027’de ilk tam başvuru tarihi 20 Ocak.",
       "konular": [
         "dijital-saglik",
         "yapay-zeka",
@@ -974,6 +1129,41 @@
         "yapay-zeka"
       ],
       "url": "https://eithealth.eu/programmes/catapult/"
+    },
+    {
+      "ad": "EIT Health Innovation Validation 2027",
+      "ulke": "Avrupa Birliği",
+      "tur": "Hibe ve destek",
+      "aciklama": "Dijital ve yapay zekâlı tıbbi cihaz projelerinin bütçesinin yarısına, en fazla 850 bin avroya kadar destek. İki ülkeden ortak gerekiyor. Son başvuru 13 Ocak 2027.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://www.eit.europa.eu/our-activities/opportunities/innovation-validation-call-2027",
+      "bitis": "2027-01-13"
+    },
+    {
+      "ad": "ERA4Health NanoDiagNCD 2027",
+      "ulke": "Avrupa Birliği",
+      "tur": "Hibe ve destek",
+      "aciklama": "Nanoteknolojiyle tanı araçları geliştiren uluslararası projelere destek. Türkiye’den ortakları TÜBİTAK destekliyor. İlk aşamada son tarih 19 Ocak 2027.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
+      "bitis": "2027-01-19"
+    },
+    {
+      "ad": "Ufuk Avrupa Sağlık çağrıları 2027",
+      "ulke": "Avrupa Birliği",
+      "tur": "Hibe ve destek",
+      "aciklama": "Sağlık araştırma projelerine açık çağrılar. Konular arasında yapay zekâyla biyobelirteç ve taşınabilir tanı cihazları var. Son başvuru 17 Şubat 2027.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://hadea.ec.europa.eu/news/2027-horizon-europe-health-calls-are-open-proposals-2026-10-29_en",
+      "bitis": "2027-02-17"
     },
     {
       "ad": "MassRobotics Healthcare Robotics Startup Catalyst",
@@ -1054,6 +1244,27 @@
       "tarih": "2026-12",
       "url": "https://funding.tech.eu/sectors/healthtech/2026",
       "kaynak": "Tech.eu Funding Explorer"
+    },
+    {
+      "ad": "Türkiye Startup Yatırımları Q3 2026",
+      "aciklama": "Türkiye’de girişimler 2026’nın üçüncü çeyreğinde 115,1 milyon dolar yatırım aldı. Sağlık teknolojilerinin payı 10,3 milyon dolar oldu.",
+      "tarih": "2026-12",
+      "url": "https://kpmg.com/tr/tr/insights/2026/12/turkiye-startup-yatirimlari-q3-2026.html",
+      "kaynak": "KPMG Türkiye ve 212"
+    },
+    {
+      "ad": "Health at a Glance: Europe 2026",
+      "aciklama": "AB’de 16-74 yaş grubunda son üç ayda sağlık kaydına internetten bakanların oranı 2020’de yüzde 10’du, 2024’te yüzde 28 oldu.",
+      "tarih": "2026-11",
+      "url": "https://ec.europa.eu/newsroom/sante/newsletter-archives/81812",
+      "kaynak": "OECD ve Avrupa Komisyonu"
+    },
+    {
+      "ad": "AB ülkelerinde sağlıkta yapay zekâ",
+      "aciklama": "27 AB ülkesinin yüzde 74’ü tanıda yapay zekâ, yüzde 63’ü hastayla iletişimde sohbet robotu kullanıyor. Veriler Haziran 2024 ile Mart 2025 arasında toplandı.",
+      "tarih": "2026-04",
+      "url": "https://www.who.int/europe/news/item/20-04-2026-new-who-europe-report-provides-first-ever-snapshot-of-ai-in-health-care-across-european-union-member-states",
+      "kaynak": "DSÖ Avrupa"
     }
   ]
 }

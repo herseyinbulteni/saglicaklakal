@@ -15,6 +15,10 @@
   "kaynak": "MED",
   "no": "41620232"
  },
+ "https://doi.org/10.1016/S0140-6736(26)01728-9": {
+  "kaynak": "MED",
+  "no": "43112877"
+ },
  "https://doi.org/10.1016/S2468-1253(25)00133-5": {
   "kaynak": "MED",
   "no": "40816301"
@@ -91,6 +95,10 @@
   "pmc": "PMC13552228",
   "lisans": "CC BY"
  },
+ "https://doi.org/10.1056/AIcs2600962": {
+  "kaynak": "MED",
+  "no": "43184028"
+ },
  "https://doi.org/10.1056/AIoa2400802": {
   "kaynak": "MED",
   "no": "42932588"
@@ -98,6 +106,10 @@
  "https://doi.org/10.1056/AIoa2500945": {
   "kaynak": "MED",
   "no": "41625485"
+ },
+ "https://doi.org/10.1056/AIoa2500973": {
+  "kaynak": "MED",
+  "no": "42932707"
  },
  "https://doi.org/10.1056/AIoa2501001": {
   "kaynak": "MED",
@@ -124,6 +136,10 @@
   "no": "41980854",
   "pmc": "PMC13158598",
   "lisans": "CC BY-NC"
+ },
+ "https://doi.org/10.1148/radiol.252590": {
+  "kaynak": "MED",
+  "no": "42446361"
  },
  "https://doi.org/10.1177/1357633X261515742": {
   "kaynak": "MED",
