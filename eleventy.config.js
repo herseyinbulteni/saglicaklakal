@@ -6,10 +6,14 @@ import { Resvg } from "@resvg/resvg-js";
 import kategoriler from "./src/_data/kategoriler.js";
 import { kapak } from "./lib/kapak.js";
 import { adres, baglantilar } from "./lib/baglantilar.js";
+import { sema, yol } from "./lib/sema.js";
 
 export default function (cfg) {
   cfg.addPlugin(HtmlBasePlugin);
   cfg.addPassthroughCopy("src/assets");
+  // Google Search Console sahiplik dosyası, silinirse doğrulama düşer
+  cfg.addPassthroughCopy({ "src/kok": "/" });
+  cfg.ignores.add("src/kok/**");
   cfg.addWatchTarget("./lib/");
 
   // Dosya değişince adresi de değişir; tarayıcı yeni sayfayı eski stille açamaz
@@ -68,6 +72,13 @@ export default function (cfg) {
   cfg.addFilter("atla", (liste, n) => liste.slice(n));
   cfg.addFilter("oneCikan", (liste) => liste.find((h) => h.data.manset) ?? liste[0]);
   cfg.addFilter("tarih", (d) => new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Istanbul" }).format(new Date(d)));
+  // Arama sonuçları için: şema, gezinme yolu, başlık ve site haritası
+  cfg.addShortcode("sema", function () { return sema(this.ctx); });
+  cfg.addShortcode("gezinme", function () { return `<nav class="yol" aria-label="Gezinme yolu"><ol>${yol(this.ctx).slice(0, -1).map((a) => `<li><a href="${a.url}">${a.ad}</a></li>`).join("")}</ol></nav>`; });
+  // Google uzun başlıkları keser, uzun haber başlığına site adı eklenmez
+  cfg.addFilter("sayfaBasligi", (ad, siteAd) => (`${ad} | ${siteAd}`.length > 65 ? ad : `${ad} | ${siteAd}`));
+  cfg.addFilter("dizinde", (liste) => liste.filter((s) => s.outputPath?.endsWith(".html") && !s.data.dizinDisi).sort((a, b) => a.url.localeCompare(b.url)));
+  cfg.addFilter("sonDegisen", (liste, konu) => new Date(Math.max(...liste.filter((h) => !konu || h.data.kategori === konu).map((h) => new Date(h.data.guncelleme ?? h.date)))));
   cfg.addFilter("iso", (d) => new Date(d).toISOString());
   cfg.addFilter("json", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
 
@@ -82,8 +93,10 @@ export default function (cfg) {
     });
   });
 
-  // Sosyal medyada paylaşım için her habere PNG kapak
+  // Sosyal medyada paylaşım için her habere PNG kapak, tarayıcı ve arama sonuçları için PNG simge
   cfg.on("eleventy.after", ({ directories }) => {
+    const simge = fs.readFileSync("src/assets/simge.svg", "utf8");
+    for (const n of [96, 180, 192, 512]) fs.writeFileSync(path.join(directories.output, `simge-${n}.png`), new Resvg(simge, { fitTo: { mode: "width", value: n } }).render().asPng());
     const klasor = path.join(directories.output, "paylasim");
     fs.mkdirSync(klasor, { recursive: true });
     for (const h of hepsi) {

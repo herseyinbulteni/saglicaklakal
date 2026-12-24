@@ -1,7 +1,8 @@
 ---
 layout: sayfa.njk
 title: Hakkında
-ozet: Sağlıcakla Kal nedir, haberler nasıl hazırlanır?
+seo: Hakkında ve yayın ilkeleri
+ozet: Sağlıcakla Kal, sağlık teknolojilerini Türkçe izlemek isteyenler için bir haber portalıdır. Haberlerin nasıl hazırlandığını ve yayın ilkelerimizi okuyun.
 ---
 Sağlıcakla Kal, sağlık teknolojilerini Türkçe izlemek isteyenler için bir haber portalıdır. Dijital sağlık, giyilebilir cihazlar, sağlık robotiği, tıpta yapay zekâ ve telesağlık alanlarındaki gelişmeleri aktarır.
 

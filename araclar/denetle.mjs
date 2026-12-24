@@ -52,6 +52,30 @@ for (const [yol, { metin }] of sayfalar) {
     else if (capa && sayfalar.has(hedef) && !sayfalar.get(hedef).kimlik.has(decodeURIComponent(capa))) hata(yol, `olmayan bölüm ${ham}`);
   }
 }
+// Arama motorları: başlık, açıklama, asıl adres, şema ve site haritası
+const coz = (s) => s?.replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&amp;", "&");
+const harita = new Set([...fs.readFileSync(path.join(SITE, "sitemap.xml"), "utf8").matchAll(/<loc>([^<]+)</g)].map((m) => m[1])), gorulen = new Map();
+for (const [yol, { metin }] of sayfalar) {
+  if (/^\/google[0-9a-f]+\.html$/.test(yol)) continue;
+  const al = (re) => coz(metin.match(re)?.[1]), adres = site.url + yol;
+  if ((metin.match(/<h1[\s>]/g) ?? []).length !== 1) hata(yol, "sayfada tam bir h1 olmalı");
+  if (/name="robots" content="noindex/.test(metin)) { if (harita.has(adres)) hata(yol, "dizine kapalı sayfa site haritasında"); continue; }
+  if (!harita.has(adres)) hata(yol, "site haritasında yok");
+  if (al(/rel="canonical" href="([^"]+)"/) !== adres) hata(yol, "asıl adres (canonical) hatalı");
+  const baslik = al(/<title>([^<]*)</), ozet = al(/name="description" content="([^"]*)"/);
+  if (!baslik || baslik.length > 80) hata(yol, `başlık boş ya da 80 karakterden uzun (${baslik?.length})`);
+  if (!ozet || ozet.length < 50 || ozet.length > 170) hata(yol, `açıklama 50-170 karakter olmalı (${ozet?.length})`);
+  for (const x of [baslik, ozet]) { if (gorulen.has(x)) hata(yol, `${gorulen.get(x)} ile aynı başlık ya da açıklama`); gorulen.set(x, yol); }
+  const resim = al(/property="og:image" content="([^"]+)"/)?.replace(site.url, "");
+  if (!resim || !fs.existsSync(path.join(SITE, resim))) hata(yol, "paylaşım görseli yok");
+  try {
+    const kimlikler = new Set(), basvurular = [];
+    const gez = (x) => { if (!x || typeof x !== "object") return; if (x["@id"]) (Object.keys(x).length === 1 ? basvurular.push(x["@id"]) : kimlikler.add(x["@id"])); Object.values(x).forEach(gez); };
+    gez(JSON.parse(metin.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]));
+    for (const b of basvurular) if (!kimlikler.has(b)) hata(yol, `şemada olmayan kayda başvuru: ${b}`);
+    if (/"undefined|undefinedEvent/.test(metin)) hata(yol, "şemada boş değer");
+  } catch { hata(yol, "şema (JSON-LD) yok ya da okunamıyor"); }
+}
 // Her dış bağlantı pencerede açılmalı
 for (const [yol, { metin }] of sayfalar) for (const [a] of metin.replace(/<noscript>[\s\S]*?<\/noscript>/g, "").matchAll(/<a [^>]*href="https?:[^>]*>/g)) {
   if (a.includes("data-disari")) continue;

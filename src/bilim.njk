@@ -1,6 +1,7 @@
 ---
 layout: temel.njk
 title: Bilimsel gelişmeler
+seo: "Sağlık teknolojilerinde bilimsel gelişmeler"
 ozet: "Hakemli dergilerde yayımlanan çalışmalar: ne bulundu, kaç kişiyle yapıldı, neyi göstermiyor?"
 permalink: /bilim/
 ---
@@ -8,5 +9,6 @@ permalink: /bilim/
 <header class="sayfa-bas"><h1>Bilimsel gelişmeler</h1><p>Hakemli dergilerde yayımlanan çalışmalar: ne bulundu, kaç kişiyle yapıldı, neyi göstermiyor?</p></header>
 <div class="sayfa-govde">
 {{ suzgec(kategoriler, "Başlıkta ve özette ara") }}
+<h2 class="gizli">Tüm yazılar</h2>
 <ul class="satirlar">{% for h in collections.haberler | bilim %}{{ satir(h, h.data.kategori | kategori) }}{% endfor %}</ul>
 </div>

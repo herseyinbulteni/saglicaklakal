@@ -1,12 +1,14 @@
 ---
 layout: temel.njk
 title: Haberler
-ozet: Sağlık teknolojilerindeki gelişmeler, dayandığı kaynağın bağlantısıyla.
+seo: "Sağlık teknolojisi haberleri"
+ozet: Dijital sağlık, giyilebilir cihazlar, sağlık robotiği ve tıpta yapay zekâ haberleri, her biri dayandığı kaynağın bağlantısıyla.
 permalink: /haberler/
 ---
 {% from "parca.njk" import satir, suzgec %}
 <header class="sayfa-bas"><h1>Haberler</h1><p>Sağlık teknolojilerindeki gelişmeler, dayandığı kaynağın bağlantısıyla.</p></header>
 <div class="sayfa-govde">
 {{ suzgec(kategoriler, "Başlıkta ve özette ara") }}
+<h2 class="gizli">Tüm yazılar</h2>
 <ul class="satirlar">{% for h in collections.haberler | guncel %}{{ satir(h, h.data.kategori | kategori) }}{% endfor %}</ul>
 </div>

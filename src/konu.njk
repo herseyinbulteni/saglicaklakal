@@ -1,10 +1,11 @@
 ---
 layout: temel.njk
-pagination: { data: kategoriler, size: 1, alias: k }
+pagination: { data: kategoriler, size: 1, alias: k, addAllPagesToCollections: true }
 permalink: "/konu/{{ k.slug }}/"
 eleventyComputed:
   title: "{{ k.ad }}"
-  ozet: "{{ k.aciklama }}"
+  seo: "{{ k.ad }} haberleri, uzmanları ve etkinlikleri"
+  ozet: "{{ k.aciklama }} Haberler, araştırmalar, takip edilecek kişiler, kurumlar ve etkinlikler."
 ---
 {% from "parca.njk" import kart, satir, kisi, kaynak, etkinlik %}
 {% set liste = collections.haberler | kategoride(k.slug) %}
