@@ -23,7 +23,7 @@ Sağlıcakla Kal, sağlık teknolojilerini Türkçe izlemek isteyenler için bir
 
 ## Yapay zekâ kullanımı
 
-Sitedeki metinler ve çizimler yapay zekâ ile üretilir, haberler site yöneticisinin onayıyla yayımlanır. Ayrıntılar [yapay zekâ beyanında](/yapay-zeka-beyani/).
+Sitedeki metinler ve çizimler yapay zekâ ile üretilir, haberler yayımlanmadan önce tek tek insan onayından geçmez. Ayrıntılar [yapay zekâ beyanında](/yapay-zeka-beyani/).
 
 ## Düzeltme ve öneri
 
