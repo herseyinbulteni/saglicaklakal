@@ -64,11 +64,32 @@ svg{display:block}.cizim{width:100%;height:100%}[hidden]{display:none!important}
 .giris>section{padding:0 var(--ara)}
 .giris>section:first-child{padding-left:0}.giris>section:last-child{padding-right:0}
 .giris>section+section{border-left:1px solid var(--cizgi)}
-.manset h2{font-size:clamp(2rem,3.35vw,3.125rem);line-height:1.12;letter-spacing:-.022em;margin:.5rem 0 .8rem}
-.manset>p:last-child{font-size:1.1875rem;line-height:1.5;max-width:38rem}
-.altlar{display:grid;grid-template-columns:1fr 1fr;gap:var(--ara);margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--cizgi)}
-.altlik .minik{aspect-ratio:16/9;margin-bottom:.75rem}
-.altlik h3{font-size:1.1875rem;margin-bottom:.4rem}
+.manset{position:relative;background:#fff;display:flex;flex-direction:column}
+.manset h2{font-size:clamp(1.75rem,2.75vw,2.5rem);line-height:1.14;letter-spacing:-.02em;margin:.5rem 0 .6rem}
+.manset h2 a::after{content:"";position:absolute;inset:0}
+.manset:hover h2 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
+.manset .kunye a{position:relative;z-index:1}
+.akis-yazi>p:last-child{font-size:1.125rem;line-height:1.5}
+.akis-gorsel{height:clamp(8.5rem,13vw,12rem);overflow:hidden;flex:none}
+.akis-gorsel svg{width:auto;height:100%;aspect-ratio:3/2;margin:0 auto;overflow:visible}
+.akis-gorsel svg>rect:first-child{x:-2400px;width:6000px}
+.akis-yazi{padding:1.1rem 1.25rem .9rem}
+.akis-kutu{border:1px solid var(--cizgi);border-bottom:0;border-radius:4px 4px 0 0;overflow:hidden}
+.akis-alt{display:none}
+.js .akis-kutu{display:grid}
+.js .manset{grid-area:1/1;visibility:hidden;transform:translateX(100%)}
+.js .manset.etkin{visibility:visible;transform:none;transition:transform .6s cubic-bezier(.3,.7,.2,1)}
+.js .manset.cikan{transform:translateX(-100%);transition:transform .6s cubic-bezier(.3,.7,.2,1),visibility 0s .6s}
+.js .akis-alt{display:flex;align-items:center;gap:.4rem;border:1px solid var(--cizgi);border-top:0;border-radius:0 0 4px 4px;padding:0 .5rem .5rem 1.25rem}
+.akis-git{flex:1;height:2.5rem;padding:0;border:0;background:none;cursor:pointer}
+.akis-git span{display:block;height:4px;border-radius:2px;background:linear-gradient(var(--nar),var(--nar)) 0/0 100% no-repeat #cfc5d2}
+.akis-git:hover span{background-color:#8a7f8e}
+.akis-git[aria-current] span{animation:akis 7s linear forwards}
+.akis.durdu .akis-git span,.akis:has(:focus-visible) .akis-git span{animation-play-state:paused}
+@media (hover:hover){.akis:hover .akis-git span{animation-play-state:paused}}
+@keyframes akis{to{background-size:100% 100%}}
+.akis-dur{font:600 .9375rem var(--ui);color:inherit;background:none;border:0;cursor:pointer;height:2.5rem;min-width:5.75rem;padding:0 .75rem}
+.akis-dur:hover{text-decoration:underline}
 .giris .bolum-bas{border-top:0;padding-top:0;margin-bottom:.35rem}
 .g-liste li{padding:.75rem 0}.g-liste li+li{border-top:1px solid var(--cizgi)}
 .g-liste h3{font-size:1.0625rem;line-height:1.3;margin-bottom:.3rem}
@@ -195,8 +216,6 @@ svg{display:block}.cizim{width:100%;height:100%}[hidden]{display:none!important}
   .menu ul{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;padding-block:.4rem}
   .giris,.dortlu,.besli,.kisiler,.kaynaklar,.ikiye,.iki-yuz,.satirlar.cift,.etki li{grid-template-columns:minmax(0,1fr)}
   .giris>section{padding:0!important;border-left:0!important}
-  .altlar{gap:1.1rem;grid-template-columns:1fr}
-  .altlik{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:.1rem 1rem}.altlik .minik{grid-row:1/3;margin:0;align-self:start;aspect-ratio:3/2}
   .kisi-mini{grid-template-columns:1fr}
   .satir,.cift .satir{grid-template-columns:6.5rem minmax(0,1fr);gap:1rem}.satir h3{font-size:1.125rem}
   .etkinlik,.harf dl>div{grid-template-columns:minmax(0,1fr);gap:.2rem}
@@ -204,4 +223,4 @@ svg{display:block}.cizim{width:100%;height:100%}[hidden]{display:none!important}
   .suzgec legend{float:none;margin-bottom:.4rem}
   .alt-ic{grid-template-columns:1fr 1fr}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .manset.etkin,.js .manset.cikan{transition:none}.akis-git[aria-current] span{animation:none;background-size:100% 100%}.akis-dur{display:none}}

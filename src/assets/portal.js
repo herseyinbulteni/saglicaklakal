@@ -10,6 +10,24 @@ dugme?.addEventListener("click", () => {
   document.getElementById("menu").classList.toggle("acik", acik);
 });
 
+// Üstteki haber kutusu: süreyi etkin çubuğun CSS animasyonu tutar, bitince sıradaki haber gelir
+const akis = document.querySelector(".akis");
+if (akis) {
+  const haberler = [...akis.querySelectorAll(".manset")], cubuklar = [...akis.querySelectorAll(".akis-git")], dur = akis.querySelector(".akis-dur");
+  let sira = 0;
+  const goster = (n) => {
+    if (n === sira) return;
+    haberler.forEach((h, i) => { h.classList.toggle("cikan", i === sira); h.classList.toggle("etkin", i === n); });
+    cubuklar.forEach((c, i) => (i === n ? c.setAttribute("aria-current", "true") : c.removeAttribute("aria-current")));
+    sira = n;
+  };
+  cubuklar.forEach((c, i) => {
+    c.addEventListener("click", () => goster(i));
+    c.addEventListener("animationend", () => goster((sira + 1) % haberler.length));
+  });
+  dur.addEventListener("click", () => { dur.textContent = akis.classList.toggle("durdu") ? "Devam et" : "Durdur"; });
+}
+
 // Tarihi geçen etkinlikleri gizle
 const bugun = new Date().toISOString().slice(0, 10);
 for (const e of document.querySelectorAll("[data-bitis]")) if (e.dataset.bitis < bugun) e.remove();

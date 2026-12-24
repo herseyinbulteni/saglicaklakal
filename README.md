@@ -23,7 +23,7 @@ Devamı.
 ```
 
 - `kategori`: `dijital-saglik`, `giyilebilir`, `robotik`, `yapay-zeka`, `telesaglik`.
-- `manset: true`: haberi ana sayfanın en üstüne koyar. Eski manşetten bu satırı silin.
+- `manset: true`: haberi ana sayfanın üstündeki akan kutuda ilk sıraya koyar. Eski manşetten bu satırı silin. Kutudaki öteki dört haber, en yeni haberlerden kendiliğinden gelir.
 - `bilim: true`: haberi "Bilimsel gelişmeler" bölümüne de ekler.
 - `tur: Rehber`: haber değil, kalıcı bir rehber yazısı olduğunu gösterir.
 - `cizim`: `lib/kapak.js` içindeki hazır çizimlerden biri. Yazılmazsa çizim otomatik üretilir.

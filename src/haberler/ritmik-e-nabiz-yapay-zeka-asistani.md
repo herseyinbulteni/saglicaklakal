@@ -3,7 +3,7 @@ title: e-Nabız’a yapay zekâ asistanı geliyor, adı Ritmik
 ozet: Sağlık Bakanlığı’nın tanıttığı asistan tahlil ve reçeteleri sohbet ederek sorgulatacak. Hedef, yıl bitmeden vatandaşa açılması.
 date: 2026-12-24T12:00:00+03:00
 kategori: dijital-saglik
-cizim: ritmik
+cizim: mesaj
 manset: true
 kaynaklar:
   - { ad: "Son Dakika / AA, 26 Kasım 2026", url: "https://www.sondakika.com/saglik/haber-saglik-bakanligi-e-nabiz-i-yapay-zeka-asistani-rit-20465852/" }

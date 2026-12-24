@@ -4,28 +4,33 @@ layout: temel.njk
 {% from "parca.njk" import kart, kunye, etkinlik %}
 {% set guncel = collections.haberler | guncel %}
 {% set m = guncel | oneCikan %}
-{% set bilimsel = guncel | bilim | adsiz([m.url]) | ilk(6) %}
+{% set bilimsel = guncel | bilim | adsiz([m.url]) | ilk(5) %}
 {% set bilimUrl = bilimsel | adresler %}
 {% set bilimTum = guncel | bilim | adresler %}
 {% set haber = guncel | adsiz([m.url]) | adsiz(bilimTum) %}
+{% set akan = [m] | concat(haber | ilk(4)) %}
 {% set kalan = guncel | bilim | adsiz([m.url]) | adsiz(bilimUrl) %}
 <h1 class="gizli">Sağlıcakla Kal: sağlık teknolojileri portalı</h1>
 <div class="giris">
-  <section class="g-manset" aria-label="Öne çıkanlar">
-    <article class="manset">
-      {{ kunye(m, m.data.kategori | kategori) }}
-      <h2><a href="{{ m.url }}">{{ m.data.title }}</a></h2>
-      <p>{{ m.data.ozet }}</p>
-    </article>
-    <div class="altlar">
-    {% for h in haber | ilk(2) %}
-      <article class="altlik"><a class="minik" href="{{ h.url }}" tabindex="-1" aria-hidden="true">{% kapak h %}</a><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</article>
+  <section class="g-manset akis" aria-label="Güncel haberler">
+    <ul class="akis-kutu">
+    {% for h in akan %}
+      <li class="manset{% if loop.first %} etkin{% endif %}">
+        <div class="akis-gorsel" aria-hidden="true">{% kapak h %}</div>
+        <div class="akis-yazi">{{ kunye(h, h.data.kategori | kategori) }}
+        <h2><a href="{{ h.url }}">{{ h.data.title }}</a></h2>
+        <p>{{ h.data.ozet }}</p></div>
+      </li>
     {% endfor %}
+    </ul>
+    <div class="akis-alt">
+      {% for h in akan %}<button type="button" class="akis-git" aria-label="{{ loop.index }}. haber: {{ h.data.title }}"{% if loop.first %} aria-current="true"{% endif %}><span></span></button>{% endfor %}
+      <button type="button" class="akis-dur">Durdur</button>
     </div>
   </section>
   <section class="g-liste">
     <div class="bolum-bas"><h2>Son haberler</h2><a href="/haberler/">Tümü</a></div>
-    <ul>{% for h in haber | atla(2) | ilk(6) %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul>
+    <ul>{% for h in haber | atla(4) | ilk(5) %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori, false) }}</li>{% endfor %}</ul>
   </section>
   <section class="g-liste">
     <div class="bolum-bas"><h2>Bilimsel gelişmeler</h2><a href="/bilim/">Tümü</a></div>

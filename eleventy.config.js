@@ -56,6 +56,7 @@ export default function (cfg) {
   cfg.addFilter("icsMetin", (s) => s.replace(/([\\;,])/g, "\\$1"));
   cfg.addFilter("kategoride", (liste, slug) => liste.filter((h) => h.data.kategori === slug));
   cfg.addFilter("ilk", (liste, n) => liste.slice(0, n));
+  cfg.addFilter("concat", (a, b) => [...a, ...b]);
   cfg.addFilter("atla", (liste, n) => liste.slice(n));
   cfg.addFilter("oneCikan", (liste) => liste.find((h) => h.data.manset) ?? liste[0]);
   cfg.addFilter("tarih", (d) => new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Istanbul" }).format(new Date(d)));
