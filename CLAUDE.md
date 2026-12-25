@@ -15,7 +15,7 @@ Birleşmiş PR'ın sayfasındaki **Revert** düğmesi ya da `gh pr revert <numar
 
 ## Kurallar
 
-- Haftalık haber ve liste güncellemeleri için depo sahibinin genel onayı var, ayrıca sorma. İstemediğini sonradan geri aldırır.
+- Günlük haber ve liste güncellemeleri için depo sahibinin genel onayı var, ayrıca sorma. İstemediğini sonradan geri aldırır.
 - Yayından önce kimse bakmadığı için kaynağını açıp doğrulayamadığın bilgiyi yayınlama. Haberleri ve liste güncellemelerini ayrı PR yap.
 - Kişisel bilgi, parola ya da anahtar ekleme. Depo herkese açıktır.
 - İçerik ve dosya biçimleri için `README.md` dosyasına bak.
