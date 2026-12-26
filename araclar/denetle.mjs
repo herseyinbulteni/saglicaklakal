@@ -85,8 +85,8 @@ for (const [yol, { metin }] of sayfalar) for (const [a] of metin.replace(/<noscr
   if (!p) hata(yol, `pencerede açılmayan dış bağlantı: ${a.slice(0, 140)}. lib/baglantilar.js bu bağlantıyı bulamıyor`);
   else if (!sayfalar.has(p)) hata(yol, `bağlantı sayfası üretilmedi: ${p}`);
 }
-// Analytics yalnızca onay betiği üzerinden yüklenebilir
-for (const [yol, { metin }] of sayfalar) if (/googletagmanager|google-analytics/.test(metin)) hata(yol, "Analytics onay beklemeden yükleniyor");
+// Analytics yalnızca onay.js üzerinden yüklenebilir, yoksa ölçümü kapatanlarda da çalışır
+for (const [yol, { metin }] of sayfalar) if (/googletagmanager|google-analytics/.test(metin)) hata(yol, "Analytics onay.js dışında yükleniyor, ölçümü kapatanlarda da çalışır");
 JSON.parse(fs.readFileSync(path.join(SITE, "arama.json"), "utf8"));
 
 for (const h of new Set(hatalar)) console.error(`${process.env.GITHUB_ACTIONS ? "::error::" : "HATA "}${h}`);
