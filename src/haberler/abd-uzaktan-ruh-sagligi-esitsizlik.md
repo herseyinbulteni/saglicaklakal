@@ -1,7 +1,7 @@
 ---
 title: Uzaktan ruh sağlığı hizmeti yerleşti, yaşlılar ve kırsal geride
-ozet: ABD’de 139 bin 532 yetişkinin verisine göre kullanım 2022-2024 arasında değişmedi, gruplar arasındaki farklar da sürdü.
-date: 2026-12-26T20:35:00+03:00
+ozet: ABD’de 139 bin 532 yetişkinin verisine göre kullanım 2022-2024 arasında anlamlı biçimde değişmedi, gruplar arasındaki farklar da sürdü.
+date: 2026-12-26T23:35:00+03:00
 kategori: telesaglik
 cizim: goruntulu
 bilim: true

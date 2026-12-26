@@ -1,7 +1,7 @@
 ---
 title: Belgeli yapay zekâ, romatizma tanısında isabeti artırmadı
 ozet: 82 hekimin kurayla ikiye ayrıldığı çalışmada araç süreyi kısalttı, doğru tanı oranında ise fark yaratmadı.
-date: 2026-12-26T20:35:00+03:00
+date: 2026-12-26T23:35:00+03:00
 kategori: yapay-zeka
 cizim: mesaj
 bilim: true

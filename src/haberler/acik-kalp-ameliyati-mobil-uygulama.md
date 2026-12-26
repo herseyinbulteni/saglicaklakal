@@ -1,7 +1,7 @@
 ---
 title: Açık kalp ameliyatı sonrası mobil uygulama iyileşmeyi destekledi
 ozet: Türkiye’den araştırmacıların 92 hastayla yaptığı çalışmada uygulama kullananlar üç ay boyunca daha iyi puan aldı.
-date: 2026-12-26T20:35:00+03:00
+date: 2026-12-26T23:35:00+03:00
 kategori: dijital-saglik
 cizim: telefon
 bilim: true
