@@ -78,14 +78,12 @@
   </div>
   <div class="alt-yasal">
     <p><strong>Bu sitedeki metinler ve çizimler yapay zekâ ile üretilir.</strong> Hata içerebilir, önemli bilgileri kaynağından doğrulayın. İçerik bilgilendirme amaçlıdır, tıbbi, hukuki ya da yatırım tavsiyesi değildir.</p>
-    <ul><li><a href="/yapay-zeka-beyani/">Yapay zekâ beyanı</a></li><li><a href="/yasal-uyari/">Yasal uyarı</a></li><li><a href="/gizlilik/">Gizlilik ve çerezler</a></li>{% if site.analitik %}<li><button type="button" data-onay-ac>Çerez tercihleri</button></li>{% endif %}</ul>
+    <ul><li><a href="/yapay-zeka-beyani/">Yapay zekâ beyanı</a></li><li><a href="/yasal-uyari/">Yasal uyarı</a></li><li><a href="/gizlilik/">Gizlilik ve çerezler</a></li>{% if site.analitik %}<li><a href="/gizlilik/#cerezler">Çerez tercihleri</a></li>{% endif %}</ul>
   </div>
 </footer>
-{% if site.analitik %}<section class="onay" data-analitik="{{ site.analitik }}" data-bilgi-bitis="{{ site.cerezBilgiBitis }}" aria-label="Çerez tercihi" tabindex="-1" hidden>
-  <p data-duzen="bilgi" hidden>Hangi yazıların okunduğunu görmek için Google Analytics çerezlerini kullanıyoruz. İstemezseniz sayfanın altındaki “Çerez tercihleri” düğmesinden reddedebilirsiniz. <a href="/gizlilik/#cerezler">Ayrıntılar</a></p>
-  <div data-duzen="bilgi" hidden><button type="button" data-secim="anladim">Anladım</button></div>
-  <p data-duzen="secim">Hangi yazıların okunduğunu görmek için Google Analytics çerezlerini kullanmak istiyoruz. Kabul etmezseniz bu çerezler kullanılmaz, site aynı şekilde çalışır. <a href="/gizlilik/#cerezler">Ayrıntılar</a></p>
-  <div data-duzen="secim"><button type="button" data-secim="ret">Reddet</button><button type="button" data-secim="kabul">Kabul et</button></div>
+{% if site.analitik %}<section class="onay" data-analitik="{{ site.analitik }}" aria-label="Çerez bildirimi" hidden>
+  <p>Bu site, ziyaretleri ölçmek için Google Analytics çerezleri kullanır. <a href="/gizlilik/#cerezler">Gizlilik ve çerezler</a></p>
+  <div><button type="button">Anladım</button></div>
 </section>
 <script src="{{ '/assets/onay.js' | surum }}" defer></script>
 {% endif %}<script src="{{ '/assets/portal.js' | surum }}" defer></script>

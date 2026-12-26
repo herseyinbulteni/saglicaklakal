@@ -1,19 +1,11 @@
-// Çerez onayı. Okur kabul etmeden Google'a hiçbir istek gitmez ve çerez yazılmaz.
-// İstisna: site.cerezBilgiBitis anına kadar reddetmemiş herkes ölçülür, kutuda tek "Anladım" düğmesi görünür.
-// Süre dolunca bu sırada yazılan çerezler silinir, "Anladım" kaydı geçersiz olur ve kabul/ret sorulur.
+// Çerez bildirimi ve Google Analytics. Ölçüm sayfa açılınca başlar.
+// Kaydı "ret" olan okurda Analytics yüklenmez. "ret" eski Reddet düğmesinden ya da gizlilik sayfasındaki "Ölçümü kapat" düğmesinden gelir.
 (() => {
   const kutu = document.querySelector(".onay"), kimlik = kutu?.dataset.analitik;
   if (!kimlik) return;
-  const ANAHTAR = "cerez-onayi", SURE = 180 * 864e5;
-  const BITIS = Date.parse(kutu.dataset.bilgiBitis) || 0, bilgiSuresi = () => Date.now() < BITIS;
-  const oku = () => {
-    try {
-      const s = JSON.parse(localStorage.getItem(ANAHTAR));
-      if (!s || Date.now() - s.zaman >= SURE || (s.secim === "anladim" && !bilgiSuresi())) return null;
-      return s.secim;
-    } catch { return null; }
-  };
-  const yaz = (secim) => { try { localStorage.setItem(ANAHTAR, JSON.stringify({ secim, zaman: Date.now() })); } catch { /* depolama kapalıysa seçim bu sayfada geçerli olur */ } };
+  const ANAHTAR = "cerez-onayi";
+  const oku = () => { try { return JSON.parse(localStorage.getItem(ANAHTAR))?.secim ?? null; } catch { return null; } };
+  const yaz = (secim) => { try { localStorage.setItem(ANAHTAR, JSON.stringify({ secim, zaman: Date.now() })); } catch { /* depolama kapalı */ } };
 
   let yuklendi = false;
   const baslat = () => {
@@ -34,7 +26,7 @@
       page_referrer: document.referrer ? temiz(document.referrer) : "",
       allow_google_signals: false,
       allow_ad_personalization_signals: false,
-      cookie_expires: Math.ceil((oku() === "kabul" ? SURE : Math.max(BITIS - Date.now(), 1000)) / 1000),
+      cookie_expires: 180 * 86400,
       cookie_update: false,
     });
     const s = document.createElement("script");
@@ -44,33 +36,33 @@
   };
   const durdur = () => {
     window[`ga-disable-${kimlik}`] = true;
-    const alan = location.hostname.split(".");
+    const parca = location.hostname.split(".");
     for (const c of document.cookie.split("; ").map((x) => x.split("=")[0]).filter((x) => /^_ga(_|$)/.test(x)))
-      for (const d of ["", ...alan.map((_, i) => `; domain=${alan.slice(i).join(".")}`)]) document.cookie = `${c}=; path=/; max-age=0${d}`;
+      for (const d of ["", ...parca.map((_, i) => `; domain=${parca.slice(i).join(".")}`)]) document.cookie = `${c}=; path=/; max-age=0${d}`;
   };
 
-  const goster = (duzen) => {
-    for (const e of kutu.querySelectorAll("[data-duzen]")) e.hidden = e.dataset.duzen !== duzen;
-    kutu.hidden = false;
-  };
-
-  let donus = null;
-  const sec = (secim) => {
-    yaz(secim);
-    kutu.hidden = true;
-    if (secim === "ret") durdur(); else baslat();
-    donus?.focus();
-    donus = null;
-  };
-  for (const d of kutu.querySelectorAll("[data-secim]")) d.addEventListener("click", () => sec(d.dataset.secim));
-  for (const d of document.querySelectorAll("[data-onay-ac]")) d.addEventListener("click", () => { donus = d; goster("secim"); kutu.focus(); });
-
+  // Gizlilik sayfasındaki düğme ölçümü kapatır, kapalıysa açar
+  const alan = document.querySelector("[data-olcum]");
+  let kapali = oku() === "ret";
   const uygula = () => {
-    const secim = oku();
-    if (secim === "kabul" || secim === "anladim") baslat();
-    else if (!secim && bilgiSuresi()) { baslat(); goster("bilgi"); }
-    else if (!secim) { durdur(); goster("secim"); }
+    if (kapali) durdur(); else baslat();
+    if (!alan) return;
+    alan.hidden = false;
+    alan.querySelector("button").textContent = kapali ? "Ölçümü aç" : "Ölçümü kapat";
+    alan.querySelector("span").textContent = !kapali ? "Bu tarayıcıda ölçüm açık."
+      : oku() === "ret" ? "Bu tarayıcıda ölçüm kapalı."
+      : "Ölçüm bu sayfada kapandı, ancak tarayıcınız tercihinizi kaydetmedi. Diğer sayfalarda yeniden açılır.";
   };
+  alan?.querySelector("button").addEventListener("click", () => {
+    kapali = !kapali;
+    yaz(kapali ? "ret" : "goruldu");
+    kutu.hidden = true;
+    uygula();
+  });
+  // Başka bir sekmede verilen karar bu sekmede de geçerli olsun
+  addEventListener("storage", (e) => { if (e.key === ANAHTAR) { kapali = oku() === "ret"; uygula(); } });
+
+  kutu.querySelector("button").addEventListener("click", () => { yaz("goruldu"); kutu.hidden = true; });
+  kutu.hidden = ["ret", "kabul", "goruldu"].includes(oku());
   uygula();
-  if (bilgiSuresi()) setTimeout(uygula, BITIS - Date.now() + 500);
 })();
