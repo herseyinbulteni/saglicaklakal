@@ -183,6 +183,49 @@ if (yazi) {
   });
 }
 
+// Haftalık bülten: ilk girişte kendiliğinden açılır, adresi Google Forms'a yazar. Kapatana 30 gün, abone olana bir daha çıkmaz.
+const bulten = document.querySelector("dialog.bulten");
+if (bulten) {
+  const ANAHTAR = "bulten", form = bulten.querySelector("form"), eposta = form.querySelector("[type=email]"), durum = form.querySelector(".durum"), [gonder, kapat] = form.querySelectorAll("button");
+  const oku = () => JSON.parse(localStorage.getItem(ANAHTAR));
+  const yaz = (secim) => { try { localStorage.setItem(ANAHTAR, JSON.stringify({ secim, zaman: Date.now() })); } catch { /* depolama kapalı */ } };
+  let abone = false;
+  const ac = () => { if (!bulten.open) bulten.showModal(); };
+  const kaydet = () => { let onceki = null; try { onceki = oku()?.secim; } catch { /* okunamadı */ } if (!abone && onceki !== "abone") yaz("kapatti"); };
+  const kapan = () => { kaydet(); bulten.close(); };
+  kapat.addEventListener("click", kapan);
+  bulten.addEventListener("click", (e) => { if (e.target === bulten) kapan(); });
+  bulten.addEventListener("cancel", kaydet);
+  for (const d of document.querySelectorAll("[data-bulten-ac]")) d.addEventListener("click", ac);
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    eposta.value = eposta.value.trim();
+    if (!eposta.checkValidity() || !/@[^@\s]+\.[^@\s.]{2,}$/.test(eposta.value)) { durum.textContent = "Geçerli bir e-posta adresi yazın."; eposta.focus(); return; }
+    if (form.querySelector("[data-tuzak]").value) return;
+    gonder.disabled = true;
+    durum.textContent = "Gönderiliyor";
+    try {
+      await fetch(`https://docs.google.com/forms/d/e/${form.dataset.form}/formResponse`, { method: "POST", mode: "no-cors", body: new URLSearchParams(new FormData(form)) });
+      abone = true;
+      yaz("abone");
+      form.reset();
+      durum.textContent = "Teşekkür ederiz, adresiniz gönderildi.";
+      gonder.hidden = true;
+      kapat.textContent = "Kapat";
+      kapat.focus();
+    } catch { durum.textContent = "Gönderilemedi. Bağlantınızı kontrol edip yeniden deneyin."; }
+    gonder.disabled = false;
+  });
+  // Okur bir şey yazarken ya da başka bir pencere açıkken bekler. Kayıt tutulamıyorsa her sayfada çıkmasın diye kendiliğinden açılmaz.
+  const sor = () => {
+    if (abone || bulten.open) return;
+    try { const k = oku(); if (k && (k.secim === "abone" || Date.now() - k.zaman < 30 * 864e5)) return; } catch { return; }
+    if (document.querySelector("dialog[open]") || document.activeElement?.matches("input, textarea, select, iframe")) { setTimeout(sor, 5000); return; }
+    ac();
+  };
+  if (!["/gizlilik/", "/iletisim/"].includes(location.pathname)) setTimeout(sor, 5000);
+}
+
 // Dış bağlantılar site içindeki pencerede açılır. Adres çubuğunda paylaşılabilir /baglanti/... adresi görünür.
 const ilkYol = location.pathname, dokunmatik = matchMedia("(hover: none)").matches;
 let pencere = null, acikMi = false, acan = null, sira = 0, eskiBaslik = "", eskiAdres = "", yuklenme = 0;

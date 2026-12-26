@@ -32,7 +32,7 @@ Dosyayı bir PR ile ekleyin. PR denetimi geçince kendiliğinden birleşir ve si
 
 ## Google Analytics ve yasal bilgiler
 
-`src/_data/site.js` içindeki `analitik` alanı ölçüm kimliğini tutar. Ölçüm sayfa açılınca başlar, şeritte tek "Anladım" düğmesi vardır. Daha önce reddeden ya da gizlilik sayfasındaki "Ölçümü kapat" düğmesine basan okurda Analytics yüklenmez. `analitik` boş bırakılırsa çerez bildirimi ve ölçüm kapanır, gizlilik metni de buna göre değişir. `veriSorumlusu` ve `iletisim` isteğe bağlıdır, yazılırsa yasal metinlerde görünür. `iletisim` boşsa okurlar `/iletisim/` sayfasındaki forma yönlendirilir. Bu form Google Forms'a yazar, yanıtlar yalnızca site yöneticisinin Google hesabında görünür. Google'daki sorular değişirse `src/iletisim.njk` içindeki `entry.` numaraları da değişmelidir. Gerçek sayılara karışmadan denemek için: `ANALITIK=G-TEST123 npx eleventy`.
+`src/_data/site.js` içindeki `analitik` alanı ölçüm kimliğini tutar. Ölçüm sayfa açılınca başlar, şeritte tek "Anladım" düğmesi vardır. Daha önce reddeden ya da gizlilik sayfasındaki "Ölçümü kapat" düğmesine basan okurda Analytics yüklenmez. `analitik` boş bırakılırsa çerez bildirimi ve ölçüm kapanır, gizlilik metni de buna göre değişir. `veriSorumlusu` ve `iletisim` isteğe bağlıdır, yazılırsa yasal metinlerde görünür. `iletisim` boşsa okurlar `/iletisim/` sayfasındaki forma yönlendirilir. Bu form Google Forms'a yazar, yanıtlar yalnızca site yöneticisinin Google hesabında görünür. Google'daki sorular değişirse `src/iletisim.njk` içindeki `entry.` numaraları da değişmelidir. Haftalık bülten penceresi de aynı biçimde `bultenFormu` alanındaki forma yazar, alan boşsa pencere çıkmaz. Gerçek sayılara karışmadan denemek için: `ANALITIK=G-TEST123 npx eleventy`.
 
 ## Arama motorları
 
