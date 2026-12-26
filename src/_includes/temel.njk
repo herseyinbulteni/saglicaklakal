@@ -74,14 +74,26 @@
     </div>
     <nav aria-label="Alt menü, bölümler"><h2>Bölümler</h2><ul>{% for b in bolumler %}<li><a href="{{ b[0] }}">{{ b[1] }}</a></li>{% endfor %}</ul></nav>
     <nav aria-label="Alt menü, konular"><h2>Konular</h2><ul>{% for k in kategoriler %}<li><a href="/konu/{{ k.slug }}/">{{ k.ad }}</a></li>{% endfor %}</ul></nav>
-    <nav aria-label="Alt menü, portal"><h2>Portal</h2><ul><li><a href="/hakkinda/">Hakkında ve yayın ilkeleri</a></li><li><a href="/akis.xml">RSS</a></li><li><a href="/takvim.ics">Takvim dosyası (ICS)</a></li><li><a href="/iletisim/">İletişim</a></li></ul></nav>
+    <nav aria-label="Alt menü, portal"><h2>Portal</h2><ul><li><a href="/hakkinda/">Hakkında ve yayın ilkeleri</a></li><li><a href="/akis.xml">RSS</a></li><li><a href="/takvim.ics">Takvim dosyası (ICS)</a></li><li><a href="/iletisim/">İletişim</a></li>{% if site.bultenFormu %}<li class="bulten-ac"><button type="button" data-bulten-ac>Haftalık bülten</button></li>{% endif %}</ul></nav>
   </div>
   <div class="alt-yasal">
     <p><strong>Bu sitedeki metinler ve çizimler yapay zekâ ile üretilir.</strong> Hata içerebilir, önemli bilgileri kaynağından doğrulayın. İçerik bilgilendirme amaçlıdır, tıbbi, hukuki ya da yatırım tavsiyesi değildir.</p>
     <ul><li><a href="/yapay-zeka-beyani/">Yapay zekâ beyanı</a></li><li><a href="/yasal-uyari/">Yasal uyarı</a></li><li><a href="/gizlilik/">Gizlilik ve çerezler</a></li>{% if site.analitik %}<li><a href="/gizlilik/#cerezler">Çerez tercihleri</a></li>{% endif %}</ul>
   </div>
 </footer>
-{% if site.analitik %}<section class="onay" data-analitik="{{ site.analitik }}" aria-label="Çerez bildirimi" hidden>
+{% if site.bultenFormu %}<dialog class="bulten" aria-labelledby="bulten-ad">
+  <h2 id="bulten-ad" tabindex="-1" autofocus>Haftalık bülten</h2>
+  <p>Sağlık teknolojilerinde her hafta konuşulanları özet olarak e-postanıza gönderelim. Bülten henüz başlamadı, ilk sayı hazır olunca size ulaşacak.</p>
+  <form data-form="{{ site.bultenFormu }}" novalidate>
+    <label for="b-eposta">E-posta adresiniz</label>
+    <input id="b-eposta" name="entry.1557636781" type="email" maxlength="200" autocomplete="email" required aria-describedby="b-durum">
+    <div class="gizli" aria-hidden="true"><label>Bu alanı boş bırakın<input data-tuzak tabindex="-1" autocomplete="off"></label></div>
+    <p class="durum" id="b-durum" role="status"></p>
+    <div class="bulten-dugme"><button>Abone ol</button><button type="button" data-kapat>Şimdi değil</button></div>
+  </form>
+  <p class="not">Abone olmak zorunlu değildir. Adresiniz yalnızca bülteni göndermek için kullanılır, istediğiniz zaman çıkabilirsiniz. <a href="/gizlilik/#bulten">Ayrıntılar</a></p>
+</dialog>
+{% endif %}{% if site.analitik %}<section class="onay" data-analitik="{{ site.analitik }}" aria-label="Çerez bildirimi" hidden>
   <p>Bu site, ziyaretleri ölçmek için Google Analytics çerezleri kullanır. <a href="/gizlilik/#cerezler">Gizlilik ve çerezler</a></p>
   <div><button type="button">Anladım</button></div>
 </section>
