@@ -40,6 +40,7 @@ const terimler = [
   ["Mikro robot", R, "Vücut içinde hareket edip ilaç taşıması ya da işlem yapması hedeflenen, milimetreden küçük robot. Çoğu araştırma aşamasındadır."],
   ["Mobil sağlık", D, "Telefon ve tablet üzerinden sunulan sağlık hizmeti ve uygulamaları. Kısaca mSağlık."],
   ["Nesnelerin tıbbi interneti", G, "İnternete bağlı tıbbi cihaz ve algılayıcıların oluşturduğu ağ. İngilizce kısaltması IoMT."],
+  ["Otomasyon yanlılığı", Y, "İnsanın, yazılımın önerisine kendi değerlendirmesinden fazla güvenmesi. Yapay zekâ yanıldığında hatanın fark edilmesini zorlaştırır."],
   ["Özgüllük", Y, "Bir testin, hasta olmayanların yüzde kaçını doğru ayırdığı. Düşükse yanlış alarm artar."],
   ["PACS", D, "Röntgen, MR ve tomografi gibi görüntülerin saklandığı ve paylaşıldığı hastane sistemi."],
   ["PPG", G, "Fotopletismografi. Deriye ışık gönderip kan hacmindeki değişimi ölçme yöntemi. Akıllı saatler nabzı böyle ölçer."],

@@ -15,6 +15,21 @@
       "kaynak": "HIT Consultant"
     },
     {
+      "tarih": "2026-12-21",
+      "sirket": "Quantivly",
+      "ulke": "ABD",
+      "tutar": "7,5 milyon dolar",
+      "tur": "Seri A",
+      "yatirimci": "Health Enterprise Partners (lider)",
+      "aciklama": "Görüntüleme bölümlerindeki cihaz, randevu ve ekip akışını yapay zekâyla düzenleyen yazılım geliştiriyor.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://hitconsultant.net/2026/12/21/quantivly-raises-7-5-million-series-a-radiology-operations-ai-care-traffic-control/",
+      "kaynak": "HIT Consultant"
+    },
+    {
       "tarih": "2026-12-17",
       "sirket": "Ellipsis Health",
       "ulke": "ABD",
@@ -28,6 +43,36 @@
       ],
       "url": "https://hitconsultant.net/2026/12/17/ellipsis-health-raises-70-million-series-b-ai-clinical-operating-system-continuous-care/",
       "kaynak": "HIT Consultant"
+    },
+    {
+      "tarih": "2026-12-17",
+      "sirket": "Bean",
+      "ulke": "ABD",
+      "tutar": "15 milyon dolar",
+      "tur": "Tohum",
+      "yatirimci": "Headline (lider), SpringTide Ventures, Mother Ventures",
+      "aciklama": "Obezitesi olan çocuk ve ergenlere hekim ve diyetisyenle çevrim içi izlem sunuyor. Eski adı Hey Nouri.",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "url": "https://hitconsultant.net/2026/12/18/bean-raises-15-million-expand-insurance-covered-childhood-obesity-care-nationwide/",
+      "kaynak": "HIT Consultant"
+    },
+    {
+      "tarih": "2026-12-16",
+      "sirket": "SuperDial",
+      "ulke": "ABD",
+      "tutar": "38,5 milyon dolar",
+      "tur": "Özsermaye ve borç",
+      "yatirimci": "N47 (lider), SignalFire, Customers Bank",
+      "aciklama": "Sağlık kuruluşlarının sigorta şirketleriyle yaptığı provizyon ve ödeme görüşmelerini yapay zekâ araçlarıyla yürütüyor.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle",
+      "kaynak": "The Next Web, şirket duyurusu"
     },
     {
       "tarih": "2026-12-15",
@@ -225,6 +270,21 @@
       ],
       "url": "https://thenextweb.com/news/heidi-340m-series-c-900m-valuation",
       "kaynak": "The Next Web"
+    },
+    {
+      "tarih": "2026-09-16",
+      "sirket": "Headspace",
+      "ulke": "ABD",
+      "tutar": "Açıklanmadı",
+      "tur": "Satın alma",
+      "yatirimci": "Sword Health",
+      "aciklama": "Meditasyon uygulaması ve çevrim içi ruh sağlığı hizmeti. İmzalanan anlaşmanın 2026’nın son çeyreğinde tamamlanması bekleniyordu.",
+      "konular": [
+        "dijital-saglik",
+        "telesaglik"
+      ],
+      "url": "https://www.fiercehealthcare.com/digital-health/sword-health-acquire-headspace-all-cash-deal",
+      "kaynak": "Fierce Healthcare"
     },
     {
       "tarih": "2026-09-14",
@@ -598,6 +658,19 @@
       "aciklama": "Giyilebilir cihaz, laboratuvar ve klinik kayıt verilerini tek yerde birleştirip kişiler ve sağlık çalışanları için yorumlayan bir platform sunar.",
       "url": "https://haloscape.health/",
       "kanit": "https://egirisim.com/2026/08/25/haloscapein-ekgleri-dijitallestirerek-kalp-krizi-tarayan-calismasi-ieee-xploreda-yayimlandi/"
+    },
+    {
+      "ad": "Midrise",
+      "ulke": "Türkiye",
+      "sehir": "",
+      "kurulus": "",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "aciklama": "Menopoz ve öncesindeki dönemde belirti, uyku ve ruh hâli takibi, rehberli programlar ve sohbet robotu sunan Türkçe ve İngilizce mobil uygulama.",
+      "url": "https://midrise.app",
+      "kanit": "https://webrazzi.com/2026/03/11/menopoz-surecini-yonetmeyi-kolaylastiran-yerli-uygulama-midrise/"
     },
     {
       "ad": "Oura",

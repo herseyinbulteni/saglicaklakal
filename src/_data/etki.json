@@ -218,5 +218,15 @@
   "calisma": "Pedersen ve ark., Endoscopy, 2026",
   "tur": "Gözlemsel çalışma",
   "url": "https://doi.org/10.1055/a-2858-7084"
+ },
+ {
+  "yon": "karma",
+  "alan": "Tanıda dil modeli desteği",
+  "baslik": "Belgeli yapay zekâ aracı romatizma tanısında isabeti artırmadı, süreyi kısalttı",
+  "bulgu": "82 hekimin katıldığı çalışmada doğru tanı oranı araçla yüzde 22,2’den 33,3’e, alışılmış kaynaklarla yüzde 23,3’ten 35’e çıktı. Vaka başına süre 206 yerine 94 saniye oldu.",
+  "sinir": "Gerçek hastalar değil yazılı vakalar kullanıldı. Ek analizlerde yapay zekâya fazla yaslanma eğilimi görüldü.",
+  "calisma": "Kremer ve ark., RMD Open, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1136/rmdopen-2026-007591"
  }
 ]
