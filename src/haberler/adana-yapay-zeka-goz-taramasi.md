@@ -5,6 +5,15 @@ date: 2026-12-24T06:38:00+03:00
 cizim: goz
 kategori: yapay-zeka
 bilim: true
+foto:
+  aciklama: "Çok yakından çekilmiş insan gözü, renkli iris ve göz bebeği"
+  yazi: "Yakından insan gözü. Taramada gözün arkasındaki retina görüntüleniyor"
+  temsili: true
+  yazar: "v2osk"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/macro-photography-of-human-eye-In4XVKhYaiI"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Arıcı ve ark., Medicina, 18 Kasım 2026", url: "https://doi.org/10.3390/medicina62112267" }
 ---

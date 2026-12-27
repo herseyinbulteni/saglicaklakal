@@ -5,6 +5,15 @@ date: 2026-12-24T07:09:00+03:00
 kategori: giyilebilir
 cizim: ekg
 bilim: true
+foto:
+  aciklama: "Bilekteki akıllı saate dokunan parmaklar, ekranda kalp simgesi ve ritim çizgisi"
+  yazi: "Bilekte kalp ritmini gösteren bir akıllı saat"
+  temsili: true
+  yazar: "Nik"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/smartwatch-heart-rate-monitor-on-wrist-BR8MqYyOPiU"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Amerikan Kalp Derneği duyurusu, 9 Kasım 2026", url: "https://newsroom.heart.org/news/ai-analysis-of-ecg-data-measured-by-smartwatch-may-help-detect-reduced-heart-pumping-function" }
   - { ad: "Lee ve ark., JACC, PubMed kaydı, 3 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43196880/" }

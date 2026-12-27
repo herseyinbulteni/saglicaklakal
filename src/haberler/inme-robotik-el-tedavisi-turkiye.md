@@ -5,6 +5,15 @@ date: 2026-12-24T07:23:00+03:00
 cizim: el
 kategori: robotik
 bilim: true
+foto:
+  aciklama: "Yatan bir kişinin bileğini ve elini tutup hareket ettiren terapist"
+  yazi: "Elle yapılan bilek ve el terapisi, fotoğrafta robot yok"
+  temsili: true
+  yazar: "Ryutaro Tsukata"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/crop-chiropractor-massaging-hand-of-patient-5473223/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Adar ve ark., Journal of Evaluation in Clinical Practice, PubMed özeti, Aralık 2026 sayısı", url: "https://pubmed.ncbi.nlm.nih.gov/43221747/" }
 ---

@@ -5,6 +5,15 @@ date: 2026-12-26T23:35:00+03:00
 kategori: dijital-saglik
 cizim: telefon
 bilim: true
+foto:
+  aciklama: "Beyaz masada yan yana duran mavi stetoskop ve akıllı telefon"
+  yazi: "Stetoskop ve akıllı telefon"
+  temsili: true
+  yazar: "Negative Space"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/silver-iphone-6-near-blue-and-silver-stethoscope-48603/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Yıldız ve Karabulut, Journal of Cardiovascular Nursing, PubMed özeti, 22 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43224626/" }
 ---

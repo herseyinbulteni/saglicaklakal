@@ -5,6 +5,15 @@ date: 2026-12-26T23:35:00+03:00
 kategori: yapay-zeka
 cizim: mesaj
 bilim: true
+foto:
+  aciklama: "Masada stetoskop, arkada dizüstü bilgisayar kullanan beyaz önlüklü kişi"
+  yazi: "Bilgisayar kullanan bir hekim"
+  temsili: true
+  yazar: "Sasun Bughdaryan"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/doctor-typing-on-a-laptop-with-a-stethoscope-nearby-ncFLAv-IDmU"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Kremer ve ark., RMD Open, PubMed özeti, 24 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43241124/" }
   - { ad: "ClinicalTrials.gov, NCT07166692 numaralı çalışma kaydı", url: "https://clinicaltrials.gov/study/NCT07166692" }

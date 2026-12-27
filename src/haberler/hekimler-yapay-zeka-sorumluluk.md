@@ -5,6 +5,15 @@ date: 2026-12-24T22:44:00+03:00
 kategori: yapay-zeka
 cizim: isik
 bilim: true
+foto:
+  aciklama: "Masada stetoskop, arkasında dizüstü bilgisayarda yazan eller"
+  yazi: "Bilgisayar başında çalışan bir sağlık çalışanı"
+  temsili: true
+  yazar: "National Cancer Institute"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/person-sitting-while-using-laptop-computer-and-green-stethoscope-near-NFvdKIhxYlU"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Kart ve ark., Health, PubMed özeti, 18 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43209077/" }
 ---

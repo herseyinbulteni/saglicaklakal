@@ -5,6 +5,15 @@ date: 2026-12-24T07:43:00+03:00
 kategori: telesaglik
 cizim: goruntulu
 bilim: true
+foto:
+  aciklama: "Egzersiz minderinde oturup dizüstü bilgisayara uzanan kişi, yanında küçük ağırlıklar"
+  yazi: "Evde ekran karşısında egzersiz hazırlığı"
+  temsili: true
+  yazar: "kaboompics"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/unrecognizable-woman-using-laptop-on-mat-4498476/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Emirza Cilbir ve ark., Pediatric Pulmonology, PubMed özeti, Kasım 2026 sayısı", url: "https://pubmed.ncbi.nlm.nih.gov/43042826/" }
 ---

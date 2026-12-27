@@ -5,6 +5,15 @@ date: 2026-12-24T07:12:00+03:00
 kategori: giyilebilir
 cizim: yuzuk
 bilim: true
+foto:
+  aciklama: "Üst üste duran, kırışık tenli, yüzüklü yaşlı elleri"
+  yazi: "Yaşlı bir kişinin elleri"
+  temsili: true
+  yazar: "Chaitali Chowdhury"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/close-up-of-senior-hands-with-wrinkled-skin-and-ring-36730753/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Sharma ve ark., Journal of Medical Internet Research, PubMed özeti, 25 Kasım 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43097445/" }
 ---

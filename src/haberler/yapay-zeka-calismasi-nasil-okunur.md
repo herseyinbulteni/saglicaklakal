@@ -5,6 +5,15 @@ date: 2026-12-23T17:00:00+03:00
 kategori: yapay-zeka
 cizim: tablo
 tur: Rehber
+foto:
+  aciklama: "Grafiklerle dolu bir sayfanın üzerinde duran büyüteç"
+  yazi: "Grafiklerin üzerinde bir büyüteç"
+  temsili: true
+  yazar: "RDNE Stock project"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/a-magnifying-glass-on-a-page-of-various-charts-7947669/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 ---
 “Yapay zekâ hastalığı yüzde 95 doğrulukla buldu.” Bu cümle etkileyici, ama önemli bir bilgiyi saklıyor: Hastalık ne kadar yaygındı?
 

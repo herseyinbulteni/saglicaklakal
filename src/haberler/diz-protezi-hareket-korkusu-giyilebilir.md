@@ -5,6 +5,15 @@ date: 2026-12-24T22:28:00+03:00
 kategori: giyilebilir
 cizim: iskelet
 bilim: true
+foto:
+  aciklama: "Bükülmüş dizi iki eliyle muayene eden fizyoterapist"
+  yazi: "Fizyoterapide diz muayenesi"
+  temsili: true
+  yazar: "Funkcinės Terapijos Centras"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/physiotherapist-massaging-knee-and-leg-20860603/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Cai ve ark., Orthopaedic Surgery, 23 Aralık 2026", url: "https://doi.org/10.1111/os.70491" }
 ---

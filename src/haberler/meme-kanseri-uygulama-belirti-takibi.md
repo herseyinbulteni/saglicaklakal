@@ -5,6 +5,15 @@ date: 2026-12-24T06:32:00+03:00
 cizim: telefon
 kategori: dijital-saglik
 bilim: true
+foto:
+  aciklama: "Mor ekranında kalp simgesi bulunan telefona dokunan eller"
+  yazi: "Telefonda uygulama kullanan biri, çalışmadaki uygulama değil"
+  temsili: true
+  yazar: "cottonbro studio"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/person-using-cellphone-in-bed-7341880/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Deutsch ve ark., Journal of Medical Internet Research, 28 Ekim 2026", url: "https://doi.org/10.2196/95155" }
 ---

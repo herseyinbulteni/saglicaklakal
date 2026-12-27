@@ -5,6 +5,15 @@ date: 2026-12-24T22:32:00+03:00
 kategori: telesaglik
 cizim: goruntulu
 bilim: true
+foto:
+  aciklama: "Beyaz önlüklü hekimin elindeki tablete birlikte bakan iki kişi, yüzleri görünmüyor"
+  yazi: "Tablet kullanan bir hekim"
+  temsili: true
+  yazar: "Nappy"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/a-doctor-showing-a-patient-something-on-the-tablet-J5UTvRgse7Q"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Oyelowo ve ark., Urology, PubMed özeti, 18 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43211741/" }
 ---

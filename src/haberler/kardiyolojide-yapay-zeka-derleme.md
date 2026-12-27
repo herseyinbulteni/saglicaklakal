@@ -5,6 +5,15 @@ date: 2026-12-24T09:30:00+03:00
 kategori: yapay-zeka
 bilim: true
 cizim: kalp
+foto:
+  aciklama: "EKG çıktısının üzerinde duran kablolar, elektrotlar ve taşınabilir kayıt cihazı"
+  yazi: "EKG çıktısı ve kayıt cihazı"
+  temsili: true
+  yazar: "Marta Branco"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/detailed-view-of-ecg-equipment-and-readings-28585010/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Lin ve ark., npj Digital Medicine, 6 Mayıs 2026", url: "https://doi.org/10.1038/s41746-026-02690-7" }
 ---

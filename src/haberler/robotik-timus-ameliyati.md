@@ -5,6 +5,14 @@ date: 2026-12-24T06:57:00+03:00
 cizim: konsol
 kategori: robotik
 bilim: true
+foto:
+  aciklama: "Örtülü robot kollarının çevresinde çalışan mavi önlüklü ameliyat ekibi"
+  yazi: "Robotik ameliyat yapan bir ekip, haberdeki çalışmaya ait değil"
+  temsili: true
+  yazar: "Marcy Sanchez, ABD Kara Kuvvetleri"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160502-A-EK666-460.jpg"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "Wang ve ark., BJS Open, 24 Kasım 2026", url: "https://doi.org/10.1093/bjsopen/zrag133" }
 ---

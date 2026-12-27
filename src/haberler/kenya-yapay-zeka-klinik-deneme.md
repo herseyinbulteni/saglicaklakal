@@ -5,6 +5,15 @@ date: 2026-12-24T10:30:00+03:00
 kategori: yapay-zeka
 bilim: true
 cizim: isik
+foto:
+  aciklama: "Hastane koridorunda kuvöz arabasını iten mavi formalı sağlık çalışanının arkadan görünüşü"
+  yazi: "Hastane koridorunda bir sağlık çalışanı, çalışmanın yapıldığı yer değil"
+  temsili: true
+  yazar: "Hush Naidoo Jade Photography"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/person-walking-on-hallway-in-blue-scrub-suit-near-incubator-ZCO_5Y29s8k"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Agweyu ve ark., Nature Medicine, 26 Haziran 2026", url: "https://doi.org/10.1038/s41591-026-04503-6" }
 ---

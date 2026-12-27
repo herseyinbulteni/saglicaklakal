@@ -5,6 +5,15 @@ date: 2026-12-26T23:35:00+03:00
 kategori: telesaglik
 cizim: goruntulu
 bilim: true
+foto:
+  aciklama: "Karanlık odada dizüstü bilgisayardan görüntülü görüşme yapan kişi, ekranda beyaz önlüklü bir kadın"
+  yazi: "Evden görüntülü sağlık görüşmesi"
+  temsili: true
+  yazar: "cottonbro studio"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/a-person-having-online-check-up-5867189/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Park ve Lee, Journal of Medical Internet Research, 22 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43227359/" }
 ---

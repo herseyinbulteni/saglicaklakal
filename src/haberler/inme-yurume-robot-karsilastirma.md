@@ -5,6 +5,15 @@ date: 2026-12-27T23:34:00+03:00
 kategori: robotik
 cizim: iskelet
 bilim: true
+foto:
+  aciklama: "Hastane koridorunda iki koltuk değneğiyle yürüyen kişinin arkadan görünüşü"
+  yazi: "Hastane koridorunda destekle yürüyüş"
+  temsili: true
+  yazar: "Stéf -b."
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/rear-view-of-a-patient-walking-with-crutches-on-a-hospital-corridor-24193871/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Arbay Çeltek ve ark., Gait & Posture, PubMed özeti, 23 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43242915/" }
 ---

@@ -5,6 +5,15 @@ date: 2026-12-24T22:40:00+03:00
 kategori: robotik
 cizim: konsol
 bilim: true
+foto:
+  aciklama: "Kaburgaların, akciğerlerin ve kalbin göründüğü göğüs röntgeni"
+  yazi: "Göğüs röntgeni"
+  temsili: true
+  yazar: "Umanoide"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/chest-x-ray-of-rib-cage-tHS9j3HWT1s"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Paez ve ark., European Respiratory Journal, PubMed özeti, 21 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43223651/" }
 ---
