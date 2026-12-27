@@ -6,7 +6,7 @@ ozet: 2027’de sağlık teknolojileri alanındaki kongre, fuar ve toplantılar.
 permalink: /takvim/
 ---
 {% from "parca.njk" import etkinlik, suzgec %}
-<header class="sayfa-bas"><h1>Etkinlik takvimi</h1><p>{{ ozet }}</p></header>
+<header class="sayfa-bas"><h1>Etkinlik takvimi</h1><p>{{ ozet }}</p>{% paylas title, page.url %}</header>
 <div class="sayfa-govde">
 {{ suzgec(kategoriler, "Etkinlik ya da şehir ara", true) }}
 {% for a in etkinlikler | aylar %}<section data-grup><h2>{{ a.ad }}</h2><ul class="etkinlikler">{% for e in a.ogeler %}{{ etkinlik(e) }}{% endfor %}</ul></section>{% endfor %}

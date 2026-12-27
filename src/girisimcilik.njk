@@ -8,7 +8,7 @@ permalink: /girisimcilik/
 {% from "parca.njk" import yatirim, girisimKaydi, etkinlik, suzgec %}
 {% set g = girisimcilik %}
 {% set bulusmalar = etkinlikler | girisimci %}
-<header class="sayfa-bas"><h1>Sağlık girişimciliği</h1><p>{{ ozet }}</p><ul class="sayfa-ici"><li><a href="#yatirimlar">Yatırımlar</a></li><li><a href="#girisimler-turkiye">Girişimler</a></li><li><a href="#kumeler-turkiye">Kümeler</a></li><li><a href="#programlar-turkiye">Programlar ve destekler</a></li><li><a href="#etkinlikler">Etkinlikler</a></li>{% if g.raporlar.length %}<li><a href="#raporlar">Raporlar</a></li>{% endif %}</ul></header>
+<header class="sayfa-bas"><h1>Sağlık girişimciliği</h1><p>{{ ozet }}</p><ul class="sayfa-ici"><li><a href="#yatirimlar">Yatırımlar</a></li><li><a href="#girisimler-turkiye">Girişimler</a></li><li><a href="#kumeler-turkiye">Kümeler</a></li><li><a href="#programlar-turkiye">Programlar ve destekler</a></li><li><a href="#etkinlikler">Etkinlikler</a></li>{% if g.raporlar.length %}<li><a href="#raporlar">Raporlar</a></li>{% endif %}</ul>{% paylas title, page.url %}</header>
 <div class="sayfa-govde">
 {{ suzgec(kategoriler, "Girişim, yatırımcı, küme ya da şehir ara", true) }}
 <section data-grup id="yatirimlar"><h2>Son yatırımlar ve satın almalar</h2><p class="altbilgi">Tarih, haberin ya da duyurunun yayımlandığı gündür. Tutarlar kaynakta yazdığı gibidir.</p><ul class="yatirimlar">{% for y in g.yatirimlar | yeniden %}{{ yatirim(y) }}{% endfor %}</ul></section>
