@@ -20,10 +20,10 @@
 <meta property="article:modified_time" content="{{ (guncelleme or page.date) | iso }}">
 <meta property="article:section" content="{{ (kategori | kategori).ad }}">
 {%- endif %}
-<meta property="og:image" content="{{ site.url }}{{ '/paylasim/' + page.fileSlug + '.png' if kategori else '/assets/paylasim.png' }}">
+<meta property="og:image" content="{{ site.url }}{{ '/assets/foto/' + page.fileSlug + '.jpg' if foto else ('/paylasim/' + page.fileSlug + '.png' if kategori else '/assets/paylasim.png') }}">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ title + ', temsilî çizim' if kategori else site.ad + ', sağlık teknolojileri portalı' }}">
+<meta property="og:image:height" content="{{ 800 if foto else 630 }}">
+<meta property="og:image:alt" content="{{ foto.aciklama if foto else (title + ', temsilî çizim' if kategori else site.ad + ', sağlık teknolojileri portalı') }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{{ '/assets/simge.svg' | surum }}" type="image/svg+xml">

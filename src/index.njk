@@ -16,7 +16,7 @@ layout: temel.njk
     <ul class="akis-kutu" tabindex="-1">
     {% for h in akan %}
       <li class="manset">
-        <div class="akis-gorsel" aria-hidden="true">{% kapak h %}</div>
+        <div class="akis-gorsel" aria-hidden="true">{% kapak h, "(max-width: 900px) 100vw, 50vw", loop.first %}</div>
         <div class="akis-yazi">{{ kunye(h, h.data.kategori | kategori) }}
         <h2><a href="{{ h.url }}">{{ h.data.title }}</a></h2>
         <p>{{ h.data.ozet }}</p></div>

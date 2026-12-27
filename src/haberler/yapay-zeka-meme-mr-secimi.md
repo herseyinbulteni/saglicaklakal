@@ -5,6 +5,15 @@ date: 2026-12-24T07:27:00+03:00
 cizim: mr
 kategori: yapay-zeka
 bilim: true
+foto:
+  aciklama: "Boş bir hastane odasında ışıkları yanan MR cihazı"
+  yazi: "Bir hastanedeki MR cihazı"
+  temsili: true
+  yazar: "David Trinks"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/a-light-that-is-inside-of-a-room-U9IriDpTcg4"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Salim ve ark., The Lancet, PubMed özeti, 30 Kasım 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43112877/" }
   - { ad: "Karolinska Enstitüsü duyurusu, EurekAlert, 30 Kasım 2026", url: "https://www.eurekalert.org/news-releases/1153681" }

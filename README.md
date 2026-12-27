@@ -27,6 +27,21 @@ Devamı.
 - `bilim: true`: haberi "Bilimsel gelişmeler" bölümüne de ekler.
 - `tur: Rehber`: haber değil, kalıcı bir rehber yazısı olduğunu gösterir.
 - `cizim`: `lib/kapak.js` içindeki hazır çizimlerden biri. Yazılmazsa çizim otomatik üretilir.
+- `foto`: çizim yerine gerçek fotoğraf. Yalnızca Wikimedia Commons (kamu malı, CC0, CC BY), Unsplash ve Pexels kullanılır. Hastanın yüzü tanınmamalı, haberle ilgisi zayıfsa çizim kalmalı. Dosyalar `src/assets/foto/<haber dosyasının adı>.jpg` (1200x800) ve `-600.jpg` (600x400) olarak eklenir. Örnek:
+
+```yaml
+foto:
+  aciklama: "Görmeyen okur için fotoğrafta ne olduğu"
+  yazi: "Fotoğrafın altında çıkan açıklama, sonunda nokta yok"
+  temsili: true
+  yazar: "Fotoğrafçı"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/..."
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
+```
+
+`temsili: true` haberdeki cihazı, yeri ya da olayı göstermeyen fotoğraf içindir. Künyesi eksik fotoğraf `npm test` denetiminden geçmez.
 
 Dosyayı bir PR ile ekleyin. PR denetimi geçince kendiliğinden birleşir ve site birkaç dakika içinde güncellenir. GitHub'ın web arayüzünde **Add file** ile dosyayı yazıp **Propose changes** ve **Create pull request** düğmelerine basmak yeterlidir.
 

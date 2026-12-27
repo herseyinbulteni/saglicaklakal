@@ -2,7 +2,7 @@
 
 {% macro kart(h, k) %}
 <article class="kart">
-  <a href="{{ h.url }}"><div class="gorsel">{% kapak h %}</div><h3>{{ h.data.title }}</h3></a>
+  <a href="{{ h.url }}"><div class="gorsel">{% kapak h, "(max-width: 700px) 100vw, 300px" %}</div><h3>{{ h.data.title }}</h3></a>
   <p>{{ h.data.ozet }}</p>
   {{ kunye(h, k) }}
 </article>
@@ -11,7 +11,7 @@
 {% macro satir(h, k) %}
 <li data-ogeler data-konu="{{ h.data.kategori }}" data-ara="{{ h.data.title }} {{ h.data.ozet }} {{ k.ad }}">
   <article class="satir">
-    <a class="minik" href="{{ h.url }}" tabindex="-1" aria-hidden="true">{% kapak h %}</a>
+    <a class="minik" href="{{ h.url }}" tabindex="-1" aria-hidden="true">{% kapak h, "240px" %}</a>
     <div><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3><p>{{ h.data.ozet }}</p>{{ kunye(h, k) }}</div>
   </article>
 </li>

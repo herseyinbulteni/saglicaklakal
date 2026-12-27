@@ -6,6 +6,15 @@ kategori: yapay-zeka
 cizim: mesaj
 manset: true
 bilim: true
+foto:
+  aciklama: "Karanlık zeminde, ekranında yapay zekâ sohbet uygulaması açık bir telefon"
+  yazi: "Telefonda açık bir yapay zekâ sohbet uygulaması"
+  temsili: true
+  yazar: "MARCO"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/smartphone-screen-with-chat-interface-fGdygDQEzqo"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Reddy ve ark., Science, PubMed özeti, 24 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43239884/" }
   - { ad: "Harvard Tıp Fakültesi duyurusu, 24 Aralık 2026", url: "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance" }
