@@ -4,6 +4,14 @@ ozet: Orlando Health 20 Aralık’ta bazı sistemlerini kapattı. Saldırının 
 date: 2026-12-27T23:34:00+03:00
 kategori: dijital-saglik
 cizim: kilit
+foto:
+  aciklama: "Orlando Regional Medical Center hastanesinin tabelası ve cam cepheli binası"
+  yazi: "Orlando Health’e bağlı Orlando Regional Medical Center, Haziran 2016"
+  temsili: false
+  yazar: "Voice of America"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Orlando_Regional_Medical_Center_(VOA).jpg"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "BleepingComputer, 26 Aralık 2026", url: "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/" }
   - { ad: "WKMG ClickOrlando, 26 Aralık 2026", url: "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/" }

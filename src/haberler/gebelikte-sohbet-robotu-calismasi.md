@@ -5,6 +5,15 @@ date: 2026-12-24T07:31:00+03:00
 cizim: mesaj
 kategori: yapay-zeka
 bilim: true
+foto:
+  aciklama: "Bir eli karnında, öbür elinde telefon tutan gebe bir kadın, yüzü görünmüyor"
+  yazi: "Telefonuna bakan bir gebe"
+  temsili: true
+  yazar: "Amina Filkins"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/anonymous-pregnant-female-checking-notification-on-cellphone-5425034/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Norell ve ark., JAMA Network Open, PubMed özeti, 2 Kasım 2026", url: "https://pubmed.ncbi.nlm.nih.gov/42981095/" }
 ---

@@ -4,6 +4,15 @@ ozet: Parlamento, tıbbi cihaz kurallarını sadeleştirme konusundaki tutumunu 
 date: 2026-12-24T22:48:00+03:00
 kategori: yapay-zeka
 cizim: dosya
+foto:
+  aciklama: "Avrupa Parlamentosu’nun boş genel kurul salonu, ortada Avrupa Birliği bayrağı"
+  yazi: "Avrupa Parlamentosu’nun Strazburg’daki genel kurul salonu"
+  temsili: false
+  yazar: "Nico Ruge"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/modern-parliamentary-chamber-with-tiered-seating-dGyLaSI2hD8"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Agence Europe, 16 Aralık 2026", url: "https://agenceurope.eu/en/bulletin/article/14005/26/medical-devices-and-in-vitro-diagnostic-medical-devices-european-parliament-adopts-position-on-revision-of-regulations" }
   - { ad: "MedQara, 17 Aralık 2026", url: "https://veillemedqara.fr/en/blog/revision-mdr-ivdr-conseil-parlement-trilogues" }

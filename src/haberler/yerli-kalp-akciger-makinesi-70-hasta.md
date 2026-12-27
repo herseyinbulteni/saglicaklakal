@@ -4,6 +4,14 @@ ozet: ASELSAN ve TÜSEB’in geliştirdiği cihaz, ilk kez haziranda bir ameliya
 date: 2026-12-24T22:52:00+03:00
 kategori: dijital-saglik
 cizim: kalp
+foto:
+  aciklama: "Ameliyathanede çalışan bir kalp-akciğer makinesi, pompaları ve ekranları"
+  yazi: "Başka bir kalp-akciğer makinesi, haberdeki yerli cihaz değil"
+  temsili: true
+  yazar: "Eli-Rainey"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%9B%D7%95%D7%A0%D7%AA_%D7%9C%D7%91-%D7%A8%D7%99%D7%90%D7%94_%D7%9E%D7%95%D7%93%D7%A8%D7%A0%D7%99%D7%AA.JPG"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "Haberler.com / AA, 23 Aralık 2026", url: "https://www.haberler.com/guncel/aselsan-in-yerli-kalp-akciger-makinesi-aralik-20553299-haberi/" }
   - { ad: "Timeturk, 2 Kasım 2026", url: "https://www.timeturk.com/aselsana-lifeline-ile-tuseb-prestij-odulu-60-vakada-basari" }

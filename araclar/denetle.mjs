@@ -9,6 +9,13 @@ const hata = (yer, ne) => hatalar.push(`${yer}: ${ne}`);
 
 // Haber dosyaları
 const konular = new Set(kategoriler.map((k) => k.slug));
+// Telif: fotoğraf yalnızca bu kaynaklardan ve bu lisanslarla alınabilir, künyesi eksik fotoğraf yayınlanmaz
+const FOTO = "src/assets/foto", LISANS = {
+  "Wikimedia Commons": [/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, /^(Kamu malı|CC0|CC BY \d\.\d)$/],
+  Unsplash: [/^https:\/\/unsplash\.com\/photos\//, /^Unsplash lisansı$/],
+  Pexels: [/^https:\/\/www\.pexels\.com\/photo\//, /^Pexels lisansı$/],
+};
+const fotolu = new Set();
 let manset = 0;
 for (const ad of fs.readdirSync(HABER).filter((a) => a.endsWith(".md"))) {
   const bas = fs.readFileSync(path.join(HABER, ad), "utf8").replace(/\r/g, "").match(/^---\n([\s\S]*?)\n---\n/)?.[1];
@@ -20,8 +27,22 @@ for (const ad of fs.readdirSync(HABER).filter((a) => a.endsWith(".md"))) {
   if (al("kategori") && !konular.has(al("kategori"))) hata(ad, `bilinmeyen kategori: ${al("kategori")}`);
   if (al("tur") !== "Rehber" && !/url:\s*"?https?:\/\//.test(bas)) hata(ad, "kaynak bağlantısı yok");
   manset += al("manset") === "true";
+  const foto = bas.match(/^foto:\n((?:  .*(?:\n|$))+)/m)?.[1];
+  if (/^foto:/m.test(bas) && !foto) hata(ad, "foto alanı okunamıyor");
+  if (foto) {
+    const f = (k) => foto.match(new RegExp(`^  ${k}:[ \\t]*"?(.*?)"?$`, "m"))?.[1], slug = ad.slice(0, -3), kural = LISANS[f("kaynak")];
+    fotolu.add(`${slug}.jpg`).add(`${slug}-600.jpg`);
+    for (const k of ["aciklama", "yazi", "yazar", "kaynak", "url", "lisans"]) if (!f(k)) hata(ad, `fotoğraf künyesinde ${k} eksik`);
+    if (!/^(true|false)$/.test(f("temsili") ?? "")) hata(ad, "fotoğrafta temsili: true ya da false yazmalı");
+    if (!kural) hata(ad, `izin verilmeyen fotoğraf kaynağı: ${f("kaynak")}`);
+    else if (!kural[0].test(f("url") ?? "") || !kural[1].test(f("lisans") ?? "")) hata(ad, "fotoğrafın adresi ya da lisansı kaynağıyla uyuşmuyor");
+    if (/^CC BY/.test(f("lisans") ?? "") && !/^https:\/\/creativecommons\.org\//.test(f("lisansUrl") ?? "")) hata(ad, "CC BY fotoğrafta lisans bağlantısı (lisansUrl) zorunlu");
+    for (const x of [`${slug}.jpg`, `${slug}-600.jpg`]) if (!fs.existsSync(path.join(FOTO, x))) hata(ad, `fotoğraf dosyası yok: ${x}`);
+  }
 }
 if (manset > 1) hata(HABER, `${manset} haberde manset: true var, en çok bir tane olmalı`);
+
+for (const x of fs.readdirSync(FOTO)) if (!fotolu.has(x)) hata(`${FOTO}/${x}`, "künyesi olmayan fotoğraf");
 
 // Girişimcilik kayıtları
 const veri = (ad) => JSON.parse(fs.readFileSync(`src/_data/${ad}.json`, "utf8"));

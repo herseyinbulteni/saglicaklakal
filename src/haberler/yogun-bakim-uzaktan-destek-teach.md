@@ -5,6 +5,14 @@ date: 2026-12-24T07:35:00+03:00
 cizim: yatak
 kategori: telesaglik
 bilim: true
+foto:
+  aciklama: "Yoğun bakımda iki çalışan, hastaları izleyen bilgisayarların başında arkadan görünüyor"
+  yazi: "USNS Comfort hastane gemisinin yoğun bakımında merkezî hasta izleme sistemi, Nisan 2003"
+  temsili: true
+  yazar: "Shane T. McCoy, ABD Donanması"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:US_Navy_030423-N-6967M-090_A_central_computer_system_monitors_the_heart_rates_of_each_patient_in_the_Intensive_Care_Unit_%28ICU%29_to_ensure_a_quick.jpg"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "Grissom ve ark., JAMA, PubMed özeti, 25 Kasım 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43082011/" }
 ---

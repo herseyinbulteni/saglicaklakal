@@ -5,6 +5,7 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import { Resvg } from "@resvg/resvg-js";
 import kategoriler from "./src/_data/kategoriler.js";
 import { kapak } from "./lib/kapak.js";
+import { fotoEtiketi } from "./lib/foto.js";
 import { adres, baglantilar } from "./lib/baglantilar.js";
 import { sema, yol } from "./lib/sema.js";
 
@@ -26,7 +27,9 @@ export default function (cfg) {
     return hepsi;
   });
 
-  cfg.addShortcode("kapak", (h) => kapak(h.data.cizim, h.data.kategori, h.fileSlug));
+  // Fotoğrafı olan haberde fotoğraf, olmayanda çizim
+  cfg.addShortcode("kapak", (h, boy, hemen) => (h.data.foto ? fotoEtiketi(h.data.foto, h.fileSlug, { boy, hemen }) : kapak(h.data.cizim, h.data.kategori, h.fileSlug)));
+  cfg.addShortcode("haberFoto", (foto, slug) => fotoEtiketi(foto, slug, { alt: foto.aciklama, boy: "(max-width: 760px) 100vw, 704px", hemen: true }));
   cfg.addFilter("kategori", (slug) => kategoriler.find((k) => k.slug === slug));
   cfg.addFilter("konuda", (liste, slug, n) => liste.filter((x) => x.konular?.includes(slug)).slice(0, n));
   // Kısa listelerde yetkililer başta durur ama uzmanlara da yer kalır
