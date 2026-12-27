@@ -4,7 +4,6 @@ ozet: Aynı projede palyatif bakım verenlere ve obezite tedavisi görenlere yö
 date: 2026-12-24T22:56:00+03:00
 kategori: dijital-saglik
 cizim: telefon
-manset: true
 kaynaklar:
   - { ad: "Haberler.com / AA, 15 Aralık 2026", url: "https://www.haberler.com/guncel/istanbul-da-yapay-zeka-saglik-projesi-tanitildi-20-20527717-haberi/" }
   - { ad: "Türkgün / AA, 15 Aralık 2026", url: "https://www.turkgun.com/gundem/istanbulda-saglik-hizmetlerinde-yapay-zeka-donemi-3-dijital-uygulama-hayata-gecirildi/426316" }
