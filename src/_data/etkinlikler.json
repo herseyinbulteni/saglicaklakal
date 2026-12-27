@@ -316,6 +316,20 @@
   "sonBasvuru": ""
  },
  {
+  "ad": "ISMR 2027: Uluslararası Tıbbi Robotik Sempozyumu",
+  "baslangic": "2027-04-27",
+  "bitis": "2027-04-29",
+  "sehir": "Nashville",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "robotik"
+  ],
+  "aciklama": "Tıbbi robotik araştırmacıları için çalıştay, konuşma ve bildirilerle bilimsel sempozyum. 26 Nisan’da bahar okulu var.",
+  "url": "https://www.ismr.gatech.edu/",
+  "sonBasvuru": ""
+ },
+ {
   "ad": "Biosensors 2027: 37. Yıl Dünya Biyosensör Kongresi",
   "baslangic": "2027-05-18",
   "bitis": "2027-05-20",
