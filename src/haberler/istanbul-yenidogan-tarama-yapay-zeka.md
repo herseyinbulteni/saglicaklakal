@@ -24,6 +24,6 @@ Tarama sonucu ileri inceleme gerektiren bebekler için randevu otomatik oluştur
 
 Biri, palyatif bakım hastalarının yakınlarına bakım rehberleri ve eğitim videoları sunuyor. Pilot aşamada 661 hasta ve hasta yakınına ulaşıldı. Öteki, obezite tedavisi görenlerin duygu durumunu, uykusunu, öğünlerini ve hareketini kaydetmesini sağlıyor.
 
-## Henüz bilmediklerimiz
+## Başarısını ne gösterecek?
 
-Proje Koordinatörü Kemal Kural, algoritmanın pilot aşamadaki 30 bin tarama sonucuyla oluşturulduğunu söyledi. Ancak okuduğumuz haberlerde sistemin kaç riskli bebeği doğru saptadığı, kaçını gözden kaçırdığı yer almıyor. Ailelerin verilerinin nasıl korunacağı da anlatılmıyor.
+Proje Koordinatörü Kemal Kural, algoritmanın pilot aşamadaki 30 bin tarama sonucuyla oluşturulduğunu söyledi. Sistemin değerini asıl gösterecek veri, kaç riskli bebeği doğru saptadığı ve kaçını gözden kaçırdığı. Yanıt bekleyen bir başka konu da ailelerin verilerinin nasıl korunacağı.

@@ -28,4 +28,4 @@ FDA bir de uyarı ekliyor: Keton değeri tek başına yorumlanmamalı, glikoz ö
 
 ## Türkiye için durum
 
-Bu izin yalnızca ABD’yi kapsıyor. Duyuruda diğer ülkeler hakkında bilgi verilmiyor.
+Bu izin yalnızca ABD’yi kapsıyor, Türkiye’de satış ya da kullanım izni anlamına gelmiyor.

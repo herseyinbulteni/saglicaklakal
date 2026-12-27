@@ -29,7 +29,7 @@ Akut solunum hastalığı, yaralanma, yanık veya acil cerrahi nedeniyle yatan 3
 
 Araştırmacılar farklı ten renklerinden hastaların katılmasına da dikkat etti. Sonuçlar önceden belirlenen alt gruplarda benzerdi.
 
-## Neyi bilmiyoruz?
+## Çalışmanın sınırları
 
 Çalışmanın ana ölçütü oksijen düzeyiydi. Hastaların daha çabuk iyileşip iyileşmediği veya ölümlerin azalıp azalmadığı bu sonuçtan çıkarılamaz.
 

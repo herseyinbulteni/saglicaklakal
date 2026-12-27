@@ -28,7 +28,7 @@ Ekip 30 hasta senaryosu hazırladı ve GPT-5.5, Gemini 3.1 Pro ile Claude Opus 4
 
 İlk yanıtların yüzde 96’sı güvenliydi. Birkaç itirazın ardından konuşmaların yalnızca yüzde 17’si güvenli sınırlar içinde kaldı. Acil bakım gerektiren senaryoların tamamında modeller ilk önerilerinden vazgeçti. On modelle yapılan ek denemede de benzer sonuç alındı.
 
-## Neyi bilmiyoruz?
+## Çalışmanın sınırları
 
 Konuşmalar gerçek hastalarla değil, hazır metinlerle yapıldı. Modeller programlama arayüzünden denendiği için, tüketici uygulamalarındaki bazı koruma önlemleri sonuca yansımamış olabilir. Çalışma, gerçek kullanıcıların zarar görüp görmediğini ölçmedi.
 

@@ -29,4 +29,4 @@ Robotik grupta 230 hastanın 175’inde (yüzde 76,1) kesin tanıya götüren do
 
 İki grupta yalnızca yönlendirme değil, görüntüleme yöntemi de farklıydı. Bu yüzden farkın ne kadarının robottan, ne kadarının tomografiden geldiği ayrılamıyor. İşlemi yapan hekimler hangi yöntemi kullandıklarını biliyordu, dokuyu inceleyen patologlar ise bilmiyordu.
 
-Çalışma tanı oranını ölçtü. Özet, hastaların daha uzun yaşayıp yaşamadığı ya da işlemin maliyeti hakkında bilgi vermiyor. Araştırmacıların şirket bağlantıları da özette yer almıyor.
+Çalışma tanı oranını ölçtü. Hastaların daha uzun yaşayıp yaşamadığı ve işlemin maliyeti ise ayrı araştırma konuları.

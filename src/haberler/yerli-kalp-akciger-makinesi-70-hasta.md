@@ -26,6 +26,6 @@ Bu makineler, açık kalp ameliyatı sırasında kalbin ve akciğerlerin görevi
 
 ## Sırada ne var?
 
-Hedef, seri üretime geçerek ithalatı azaltmak ve cihazı ihraç etmek. Bu bir plan, haberde üretim için tarih verilmiyor.
+Hedef, seri üretime geçerek ithalatı azaltmak ve cihazı ihraç etmek. Bu şimdilik bir plan.
 
-Haber cihazın başarıyla kullanıldığını belirtiyor. Ancak hastaların ameliyat sonrası durumuna, görülen komplikasyonlara ya da başka makinelerle karşılaştırmaya ilişkin veri paylaşmıyor. Cihazın nasıl bir sonuç verdiğini görmek için klinik çalışma verisinin yayımlanması gerekir.
+Haberde cihazın başarıyla kullanıldığı belirtiliyor. Hastaların ameliyat sonrası durumunu, komplikasyonları ve başka makinelerle karşılaştırmayı ise yayımlanacak klinik çalışma verileri gösterecek.

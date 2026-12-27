@@ -35,4 +35,4 @@ Bunlar planlanan tarihler. Komisyon, bazı özelliklerin üye ülkelerce gönül
 
 ## Türkiye için durum
 
-Okuduğumuz iki kaynakta Türkiye’nin adı geçmiyor. Türkiye’deki hastaların kayıtlarının bu ağa bağlanıp bağlanmayacağı konusunda bir bilgi bulamadık.
+Bu takvim AB üyesi ülkeler için hazırlandı. Türkiye’deki hasta kayıtlarının ağa bağlanması için belirlenmiş bir tarih içermiyor.

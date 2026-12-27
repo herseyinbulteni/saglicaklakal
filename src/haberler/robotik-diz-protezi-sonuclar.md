@@ -26,10 +26,10 @@ Teknik tarafta ise fark belirgindi. Bacak ekseninde hedeften sapan vakalar robot
 
 ## İngiltere’deki çalışma da aynı yönde
 
-Ağustos ayında The Lancet’te yayımlanan RACER-Knee çalışmasına 10 hastaneden 339 hasta katıldı. Bu çalışmanın derlemedeki dört araştırmadan biri olup olmadığı özetten anlaşılmıyor. Bir yıl sonra ağrı, yürüme ve hastanın protezi ne kadar hissettiği iki grupta benzerdi. Robotlu ameliyat ortalama 10,5 dakika uzun sürdü ve yaklaşık 950 sterlin daha pahalıya geldi. Ciddi istenmeyen olay riskinde artış görülmedi.
+Ağustos ayında The Lancet’te yayımlanan RACER-Knee çalışmasına 10 hastaneden 339 hasta katıldı. İki kaynağın verileri kısmen örtüşüyor olabilir. Bir yıl sonra ağrı, yürüme ve hastanın protezi ne kadar hissettiği iki grupta benzerdi. Robotlu ameliyat ortalama 10,5 dakika uzun sürdü ve yaklaşık 950 sterlin daha pahalıya geldi. Ciddi istenmeyen olay riskinde artış görülmedi.
 
 Robotun üreticisi Stryker, çalışmadaki ek ameliyat maliyetini karşıladı. Duyuruya göre verilerin analizinde yer almadı.
 
-## Bilinmeyen kısım
+## Uzun vadede ne olacak?
 
-Daha düzgün yerleşen protezin daha uzun ömürlü olup olmadığı belli değil. İngiliz ekip hastaları on yıl izleyecek. Bulgular diz protezi için geçerli, başka robotik ameliyatlara genellenemez.
+Daha düzgün yerleşen protezin daha uzun ömürlü olup olmadığını uzun izlem gösterecek. İngiliz ekip hastaları on yıl izleyecek. Bulgular diz protezi için geçerli, başka robotik ameliyatlara genellenemez.

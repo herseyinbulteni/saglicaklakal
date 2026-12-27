@@ -23,10 +23,10 @@ Araştırmaya inmenin üzerinden 6 ila 24 ay geçmiş 48 yetişkin katıldı. Ka
 
 ## Sonuç ne diyor?
 
-Yürüme ve bacak işlevini ölçen klinik testlerde üç grup da ilerledi. Geri bildirimli koşu bandı grubu, alışılmış eğitime göre çift adım uzunluğunda 16,3 santimetre, yürüme hızında saatte 0,33 kilometre daha iyi sonuç aldı. Bu grubun robot grubuna karşı anlamlı bir üstünlüğü görülmedi. Özette robotun alışılmış eğitimden üstün olduğuna dair bir bulgu da yok.
+Yürüme ve bacak işlevini ölçen klinik testlerde üç grup da ilerledi. Geri bildirimli koşu bandı grubu, alışılmış eğitime göre çift adım uzunluğunda 16,3 santimetre, yürüme hızında saatte 0,33 kilometre daha iyi sonuç aldı. Bu grubun robot grubuna karşı anlamlı bir üstünlüğü görülmedi. Makalenin özeti, robotun alışılmış eğitime üstün geldiği bir ölçüm de bildirmiyor.
 
 ## Neden temkinli olmalı?
 
 Analize eğitimi tamamlayan 45 kişi alındı, her grupta yalnızca 15 kişi vardı. Bu kadar küçük gruplarda gerçek farklar gözden kaçabilir. Araştırmacılar, kazanımın günlük yaşamdaki öneminin belirsiz olduğunu söylüyor.
 
-Yazarlar çıkar çatışması bildirmedi. Tam metin ücretli olduğu için haberi özete dayanarak yazdık.
+Yazarlar çıkar çatışması bildirmedi. Haber, makalenin özetine dayanıyor.

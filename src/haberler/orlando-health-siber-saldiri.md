@@ -24,8 +24,8 @@ Kurumun Florida’daki acil servisleri açık kaldı ve hasta bakımı sürdü. 
 
 Hasta portalı 24 Aralık’ta kısmen açıldı. Randevu alma, fatura ödeme ve reçete yenileme ise o aşamada kullanılamıyordu. Kurum, sistemlerin geri dönüşünün birkaç günden birkaç haftaya kadar sürebileceğini belirtti. Elektronik hasta kayıtları, güvenlik incelemesi bitince açılacak.
 
-## Neyi bilmiyoruz?
+## Açıklanmayan noktalar
 
 Saldırganların sisteme nasıl girdiği açıklanmadı. Hasta ya da çalışan verilerinin görülüp görülmediği, çalınıp çalınmadığı da bilinmiyor. Kurum, fidye istenip istenmediği konusunda bilgi vermedi.
 
-BleepingComputer’ın aktardığına göre FBI, kasım ayında Artex’in sağlık dahil birçok sektörü hedef alan saldırılarda kullanıldığı konusunda uyarmıştı. Kurumun kendi duyuru sayfasını açamadığımız için haberi iki ayrı basın kaynağına dayandırdık.
+BleepingComputer’ın aktardığına göre FBI, kasım ayında Artex’in sağlık dahil birçok sektörü hedef alan saldırılarda kullanıldığı konusunda uyarmıştı.
