@@ -31,6 +31,10 @@
   "kaynak": "MED",
   "no": "41339157"
  },
+ "https://doi.org/10.1016/j.landig.2026.101076": {
+  "kaynak": "MED",
+  "no": "43161175"
+ },
  "https://doi.org/10.1016/j.langlo.2026.104062": {
   "kaynak": "MED",
   "no": "42863478"
@@ -130,6 +134,10 @@
   "no": "43230536",
   "pmc": "PMC13897135",
   "lisans": "CC BY-NC-ND"
+ },
+ "https://doi.org/10.1126/science.ael6556": {
+  "kaynak": "MED",
+  "no": "43239884"
  },
  "https://doi.org/10.1136/bmjopen-2025-112695": {
   "kaynak": "MED",

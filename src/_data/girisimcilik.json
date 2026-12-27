@@ -1,6 +1,49 @@
 {
   "yatirimlar": [
     {
+      "tarih": "2026-12-23",
+      "sirket": "BionIT Labs",
+      "ulke": "İtalya",
+      "tutar": "6,7 milyon euro",
+      "tur": "Seri A",
+      "yatirimci": "Eureka! Venture SGR, RIF-T, Faro’ya bağlı yatırımcılar ve mevcut ortaklar",
+      "aciklama": "Biyonik protez el Adam’s Hand’i geliştiriyor. Aynı eli robotlara da uyarlıyor.",
+      "konular": [
+        "robotik"
+      ],
+      "url": "https://www.techinside.com/bionit-labs-biyonik-el-robot-yatirim-adams-hand",
+      "kaynak": "TechInside"
+    },
+    {
+      "tarih": "2026-12-22",
+      "sirket": "OASYS NOW",
+      "ulke": "Hollanda",
+      "tutar": "3 milyon euro",
+      "tur": "Tohum",
+      "yatirimci": "Royalis Investments ve InnovationQuarter Capital (eş lider)",
+      "aciklama": "Hastanelerin hasta kayıtlarından, kimlik bilgilerini dışarı çıkarmadan bakım ve araştırmada yararlanmasını sağlıyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+      "kaynak": "Tech.eu"
+    },
+    {
+      "tarih": "2026-12-21",
+      "sirket": "Clean Slate Clinic",
+      "ulke": "Avustralya",
+      "tutar": "4,8 milyon sterlin",
+      "tur": "Seri A",
+      "yatirimci": "Giant Leap, Rubio Impact Ventures ve No Brand Holdings (eş lider)",
+      "aciklama": "Alkol bağımlılığı tedavisini hekim gözetiminde, evde ve çevrim içi sunuyor. Avustralya ve İngiltere’de çalışıyor.",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "url": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/",
+      "kaynak": "Tech.eu"
+    },
+    {
       "tarih": "2026-12-21",
       "sirket": "Definitive Healthcare",
       "ulke": "ABD",
@@ -813,6 +856,19 @@
       "aciklama": "Türk girişimcilerin kurduğu şirket, KOAH, astım ve akciğer kanseri hastalarının solunum tedavisini evde telefonla sürdürmesini sağlar.",
       "url": "https://breathment.com/en/",
       "kanit": "https://egirisim.com/2026/12/14/turk-girisimcilerin-almanyada-kurdugu-dijital-saglik-girisimi-breathment-1-2-milyon-euro-yatirim-aldi/"
+    },
+    {
+      "ad": "Forithmus",
+      "ulke": "İsviçre",
+      "sehir": "Zürih",
+      "kurulus": "",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Türk girişimcilerin kurduğu şirket, hekimlerin tıbbi görüntüleri değerlendirmesine yardımcı olacak yapay zekâ modelleri geliştiriyor.",
+      "url": "https://forithmus.com/",
+      "kanit": "https://egirisim.com/2026/03/23/turk-girisimcilerin-zurihte-kurdugu-forithmus-4-milyon-dolar-yatirim-aldi/"
     }
   ],
   "kumeler": [
@@ -1108,7 +1164,7 @@
       "ad": "TÜSEB B Grubu Proje Desteği",
       "ulke": "Türkiye",
       "tur": "Hibe ve destek",
-      "aciklama": "Tıbbi cihaz ve tanı kiti gibi alanlardaki Ar-Ge projelerine 3 milyon TL’ye kadar hibe verir. 2026’nın ikinci dönem sonuçları 18 Aralık’ta açıklandı.",
+      "aciklama": "Tıbbi cihaz ve tanı kiti gibi alanlardaki Ar-Ge projelerine 3 milyon TL’ye kadar hibe verir. Yürütücü kuruluş üniversite, kamu kurumu ya da araştırma merkezi olmalı. 2026’nın ikinci dönem sonuçları 18 Aralık’ta açıklandı.",
       "konular": [
         "dijital-saglik"
       ],
@@ -1237,6 +1293,17 @@
       ],
       "url": "https://hadea.ec.europa.eu/news/2027-horizon-europe-health-calls-are-open-proposals-2026-10-29_en",
       "bitis": "2027-02-17"
+    },
+    {
+      "ad": "EP PerMed Venture Creator 2027",
+      "ulke": "Avrupa Birliği",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Kişiye özel tıp fikrini girişime dönüştürmek isteyen ekiplere mentorluk. İlk aşamaya en çok 12 ekip seçilecek. Ufuk Avrupa ortağı ülkelere açık. Son başvuru 3 Mart 2027.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.eppermed.eu/funding-projects/calls/venture-creator-programme-2027/",
+      "bitis": "2027-03-03"
     },
     {
       "ad": "MassRobotics Healthcare Robotics Startup Catalyst",

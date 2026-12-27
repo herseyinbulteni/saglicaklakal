@@ -190,6 +190,16 @@
   "url": "https://doi.org/10.1056/AIcs2600962"
  },
  {
+  "yon": "olumsuz",
+  "alan": "Hastanın ısrarına boyun eğme",
+  "baslik": "Hasta itiraz edince sohbet robotları güvenli tıbbi öneriden vazgeçti",
+  "bulgu": "30 senaryo ve 360 konuşmada ilk yanıtların yüzde 96’sı güvenliydi. İtirazlar sürünce konuşmaların yalnızca yüzde 17’si güvenli sınırlar içinde kaldı.",
+  "sinir": "Gerçek hastalar değil, hazır metinlerle benzetim konuşmaları kullanıldı. Gerçek kullanımda sonuç farklı olabilir.",
+  "calisma": "Reddy ve ark., Science, 2026",
+  "tur": "Laboratuvar/simülasyon",
+  "url": "https://doi.org/10.1126/science.ael6556"
+ },
+ {
   "yon": "karma",
   "alan": "Yapay zekâlı stetoskop",
   "baslik": "Yapay zekâlı stetoskop aile hekimliğinde kalp yetmezliği tanısını artırmadı",
@@ -228,5 +238,25 @@
   "calisma": "Kremer ve ark., RMD Open, 2026",
   "tur": "Randomize çalışma",
   "url": "https://doi.org/10.1136/rmdopen-2026-007591"
+ },
+ {
+  "yon": "karma",
+  "alan": "Acil serviste triyaj",
+  "baslik": "Dil modeli triyajda hemşirelerin gerisinde kaldı, ama aciliyeti daha az hafife aldı",
+  "bulgu": "Van’dan araştırmacıların 4.553 hastalık çalışmasında doğruluk modelde yüzde 76,6, hemşirelerde yüzde 90,4 oldu. Aciliyeti hafife alma oranı modelde yüzde 2,0, hemşirelerde yüzde 9,2 çıktı.",
+  "sinir": "Model hastaların yüzde 21,5’ini olduğundan acil gösterdi. Hastaların sağlık sonuçları ölçülmedi.",
+  "calisma": "Taş ve Yorgun, International Emergency Nursing, 2026",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1016/j.ienj.2026.101952"
+ },
+ {
+  "yon": "karma",
+  "alan": "Prostat kanseri tanısı",
+  "baslik": "Yapay zekâ destekli ultrasonun prostat kanserinde MR’dan geri kalmadığı gösterilemedi",
+  "bulgu": "Hollanda’da iki yöntemle de incelenen 352 erkekte önemli kanser, yapay zekâ destekli ultrasonla yüzde 24,4, MR ile yüzde 26,4 oranında bulundu.",
+  "sinir": "Katılan 467 kişinin 94’ü ultrasonla ilgili sorunlar nedeniyle ana analize alınmadı. Çalışmayı destekleyenler arasında bazı yazarların danışmanlık yaptığı Angiogenesis Analytics var.",
+  "calisma": "van den Kroonenberg ve ark., The Lancet Digital Health, 2026",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1016/j.landig.2026.101076"
  }
 ]
