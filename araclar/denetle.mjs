@@ -106,6 +106,14 @@ for (const [yol, { metin }] of sayfalar) for (const [a] of metin.replace(/<noscr
   if (!p) hata(yol, `pencerede açılmayan dış bağlantı: ${a.slice(0, 140)}. lib/baglantilar.js bu bağlantıyı bulamıyor`);
   else if (!sayfalar.has(p)) hata(yol, `bağlantı sayfası üretilmedi: ${p}`);
 }
+// İçerik sayfalarında kendi adresini paylaşan düğmeler olmalı: haberde başta ve sonda, liste ve bağlantı sayfalarında bir kez
+for (const [yol, { metin }] of sayfalar) {
+  const beklenen = /^\/haber\//.test(yol) ? 2 : /^\/(baglanti|konu)\//.test(yol) || /^\/(haberler|bilim|yapay-zeka-ve-saglik|uzmanlar|kaynaklar|kurumlar|girisimcilik|takvim|rehberler|sozluk)\/$/.test(yol) ? 1 : 0;
+  const adresler = [...metin.matchAll(/data-paylas="([^"]+)"/g)].map((m) => m[1]);
+  if (adresler.length !== beklenen) hata(yol, `${beklenen} paylaşım düğmesi grubu olmalı, ${adresler.length} var`);
+  if (adresler.some((a) => a !== site.url + yol)) hata(yol, "paylaşım düğmesi başka bir adresi paylaşıyor");
+  if (beklenen) for (const ag of ["wa.me/?text=", "x.com/intent/post?", "facebook.com/sharer/", "linkedin.com/sharing/", "t.me/share/"]) if (!metin.includes(ag)) hata(yol, `paylaşım bağlantısı eksik: ${ag}`);
+}
 // Analytics yalnızca onay.js üzerinden yüklenebilir, yoksa ölçümü kapatanlarda da çalışır
 for (const [yol, { metin }] of sayfalar) if (/googletagmanager|google-analytics/.test(metin)) hata(yol, "Analytics onay.js dışında yükleniyor, ölçümü kapatanlarda da çalışır");
 JSON.parse(fs.readFileSync(path.join(SITE, "arama.json"), "utf8"));

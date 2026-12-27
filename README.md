@@ -66,6 +66,10 @@ Pencerede ne görüneceği `gosterim` işlevinde belirlenir:
 - **Bilimsel makaleler (doi.org, PubMed) ve Bluesky:** `src/assets/okuyucu.js` gösterir. Açık erişimli makalelerin tam metni `src/makale/` içindeki kopyadan, diğerlerinin özeti Europe PMC'den, gönderiler Bluesky'dan gelir. Kayıtlar ve metinler `npm run cerceve` ile alınır. Siteye reklam gibi ticari bir unsur eklenirse CC BY-NC lisanslı metinler kaldırılmalıdır.
 - **Gösterime izin vermeyen siteler (X, LinkedIn, resmî sitelerin çoğu):** o kaynağa dayanan yazımız ya da aynı konudaki haberler ve sayfayı ayrı pencerede açan düğme.
 
+## Paylaşım düğmeleri
+
+Haber ve rehberlerde yazının başında ve sonunda, liste sayfalarında başlığın altında, bağlantı pencerelerinde “Paylaş” menüsünde çıkar. Hepsi `lib/paylas.js` içindeki listeden üretilir. Yalnızca bağlantıdır, sosyal ağlardan betik yüklenmez. Yeni bir içerik sayfası eklerken başlığın altına `{% paylas title, page.url %}` yazın ve sayfanın adresini `araclar/denetle.mjs` içindeki paylaşım kuralına ekleyin.
+
 ## Diğer bölümler
 
 Listeler `src/_data/` klasöründe durur. Yeni kayıt eklemek için dosyadaki bir kaydı kopyalayıp değiştirin.

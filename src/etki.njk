@@ -5,7 +5,7 @@ seo: "Yapay zekâ sağlığı nasıl etkiliyor? Araştırmalar"
 ozet: Olumlu ve olumsuz yönleriyle araştırmaların gösterdikleri. Her bulgunun yanında sınırı ve makalesi var.
 permalink: /yapay-zeka-ve-saglik/
 ---
-<header class="sayfa-bas"><h1>{{ title }}</h1><p>{{ ozet }}</p><ul class="sayfa-ici"><li><a href="#olumlu">Olumlu bulgular</a></li><li><a href="#olumsuz">Olumsuz bulgular</a></li><li><a href="#karma">Karışık sonuçlar</a></li><li><a href="#okuma">Nasıl okumalı?</a></li></ul></header>
+<header class="sayfa-bas"><h1>{{ title }}</h1><p>{{ ozet }}</p><ul class="sayfa-ici"><li><a href="#olumlu">Olumlu bulgular</a></li><li><a href="#olumsuz">Olumsuz bulgular</a></li><li><a href="#karma">Karışık sonuçlar</a></li><li><a href="#okuma">Nasıl okumalı?</a></li></ul>{% paylas title, page.url %}</header>
 <div class="sayfa-govde">
 {% for y in [["olumlu", "Olumlu bulgular"], ["olumsuz", "Olumsuz bulgular"], ["karma", "Karışık sonuçlar"]] %}
 <section class="etki {{ y[0] }}" id="{{ y[0] }}"><h2>{{ y[1] }}</h2><ul>

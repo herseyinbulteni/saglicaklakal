@@ -15,7 +15,7 @@ eleventyComputed:
 <article class="bag">
   <header class="bag-ust">
     <div><h1>{{ b.ad }}</h1><p>{{ b.alan }}</p></div>
-    <div class="bag-dugme"><button type="button" data-paylas="{{ b.sayfa }}">Bağlantıyı paylaş</button>{% if b.cerceve or b.okuyucu %}<a href="{{ b.url }}" target="_blank" rel="noopener" data-disari>Sitesinde aç</a>{% endif %}</div>
+    <div class="bag-dugme"><details class="paylas-ac"><summary>Paylaş</summary>{% paylas b.ad, b.sayfa, "acilir" %}</details>{% if b.cerceve or b.okuyucu %}<a href="{{ b.url }}" target="_blank" rel="noopener" data-disari>Sitesinde aç</a>{% endif %}</div>
   </header>
   {% if b.cerceve %}<div class="bag-cerceve"><iframe src="{{ b.cerceve }}" title="{{ b.ad }}" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-presentation" credentialless referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; encrypted-media; picture-in-picture"></iframe></div>
   <p class="bag-not">İçerik {{ b.alan }} sitesine aittir. Görünmüyorsa “Sitesinde aç” düğmesini kullanın.</p>

@@ -130,6 +130,19 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .rehber-mini a{font-weight:650;font-size:1.125rem;line-height:1.3;text-decoration:none}.rehber-mini a:hover{text-decoration:underline}
 .rehber-mini p{font-size:.9688rem;margin-top:.2rem}
 
+/* Paylaşım */
+.paylas{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .85rem;margin-top:1.2rem;font:600 1rem/1.2 var(--ui)}
+.paylas ul{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:0}
+.paylas :is(a,button){display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-width:2.75rem;height:2.75rem;padding:0 .75rem;font:inherit;color:var(--murekkep);background:#fff;border:1px solid var(--cizgi);border-radius:4px;text-decoration:none;white-space:nowrap;cursor:pointer}
+.paylas :is(a,button):hover{border-color:var(--murekkep)}
+.paylas svg{flex:none;color:var(--r,var(--murekkep))}
+.paylas.kisa :is(a,button){padding:0}.paylas.kisa button.tamam{padding:0 .75rem}
+.paylas.kisa :is(a,button):not(.tamam) span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.paylas.uzun{display:block;margin-top:1.75rem;padding-top:1.1rem;border-top:1px solid var(--cizgi)}.paylas.uzun p{font-size:1.0625rem;font-weight:700;margin-bottom:.7rem}
+.paylas-ac{position:relative}.paylas-ac summary{list-style:none}.paylas-ac summary::-webkit-details-marker{display:none}
+.paylas.acilir{position:absolute;right:0;top:calc(100% + .35rem);z-index:5;margin:0;padding:.35rem;background:#fff;border:1px solid #8a7f8e;border-radius:6px;box-shadow:0 .5rem 1.5rem rgb(29 20 32/.18)}
+.paylas.acilir ul{flex-direction:column;flex-wrap:nowrap;gap:0}.paylas.acilir :is(a,button){width:100%;justify-content:flex-start;border-color:transparent}.paylas.acilir :is(a,button):hover{background:var(--zemin2)}
+
 /* Sayfalar */
 .sayfa-bas{padding:2.25rem var(--kenar) 0}
 .sayfa-bas h1{font-size:clamp(2rem,3.6vw,3.125rem);line-height:1.12;letter-spacing:-.022em}
@@ -249,7 +262,7 @@ form.iletisim{display:none;margin-top:1.75rem;background:var(--zemin2);border-ra
 .bag-ust{display:flex;align-items:center;justify-content:space-between;gap:.75rem 1.5rem;padding:.9rem 1.25rem;border-bottom:1px solid var(--cizgi)}
 .bag-ust h1{font:700 1.125rem/1.3 var(--ui);letter-spacing:0;overflow-wrap:anywhere}.bag-ust p{font:500 .9375rem/1.35 var(--ui);color:var(--ikincil);margin-top:.1rem}
 .bag-dugme{display:flex;flex:none;gap:.5rem}
-.bag-dugme :is(a,button){display:inline-flex;align-items:center;justify-content:center;height:2.75rem;padding:0 .95rem;font:600 1rem var(--ui);color:inherit;background:#fff;border:1px solid #8a7f8e;border-radius:4px;text-decoration:none;white-space:nowrap;cursor:pointer}
+.bag-dugme>:is(a,button),.paylas-ac summary{display:inline-flex;align-items:center;justify-content:center;height:2.75rem;padding:0 .95rem;font:600 1rem var(--ui);color:inherit;background:#fff;border:1px solid #8a7f8e;border-radius:4px;text-decoration:none;white-space:nowrap;cursor:pointer}
 .bag-dugme .pencere-kapat,.bag-git{color:#fff;background:var(--murekkep);border-color:var(--murekkep)}
 .bag-cerceve{position:relative;flex:1;min-height:0;background:var(--zemin2)}
 .bag-cerceve::before{content:"Yükleniyor";position:absolute;inset:2rem 0 auto;text-align:center;font:500 1rem var(--ui);color:var(--ikincil)}
@@ -278,7 +291,7 @@ html:not(.js) .js-var{display:none}
 .pencere::backdrop{background:rgb(29 20 32/.6)}
 html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
 @media (max-width:48rem){
-  .bag-ust{flex-direction:column;align-items:stretch;padding:.8rem 1rem}.bag-dugme :is(a,button){flex:1 1 auto;padding:0 .6rem;font-size:.9375rem}
+  .bag-ust{flex-direction:column;align-items:stretch;padding:.8rem 1rem}.bag-dugme>*{flex:1 1 auto}.paylas-ac summary{width:100%}.paylas.acilir{right:auto;left:0}.paylas:not(.acilir) p{width:100%}.paylas.kisa ul{flex-wrap:nowrap;width:100%}.paylas.kisa li{flex:0 1 2.75rem}.paylas.kisa li:has(.tamam){flex-basis:auto}.paylas.kisa :is(a,button){min-width:0;width:100%}.bag-dugme>:is(a,button),.paylas-ac summary{padding:0 .6rem;font-size:.9375rem}
   .pencere{width:100vw;height:100dvh;border-radius:0}.bag-kartlar{grid-template-columns:1fr}
 }
 

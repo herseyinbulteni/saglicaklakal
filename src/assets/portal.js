@@ -231,6 +231,7 @@ const ilkYol = location.pathname, dokunmatik = matchMedia("(hover: none)").match
 let pencere = null, acikMi = false, acan = null, sira = 0, eskiBaslik = "", eskiAdres = "", yuklenme = 0;
 const yap = (etiket, ozellik, ...ic) => { const e = Object.assign(document.createElement(etiket), ozellik); e.append(...ic); return e; };
 const icerigiHazirla = (kok) => {
+  if (dokunmatik && navigator.share) for (const d of kok.querySelectorAll("[data-cihaz]")) d.parentElement.hidden = false;
   kok.querySelector("iframe")?.addEventListener("load", (e) => { yuklenme++; e.target.classList.add("yuklendi"); });
   // Makale ve Bluesky içeriğini ayrı bir betik getirir
   const kutu = kok.querySelector("[data-okuyucu]");
@@ -314,11 +315,19 @@ addEventListener("popstate", (e) => {
   // Bağlantı sayfası yenilendikten sonra geri gidilirse asıl sayfanın yeniden yüklenmesi gerekir
   if (location.pathname !== ilkYol) location.reload();
 });
+// Paylaşım düğmeleri: bağlantıyı kopyalar, telefonda cihazın kendi paylaşım menüsünü açar
 document.addEventListener("click", async (e) => {
-  const d = e.target.closest?.("[data-paylas]");
+  for (const m of document.querySelectorAll(".paylas-ac[open]")) if (!m.contains(e.target)) m.open = false;
+  const d = e.target.closest?.("[data-kopyala],[data-cihaz]");
   if (!d) return;
-  const url = location.origin + d.dataset.paylas, yazisi = "Bağlantıyı paylaş";
-  if (dokunmatik && navigator.share) { try { await navigator.share({ title: document.title, url }); } catch { /* okur vazgeçti */ } return; }
-  try { await navigator.clipboard.writeText(url); d.textContent = "Kopyalandı"; } catch { prompt("Bağlantıyı kopyalayın", url); }
-  setTimeout(() => { d.textContent = yazisi; }, 2500);
+  const { paylas: url, baslik } = d.closest(".paylas").dataset;
+  if ("cihaz" in d.dataset) { try { await navigator.share({ title: baslik, text: baslik, url }); } catch { /* okur vazgeçti */ } return; }
+  try { await navigator.clipboard.writeText(url); } catch { prompt("Bağlantıyı kopyalayın", url); return; }
+  const yazi = d.querySelector("span"), simge = d.querySelector("use"), eski = simge.getAttribute("href");
+  if (d.classList.contains("tamam")) return;
+  d.classList.add("tamam");
+  yazi.setAttribute("role", "status");
+  yazi.textContent = "Kopyalandı";
+  simge.setAttribute("href", eski.replace("#baglanti", "#tamam"));
+  setTimeout(() => { d.classList.remove("tamam"); yazi.removeAttribute("role"); yazi.textContent = "Bağlantıyı kopyala"; simge.setAttribute("href", eski); }, 2500);
 });

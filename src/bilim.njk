@@ -6,7 +6,7 @@ ozet: "Hakemli dergilerde yayımlanan çalışmalar: ne bulundu, kaç kişiyle y
 permalink: /bilim/
 ---
 {% from "parca.njk" import satir, suzgec %}
-<header class="sayfa-bas"><h1>Bilimsel gelişmeler</h1><p>Hakemli dergilerde yayımlanan çalışmalar: ne bulundu, kaç kişiyle yapıldı, neyi göstermiyor?</p></header>
+<header class="sayfa-bas"><h1>Bilimsel gelişmeler</h1><p>Hakemli dergilerde yayımlanan çalışmalar: ne bulundu, kaç kişiyle yapıldı, neyi göstermiyor?</p>{% paylas title, page.url %}</header>
 <div class="sayfa-govde">
 {{ suzgec(kategoriler, "Başlıkta ve özette ara") }}
 <h2 class="gizli">Tüm yazılar</h2>

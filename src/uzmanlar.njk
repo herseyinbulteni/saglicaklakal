@@ -6,7 +6,7 @@ ozet: Sağlık teknolojilerine yön veren resmî yetkililer, bu alanda çalışa
 permalink: /uzmanlar/
 ---
 {% from "parca.njk" import kisi, suzgec %}
-<header class="sayfa-bas"><h1>Kimi takip etmeli?</h1><p>{{ ozet }}</p></header>
+<header class="sayfa-bas"><h1>Kimi takip etmeli?</h1><p>{{ ozet }}</p>{% paylas title, page.url %}</header>
 <div class="sayfa-govde">
 {{ suzgec(kategoriler, "İsim, kurum ya da çalışma alanı ara", true) }}
 <section data-grup id="yetkililer"><h2>Resmî kurum yetkilileri</h2><ul class="kisiler">{% for u in uzmanlar | resmi(true) %}{{ kisi(u, kategoriler) }}{% endfor %}</ul></section>
