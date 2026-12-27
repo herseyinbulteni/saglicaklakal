@@ -4,6 +4,14 @@ ozet: Sağlık Bakanı Memişoğlu, robotik cerrahi cihazının yazılımıyla b
 date: 2026-12-24T07:19:00+03:00
 kategori: robotik
 cizim: konsol
+foto:
+  aciklama: "Ameliyathanede duran dört kollu beyaz ameliyat robotu"
+  yazi: "Yurt dışında üretilen bir da Vinci Xi robotu, yerli cihaz henüz yok"
+  temsili: true
+  yazar: "Marcy Sanchez, ABD Kara Kuvvetleri"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-506.jpg"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "Bursa Hakimiyet, 1 Kasım 2026", url: "https://www.bursahakimiyet.com.tr/gundem/bakan-memisoglu-robotik-cerrahi-cihazi-turkiye-de-uretilecek-1742168" }
   - { ad: "İşçi Haber / AA, 31 Ekim 2026", url: "https://www.iscihaber.net/saglik/saglik-bakani-memisoglundan-robotik-cerrahi-aciklamasi/276990" }

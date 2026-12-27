@@ -5,6 +5,15 @@ date: 2026-12-24T06:26:00+03:00
 cizim: tablo
 kategori: yapay-zeka
 bilim: true
+foto:
+  aciklama: "Yeşil bekleme koltuklarının bulunduğu boş hastane koridoru"
+  yazi: "Boş bir hastane koridoru, çalışmanın yapıldığı hastane değil"
+  temsili: true
+  yazar: "Tasha Kostyuk"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/empty-hospital-corridor-with-benches-and-doors-Pk-KuizxQv8"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Taş ve Yorgun, International Emergency Nursing, 12 Aralık 2026", url: "https://doi.org/10.1016/j.ienj.2026.101952" }
 ---

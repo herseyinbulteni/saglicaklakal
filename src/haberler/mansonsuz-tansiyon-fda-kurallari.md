@@ -4,6 +4,15 @@ ozet: FDA’nın ocak ayında yenilediği rehberde belirleyici olan, sensörden 
 date: 2026-12-24T08:30:00+03:00
 kategori: giyilebilir
 cizim: bilek
+foto:
+  aciklama: "Bilekteki yuvarlak akıllı saatin ekranında 82 nabız değeri"
+  yazi: "Nabız gösteren bir akıllı saat"
+  temsili: true
+  yazar: "Jens Mahnke"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/person-wearing-a-heart-rate-monitor-smartwatch-4679246/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "National Law Review, 9 Nisan 2026", url: "https://natlawreview.com/article/fdas-2026-general-wellness-policy-and-what-it-means-manufacturers-wearable-devices" }
   - { ad: "K-EnterTech Hub, 21 Aralık 2026", url: "https://www.kentertechhub.com/fda-wellness-wearables-bp-en/" }

@@ -4,6 +4,14 @@ ozet: Johnson & Johnson’ın dört kollu Ottava’sı, Houston’daki Memorial 
 date: 2026-12-24T11:00:00+03:00
 kategori: robotik
 cizim: ottava
+foto:
+  aciklama: "Steril örtülerle kaplı dört kollu ameliyat robotu ve yanında maskeli bir sağlık çalışanı"
+  yazi: "Ameliyathanede başka bir ameliyat robotu, haberdeki Ottava değil"
+  temsili: true
+  yazar: "William Beach, ABD Kara Kuvvetleri"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Surgery_access_expands_at_LRMC_(7009207).jpg"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "MedTech Dive, 20 Kasım 2026", url: "https://www.medtechdive.com/news/jj-to-install-first-ottava-robot-in-us-hospital/875343/" }
   - { ad: "MedTech Dive, yılın ikinci yarısında cerrahi robotlar, 7 Aralık 2026", url: "https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/" }

@@ -5,6 +5,15 @@ date: 2026-12-23T15:30:00+03:00
 kategori: dijital-saglik
 cizim: kilit
 tur: Rehber
+foto:
+  aciklama: "Bilgisayar klavyesinin üzerinde duran şifreli asma kilit ve anahtarlar"
+  yazi: "Klavye üzerinde asma kilit"
+  temsili: true
+  yazar: "Sasun Bughdaryan"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/padlock-and-keys-resting-on-a-computer-keyboard-cX8kNl8X0Ys"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "6698 sayılı Kişisel Verilerin Korunması Kanunu, Mevzuat Bilgi Sistemi", url: "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" }
   - { ad: "Kişisel Verileri Koruma Kurumu", url: "https://www.kvkk.gov.tr/" }

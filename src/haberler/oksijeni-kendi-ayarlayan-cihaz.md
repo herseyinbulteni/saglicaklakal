@@ -5,6 +5,15 @@ date: 2026-12-24T06:51:00+03:00
 cizim: oksijen
 kategori: yapay-zeka
 bilim: true
+foto:
+  aciklama: "Parmağa takılmış oksijen ölçer ve onu tutan el"
+  yazi: "Parmaktan kandaki oksijeni ölçen cihaz, haberdeki sistem değil"
+  temsili: true
+  yazar: "Gustavo Fring"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/pulse-oximeter-on-a-person-s-finger-6285400/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Douin ve ark., JAMA Internal Medicine, 1 Ekim 2026", url: "https://doi.org/10.1001/jamainternmed.2026.4023" }
 ---

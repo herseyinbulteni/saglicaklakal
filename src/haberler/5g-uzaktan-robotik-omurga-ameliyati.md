@@ -5,6 +5,14 @@ date: 2026-12-24T06:19:00+03:00
 cizim: versius
 kategori: robotik
 bilim: true
+foto:
+  aciklama: "Ameliyat robotunun kumanda ekranına eğilmiş, iki eliyle kolları yöneten maskeli cerrah"
+  yazi: "Cerrahın robotu yönettiği kumanda konsolu, haberdeki çalışmaya ait değil"
+  temsili: true
+  yazar: "ABD Deniz Kuvvetleri"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:Surgeon_performing_robot-assisted_surgery.jpg"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "Zhang ve ark., Spine, 9 Kasım 2026", url: "https://doi.org/10.1097/BRS.0000000000005927" }
 ---

@@ -5,6 +5,15 @@ date: 2026-12-24T12:00:00+03:00
 guncelleme: 2026-12-27T23:38:00+03:00
 kategori: dijital-saglik
 cizim: mesaj
+foto:
+  aciklama: "Akıllı telefonun ekranına dokunan eller"
+  yazi: "Akıllı telefon kullanan biri"
+  temsili: true
+  yazar: "Kampus Production"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/close-up-photo-of-person-using-smartphone-6667702/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "App Store, e-Nabız 4.2.1 sürüm notları, 21 Aralık 2026", url: "https://apps.apple.com/tr/app/e-nab%C4%B1z/id980446169" }
   - { ad: "Teknoblog, 27 Aralık 2026", url: "https://www.teknoblog.com/e-nabiz-ritmik-bilgi-bankasi-yarisma/" }

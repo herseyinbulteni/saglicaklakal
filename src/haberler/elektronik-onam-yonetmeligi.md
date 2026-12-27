@@ -4,6 +4,15 @@ ozet: Sağlık Bakanlığı’nın yönetmeliği, tıbbi müdahale öncesi onay�
 date: 2026-12-24T07:02:00+03:00
 kategori: dijital-saglik
 cizim: telefon
+foto:
+  aciklama: "Kâğıt belgeyi kalemle imzalamaya hazırlanan eller"
+  yazi: "Kâğıt üzerinde imza. Yönetmelik, onayın elektronik yolla da alınmasını düzenliyor"
+  temsili: true
+  yazar: "Kindel Media"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/a-person-signing-a-document-7054502/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Resmî Gazete, 27 Ekim 2026, sayı 33413", url: "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-4.htm" }
 ---

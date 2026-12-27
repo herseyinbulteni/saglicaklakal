@@ -5,6 +5,14 @@ date: 2026-12-23T16:00:00+03:00
 kategori: robotik
 cizim: konsol
 tur: Rehber
+foto:
+  aciklama: "Ameliyat robotunun kollarına steril örtü geçiren yeşil formalı sağlık çalışanları"
+  yazi: "Bir da Vinci Xi robotu ameliyata hazırlanıyor"
+  temsili: true
+  yazar: "Marcy Sanchez, ABD Kara Kuvvetleri"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-511.jpg"
+  lisans: "Kamu malı"
 ---
 “Robotik ameliyat” ifadesi, makinenin kendi başına çalıştığını düşündürebilir. Yaygın sistemlerde durum farklıdır: Cerrah bir konsolda oturur ya da hastanın yanında durur, robot kolları onun hareketlerini uygular.
 

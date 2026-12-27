@@ -4,6 +4,14 @@ ozet: Ortopedi robotlarıyla bilinen şirket, İngiliz CMR Surgical ile yumuşak
 date: 2026-12-24T10:00:00+03:00
 kategori: robotik
 cizim: versius
+foto:
+  aciklama: "Robotik cerrahi sistemin iki ince aletinin arasında tuttuğu küçük yuvarlak parça"
+  yazi: "Bir da Vinci Xi robotunun ince aletleri, haberdeki Versius değil"
+  temsili: true
+  yazar: "Marcy Sanchez, ABD Kara Kuvvetleri"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-526.jpg"
+  lisans: "Kamu malı"
 kaynaklar:
   - { ad: "MedTech Dive, 12 Ekim 2026", url: "https://www.medtechdive.com/news/stryker-enters-soft-tissue-robotics-with-400m-investment-in-cmr-surgical/832751/" }
 ---

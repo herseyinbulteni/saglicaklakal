@@ -5,6 +5,15 @@ date: 2026-12-23T18:00:00+03:00
 kategori: giyilebilir
 cizim: saat
 tur: Rehber
+foto:
+  aciklama: "Koyu renk masada yan yana duran iki akıllı yüzük ve saydam bir şarj kutusu"
+  yazi: "Akıllı yüzükler ve şarj kutusu"
+  temsili: true
+  yazar: "Amanz"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/an-oura-ring-and-charging-case-are-shown-DcaG5-A2h90"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 ---
 Mağazadaki kutuların üstünde uzun sensör listeleri yazar. Oysa iki cihaz aynı sensörü taşıyıp çok farklı sonuç verebilir. Aradaki farkı yazılım, takma biçimi ve üreticinin neyi kanıtladığı belirler.
 

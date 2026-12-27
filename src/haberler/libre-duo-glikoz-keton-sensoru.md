@@ -4,6 +4,15 @@ ozet: FDA, Abbott’un Libre Duo cihazına izin verdi. Cihaz, iki ölçümü bir
 date: 2026-12-24T11:30:00+03:00
 kategori: giyilebilir
 cizim: libre
+foto:
+  aciklama: "Üst koldaki yuvarlak beyaz sensöre okuyucu cihaz yaklaştıran el"
+  yazi: "Abbott’un 2018’de fotoğraflanan FreeStyle Libre sensörü, haberdeki Libre Duo değil"
+  temsili: true
+  yazar: "Thirunavukkarasye-Raveendran"
+  kaynak: "Wikimedia Commons"
+  url: "https://commons.wikimedia.org/wiki/File:FreeStyle_libre_am_Oberarm_und_Ausleseger%C3%A4t-4.JPG"
+  lisans: "CC BY 4.0"
+  lisansUrl: "https://creativecommons.org/licenses/by/4.0/"
 kaynaklar:
   - { ad: "FDA basın duyurusu, 25 Ağustos 2026", url: "https://www.fda.gov/news-events/press-announcements/fda-authorizes-first-wearable-device-continuously-monitors-both-ketone-levels-and-blood-sugar" }
 ---

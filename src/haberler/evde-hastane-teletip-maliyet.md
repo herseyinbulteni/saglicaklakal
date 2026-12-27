@@ -5,6 +5,15 @@ date: 2026-12-24T06:44:00+03:00
 cizim: ev
 kategori: telesaglik
 bilim: true
+foto:
+  aciklama: "İlaç şişelerinin arasında duran tablette görüntülü görüşme yapan önlüklü hekim"
+  yazi: "Evde tablet üzerinden hekim görüşmesi"
+  temsili: true
+  yazar: "Tima Miroshnichenko"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/a-doctor-on-the-video-call-8376207/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Poulsen ve ark., Journal of Telemedicine and Telecare, 19 Aralık 2026", url: "https://doi.org/10.1177/1357633X261515742" }
 ---

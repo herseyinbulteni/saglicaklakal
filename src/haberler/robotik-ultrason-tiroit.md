@@ -5,6 +5,15 @@ date: 2026-12-24T22:36:00+03:00
 kategori: robotik
 cizim: versius
 bilim: true
+foto:
+  aciklama: "Muayene odasında ekranı kapalı, tekerlekli ultrason cihazı"
+  yazi: "Alışılmış bir ultrason cihazı, haberdeki robotik sistem değil"
+  temsili: true
+  yazar: "Pavel Danilyuk"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/ultrasound-machine-7108402/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "Li ve ark., Nature Biomedical Engineering, PubMed özeti, 22 Aralık 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43228893/" }
 ---

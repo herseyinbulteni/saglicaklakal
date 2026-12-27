@@ -5,6 +5,15 @@ date: 2026-12-23T16:30:00+03:00
 kategori: telesaglik
 cizim: goruntulu
 tur: Rehber
+foto:
+  aciklama: "Dizüstü bilgisayardan görüntülü görüşme yapan beyaz önlüklü hekim"
+  yazi: "Hekimin görüntülü görüşmesi"
+  temsili: true
+  yazar: "Vitaly Gariev"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/doctor-consulting-patient-via-online-video-call-39192424/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 ---
 Uzaktan muayene, kontrol görüşmeleri, sonuç değerlendirme ve bazı takipler için zaman kazandırır. Hekimin elle muayene etmesi gereken durumlarda ise yerini tutmaz.
 

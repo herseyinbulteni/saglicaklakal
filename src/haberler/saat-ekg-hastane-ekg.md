@@ -5,6 +5,15 @@ date: 2026-12-23T14:30:00+03:00
 kategori: giyilebilir
 cizim: ekg
 tur: Rehber
+foto:
+  aciklama: "Yatan bir kişinin göğsüne yerleştirilmiş vantuzlu EKG elektrotları ve kabloları"
+  yazi: "Hastane EKG’sinde göğse yerleştirilen elektrotlar"
+  temsili: false
+  yazar: "Pavel Danilyuk"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/close-up-shot-of-a-medical-equipment-7108362/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 ---
 Bazı akıllı saatlerde parmağınızı 30 saniye kadar düğmeye koyduğunuzda EKG kaydı alınır. Bu gerçek bir elektriksel kayıttır, ama hastanedeki EKG’den daha az şey gösterir.
 

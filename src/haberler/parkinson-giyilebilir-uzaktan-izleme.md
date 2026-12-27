@@ -5,6 +5,15 @@ date: 2026-12-24T06:13:00+03:00
 cizim: saat
 kategori: giyilebilir
 bilim: true
+foto:
+  aciklama: "Yaşlı birinin ellerini tutan genç el, siyah beyaz"
+  yazi: "Yaşlı birinin elini tutan bir yakını"
+  temsili: true
+  yazar: "Thomas Griggs"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/two-hands-holding-each-other-with-care-mwGrAl1X514"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Oyama ve ark., Parkinsonism & Related Disorders, 23 Ekim 2026", url: "https://doi.org/10.1016/j.parkreldis.2026.109028" }
 ---

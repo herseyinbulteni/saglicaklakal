@@ -5,6 +5,15 @@ date: 2026-12-24T07:16:00+03:00
 kategori: robotik
 cizim: iskelet
 bilim: true
+foto:
+  aciklama: "Ameliyat masası, lambalar ve ekranların bulunduğu boş ameliyathane"
+  yazi: "Boş bir ameliyathane"
+  temsili: true
+  yazar: "Marcel Scholte"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/operating-room-with-surgical-table-LPurJnihmQI"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 kaynaklar:
   - { ad: "Alshahrani ve ark., Orthopedic Reviews, PubMed özeti, 6 Kasım 2026", url: "https://pubmed.ncbi.nlm.nih.gov/43001212/" }
   - { ad: "Warwick Üniversitesi, RACER-Knee duyurusu, EurekAlert, 21 Ağustos 2026", url: "https://www.eurekalert.org/news-releases/1140991" }

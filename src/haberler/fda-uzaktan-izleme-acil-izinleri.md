@@ -5,6 +5,15 @@ date: 2026-12-24T09:00:00+03:00
 guncelleme: 2026-12-27T23:38:00+03:00
 kategori: telesaglik
 cizim: sinyal
+foto:
+  aciklama: "Birinin parmağına oksijen ölçer takan eller"
+  yazi: "Parmaktan oksijen ve nabız ölçen bir cihaz"
+  temsili: true
+  yazar: "Yaroslav Shuraev"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/hand-with-finger-pulse-oximeter-8088855/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 kaynaklar:
   - { ad: "FDA, uzaktan ve giyilebilir hasta izleme cihazları sayfası, 11 Ağustos 2026", url: "https://www.fda.gov/medical-devices/covid-19-emergency-use-authorizations-medical-devices/remote-or-wearable-patient-monitoring-devices-euas" }
 ---

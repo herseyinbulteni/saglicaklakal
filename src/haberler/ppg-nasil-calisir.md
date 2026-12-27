@@ -5,6 +5,15 @@ date: 2026-12-24T08:00:00+03:00
 kategori: giyilebilir
 cizim: yuzuk
 tur: Rehber
+foto:
+  aciklama: "Avuç içinde ters çevrilmiş akıllı saat, arkasındaki sensörün yeşil ışığı yanıyor"
+  yazi: "Akıllı saatin arkasındaki yeşil ışıklı nabız sensörü"
+  temsili: false
+  yazar: "Amanz"
+  kaynak: "Unsplash"
+  url: "https://unsplash.com/photos/hand-holding-smartwatch-with-glowing-green-sensor-skTmf9sKxMY"
+  lisans: "Unsplash lisansı"
+  lisansUrl: "https://unsplash.com/license"
 ---
 Akıllı saatinizi gece çıkardığınızda arkasında yanıp sönen ışığı görmüşsünüzdür. Bu ışık fotopletismografi, kısa adıyla PPG denen bir yöntemin parçası.
 

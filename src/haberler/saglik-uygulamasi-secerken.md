@@ -5,6 +5,15 @@ date: 2026-12-23T17:30:00+03:00
 kategori: dijital-saglik
 cizim: telefon
 tur: Rehber
+foto:
+  aciklama: "Telefonda sağlık kategorilerini listeleyen ekran, arkada yeşil zeminde İngilizce “sağlık” yazısı"
+  yazi: "Telefonda bir sağlık uygulaması"
+  temsili: true
+  yazar: "Polina Zimmerman"
+  kaynak: "Pexels"
+  url: "https://www.pexels.com/photo/smartphone-screen-displaying-health-settings-4108167/"
+  lisans: "Pexels lisansı"
+  lisansUrl: "https://www.pexels.com/license/"
 ---
 Uygulama mağazalarında sağlıkla ilgili çok sayıda uygulama var. Bir uygulamanın orada bulunması, içeriğinin tıbbi olarak denetlendiği anlamına gelmez.
 
