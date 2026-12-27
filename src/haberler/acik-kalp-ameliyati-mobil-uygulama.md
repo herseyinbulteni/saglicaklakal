@@ -25,8 +25,8 @@ Açık kalp ameliyatı geçirenlere telefondan verilen eğitim, iyileşmeyi dest
 
 Ameliyattan sonraki ilk gün iki grubun iyileşme düzeyi benzerdi. Birinci haftadan üçüncü aya kadar yapılan ölçümlerde ise uygulama kullananların iyileşmesi daha iyi, psikolojik iyi oluş puanları daha yüksekti. Farklar istatistiksel olarak anlamlıydı.
 
-## Neyi bilmiyoruz?
+## Çalışmanın sınırları
 
-Özette farkın kaç puan olduğu yazmıyor. Bu yüzden iyileşmenin günlük yaşamda ne kadar hissedildiğini söyleyemiyoruz. Hastaneye yeniden yatış ya da ölüm gibi sonuçlar da özette yer almıyor.
+Katılımcı sayısı az, izlem üç ayla sınırlı. Farkın istatistiksel olarak anlamlı çıkması, iyileşmenin günlük yaşamda ne kadar hissedildiğini tek başına göstermez. Hastaneye yeniden yatış ve ölüm gibi sonuçlar için daha büyük çalışmalar gerekiyor.
 
-Katılımcı sayısı az, izlem üç ayla sınırlı. Uygulamanın adı, herkesin kullanımına açık olup olmadığı ve çalışmanın hangi hastanede yapıldığı da özette belirtilmemiş. Tam metin ücretli olduğu için haberi özete dayanarak yazdık.
+Haber, makalenin özetine dayanıyor.

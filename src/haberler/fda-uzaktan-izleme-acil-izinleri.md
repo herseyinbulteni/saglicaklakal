@@ -19,7 +19,7 @@ kaynaklar:
 ---
 Pandeminin ilk aylarında hastayı uzaktan izleyen cihazlar, ABD’de olağan izin süreci beklenmeden kullanıma girmişti. Bu dönem için belirlenen son gün 26 Aralık 2026’ydı.
 
-**27 Aralık 2026 güncellemesi:** Tarih geçtiği için metni yeniledik. FDA’nın sayfası 11 Ağustos’tan beri değişmedi ve tarihi ertelediğine dair bir not içermiyor.
+FDA’nın sayfası 11 Ağustos’tan beri değişmedi ve tarihin ertelendiğine dair bir not içermiyor.
 
 ABD Sağlık Bakanlığı 29 Haziran’da, tıbbi cihazlar için acil kullanımı haklı kılan koşulların artık bulunmadığına karar verdi. FDA’nın sayfasına göre listedeki cihazların acil kullanım izinleri 26 Aralık itibarıyla geçerliliğini yitiriyor.
 

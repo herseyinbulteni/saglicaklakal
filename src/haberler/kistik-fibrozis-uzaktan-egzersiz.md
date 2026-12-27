@@ -31,4 +31,4 @@ Grup dersi ile birebir ders arasında anlamlı fark görülmedi. Bu, bir uzmanı
 
 ## Sınırları
 
-Her grupta yaklaşık 15 kişi vardı, bu küçük bir sayı. Çalışma sekiz haftayla sınırlıydı. Kazanımların kalıcı olup olmadığı özette belirtilmiyor. Her çocuk için uygun egzersiz farklı olabileceğinden, program kararı tedavi ekibine ait.
+Her grupta yaklaşık 15 kişi vardı, bu küçük bir sayı. Çalışma sekiz haftayla sınırlıydı, kazanımların kalıcılığını görmek için daha uzun izlem gerekiyor. Her çocuk için uygun egzersiz farklı olabileceğinden, program kararı tedavi ekibine ait.

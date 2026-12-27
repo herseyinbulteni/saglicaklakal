@@ -30,4 +30,4 @@ Hekime tanı koyarken yardım eden, tıbbi ürün olarak belgelendirilmiş bir y
 
 Araştırmacılar, hekimlerde süregelen aşırı özgüven ve yapay zekâya fazla yaslanma eğilimi de saptadı. Bunlar keşif amaçlı ek analizlerin bulguları.
 
-Vakalar gerçek hasta değil, yazılı senaryoydu. Sonuç yalnızca bu araç ve bu vakalar için geçerli. Tam metne ulaşamadığımız için haberi özete ve çalışma kaydına dayandırdık. Bu iki kaynakta yazarların şirket bağlantılarına ilişkin bilgi görmedik.
+Vakalar gerçek hasta değil, yazılı senaryoydu. Sonuç yalnızca bu araç ve bu vakalar için geçerli. Haber, makalenin özetine ve çalışma kaydına dayanıyor.

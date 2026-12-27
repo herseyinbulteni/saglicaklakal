@@ -29,4 +29,4 @@ Hekimlere göre deneyim, duygusal bağ, bedenle kurulan temas ve kültürü tan�
 
 ## Bu sonuç neyi göstermez?
 
-Bu bir görüşme çalışması. Hekimlerin düşüncelerini derinlemesine anlatır, ancak Türkiye’deki bütün hekimlerin yüzde kaçının böyle düşündüğünü söylemez. Yapay zekâ araçlarının doğruluğunu ya da hukuken kimin sorumlu olduğunu da incelemiyor. Tam metin açık olmadığı için haberi makalenin özetine dayanarak yazdık.
+Bu bir görüşme çalışması. Hekimlerin düşüncelerini derinlemesine anlatır, ancak Türkiye’deki bütün hekimlerin yüzde kaçının böyle düşündüğünü söylemez. Yapay zekâ araçlarının doğruluğunu ya da hukuken kimin sorumlu olduğunu da incelemiyor. Haber, makalenin özetine dayanıyor.

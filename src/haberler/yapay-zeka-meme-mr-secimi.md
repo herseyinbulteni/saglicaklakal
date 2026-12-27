@@ -26,8 +26,8 @@ Yapay zekâ, mamografisi temiz çıkan 59.810 kadının görüntülerini puanlad
 
 Araştırmacılar 27 ay boyunca geç yakalanan kanserleri saydı. İki tarama arasında ortaya çıkan kanserler, çapı 15 milimetreyi aşan yayılımcı tümörler ve lenf bezine ulaşan kanserler bu gruba girdi. Oran, ek MR önerilen kadınlarda binde 26’dan binde 5’e indi.
 
-## Henüz bilinmeyenler
+## Sıradaki sorular
 
-Erken yakalamanın ölümleri azaltıp azaltmadığı belli değil. Yöntemin maliyetine değip değmediği de bilinmiyor. Araştırmacılar iki soru için de daha uzun takip gerektiğini söylüyor.
+Erken yakalama ölümleri azaltıyor mu? Yöntem maliyetine değiyor mu? Araştırmacılar iki soru için de daha uzun takip gerektiğini söylüyor.
 
 Kullanılan AISmartDensity modeli bir araştırma aracı. Klinikte kullanım için izni yok. Araştırmacılardan ikisi, meme görüntülemesi için yapay zekâ geliştiren ClearScanAI şirketinin kurucu ortağı.

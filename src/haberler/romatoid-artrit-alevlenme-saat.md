@@ -27,8 +27,8 @@ Model, yedi gün sonrasını tahmin ederken 0,95 puan aldı. Bu ölçekte 1 kusu
 
 Hastanın kendi bildirimi yine önemliydi. Günlük anketler eklenince, kan testinde görülen iltihaplı alevlenmelerde modelin duyarlılığı 0,67’den 0,87’ye çıktı.
 
-## Henüz bilinmeyenler
+## Çalışmanın sınırları
 
-Hasta sayısı az. Ayrıca model, eğitildiği hastaların daha sonraki günlerinde sınandı. Hiç tanımadığı birinde aynı başarıyı gösterip göstermeyeceği özetten anlaşılmıyor.
+Hasta sayısı az. Ayrıca model, eğitildiği hastaların daha sonraki günlerinde sınandı. Hiç tanımadığı hastalardaki başarısının ayrıca sınanması gerekiyor.
 
-Bu bir tahmin çalışması. Uyarı alan hastaların daha iyi olup olmadığına bakılmadı. Yazarlar da daha geniş ve çeşitli gruplarda, ileriye dönük araştırma gerektiğini belirtiyor. Özet, hastaların kullanımına açılmış bir üründen söz etmiyor.
+Bu bir tahmin çalışması, kullanıma açılan bir ürünün duyurusu değil. Uyarı alan hastaların daha iyi olup olmadığına bakılmadı. Yazarlar da daha geniş ve çeşitli gruplarda, ileriye dönük araştırma gerektiğini belirtiyor.

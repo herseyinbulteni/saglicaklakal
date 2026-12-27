@@ -23,7 +23,7 @@ Memişoğlu’na göre cihaz, yazılımı dahil bütün teknolojisiyle Türkiye�
 
 ## Bu bir plan
 
-Açıklanan şey, geliştirilmiş ya da onay almış bir robot değil. Okuduğumuz haberlerde bütçe, teknik şartlar, aday kurumlar ve hastaya ulaşma tarihi yer almıyor. Çağrının açıldığına dair bir bilgi de bulamadık.
+Açıklanan şey, geliştirilmiş ya da onay almış bir robot değil. Bütçe, teknik şartlar ve hastaya ulaşma takvimi için çağrı metnini beklemek gerekiyor.
 
 ## Türkiye’de başka ne deneniyor?
 

@@ -30,4 +30,4 @@ Başlangıçta uygulamaya uyum yüzde 43,9’du. Uzaktan destek alan hastanelerd
 
 ## Sınırları
 
-Bir günlük kazanç ortalama bir değer. İstatistiksel belirsizlik payı 0,05 ile 1,96 gün arasında, yani gerçek etki çok küçük de olabilir. Hastanelerin hepsi aynı sağlık grubuna bağlı. Başka ülkelerde ve farklı kadro düzenlerinde aynı sonucun alınıp alınmayacağı bilinmiyor. Okuduğumuz özette maliyet bilgisi de yer almıyor.
+Bir günlük kazanç ortalama bir değer. İstatistiksel belirsizlik payı 0,05 ile 1,96 gün arasında, yani gerçek etki çok küçük de olabilir. Hastanelerin hepsi aynı sağlık grubuna bağlı. Başka ülkelerde ve farklı kadro düzenlerinde aynı sonucun alınıp alınmayacağını yeni çalışmalar gösterecek.

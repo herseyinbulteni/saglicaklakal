@@ -32,4 +32,4 @@ Yazarlar yöntemi uygulanabilir ve güvenli buluyor.
 
 Çalışma küçük ve tek bir merkezde yapıldı. Nadir görülen ciddi komplikasyonları yakalamak için 120 hasta yeterli değil. Anlamlı fark çıkmaması da iki yöntemin eşit olduğunu tek başına kanıtlamaz.
 
-Çalışmanın özeti, bağlantı koptuğunda ne yapıldığına yer vermiyor. Yöntemin yaygınlaşması için bu sorunun, farklı hastanelerde yapılacak daha büyük çalışmalarla yanıtlanması gerekiyor.
+Yöntemin yaygınlaşması için bağlantı koptuğunda ne yapılacağının da netleşmesi gerekiyor. Bunu farklı hastanelerde yapılacak daha büyük çalışmalar gösterecek.

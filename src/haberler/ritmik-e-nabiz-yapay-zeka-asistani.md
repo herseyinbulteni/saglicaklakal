@@ -20,9 +20,9 @@ kaynaklar:
   - { ad: "Son Dakika / AA, 26 Kasım 2026", url: "https://www.sondakika.com/saglik/haber-saglik-bakanligi-e-nabiz-i-yapay-zeka-asistani-rit-20465852/" }
   - { ad: "gdh dijital, 3 Aralık 2026", url: "https://gdhdijital.com/haber/saglikta-yapay-zek-donemi-86-milyon-vatandasin-kisisel-saglik-asistani-olacak-6cudeg6qiv3" }
 ---
-**27 Aralık 2026 güncellemesi:** Bu haberin ilk hâlinde Ritmik’in açıldığına dair bilgi bulunmadığını yazmıştık. Teknoblog’a göre asistan, e-Nabız’ın iPhone uygulamasına 10 Aralık’ta 4.2.0 sürümüyle eklendi. App Store’daki notlara göre 21 Aralık’ta çıkan 4.2.1 sürümüyle Sağlıklı Yaşam, Bilgi Bankası ve Yarışma bölümleri de geldi. Aşağıda sayılan özelliklerin hangilerinin şu an çalıştığını doğrulayamadık.
+Sağlık Bakanlığı’nın yapay zekâ destekli asistanı Ritmik, e-Nabız’ın iPhone uygulamasında kullanıma açıldı. Teknoblog’a göre asistan 10 Aralık 2026’da 4.2.0 sürümüyle eklendi. App Store’daki notlara göre 21 Aralık’ta çıkan 4.2.1 sürümü Sağlıklı Yaşam, Bilgi Bankası ve Yarışma bölümlerini getirdi.
 
-Sağlık Bakanlığı’nın e-Nabız verileriyle çalışan yapay zekâ destekli asistanı Ritmik’i Sağlık Bakan Yardımcısı Doç. Dr. Şuayıp Birinci kasım ayında Antalya’daki HIMSS Avrasya Sağlık Bilişimi ve Teknolojileri Konferansı’nda anlattı.
+e-Nabız verileriyle çalışan asistanı Sağlık Bakan Yardımcısı Doç. Dr. Şuayıp Birinci kasım ayında Antalya’daki HIMSS Avrasya Sağlık Bilişimi ve Teknolojileri Konferansı’nda anlattı.
 
 Anlatılan plana göre kullanıcı şikâyetini asistana yazacak, hangi branşa başvurması gerektiği konusunda öneri alacak. Uygun randevu yoksa talep bırakacak ve yer açıldığında bildirim gelecek. Tahlil, reçete, rapor ve görüntüleme kayıtları da sohbet ederek sorgulanabilecek.
 
@@ -35,6 +35,6 @@ Anlatılan plana göre kullanıcı şikâyetini asistana yazacak, hangi branşa 
 
 Açıklanan takvime göre geliştirme çalışmaları Şubat 2027’nin sonuna kadar sürecek. Bu tarih bir hedef.
 
-## Yanıtını bilmediklerimiz
+## Yanıt bekleyen iki soru
 
-Haberlerde asistanın verdiği önerilerin bir hekim tarafından denetlenip denetlenmeyeceği yer almıyor. Kullanıcının verilerini asistana kapatıp kapatamayacağı da belirtilmiyor. Birinci konuşmasında veri mahremiyetinin ve algoritma güvenliğinin önemini vurguladı, ancak bu sözler genel olarak yapay zekâ içindi.
+Asistanın önerilerini bir hekim denetleyecek mi? Kullanıcı isterse verilerini asistana kapatabilecek mi? Birinci konuşmasında veri mahremiyetinin ve algoritma güvenliğinin önemini vurguladı, ancak bu sözler genel olarak yapay zekâ içindi.

@@ -28,4 +28,4 @@ FDA temmuz ayında Ottava’ya üst karın bölgesindeki 10 genel cerrahi işlem
 
 Medtronic’in Hugo robotu da kasım ayında genel cerrahi için genişletilmiş FDA izni aldı. Böylece Intuitive’in da Vinci sistemi, ABD’de aynı alanda birden fazla büyük rakiple karşı karşıya.
 
-Ottava’nın hastalara mevcut robotlardan daha iyi sonuç verip vermediği ise henüz bilinmiyor. Okuduğumuz haberlerde böyle bir karşılaştırma yok.
+Ottava’nın hastalara mevcut robotlardan daha iyi sonuç verip vermediğini ise karşılaştırmalı çalışmalar gösterecek.

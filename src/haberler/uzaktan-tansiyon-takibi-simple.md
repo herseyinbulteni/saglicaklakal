@@ -28,6 +28,6 @@ Büyük tansiyon uzaktan takip grubunda 9,7, diğer grupta 5,8 mmHg düştü. Ar
 
 İşin öbür yüzü de var. İstenmeyen etki nedeniyle tedaviyi bırakanlar uzaktan takip grubunda yüzde 8,3, diğer grupta yüzde 0,5’ti. En sık nedenler baş dönmesi, tansiyonun fazla düşmesi ve ödemdi.
 
-## Neyi bilmiyoruz?
+## Çalışmanın sınırları
 
-Takip yalnızca altı ay sürdü. Kalp krizi ya da inme riskinin değişip değişmediği bilinmiyor. Uzaktan görüşme, ilaç ayarı ve ücretsiz ilaç birlikte uygulandığı için hangisinin etkili olduğu da ayrılamıyor. İlaç ve cihazın ücretli olduğu bir düzende sonuç farklı çıkabilir.
+Takip altı ay sürdü. Kalp krizi ve inme riskine etkisini görmek için daha uzun izlem gerekiyor. Uzaktan görüşme, ilaç ayarı ve ücretsiz ilaç birlikte uygulandığı için hangisinin etkili olduğu da ayrılamıyor. İlaç ve cihazın ücretli olduğu bir düzende sonuç farklı çıkabilir.
