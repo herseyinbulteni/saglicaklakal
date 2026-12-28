@@ -111,6 +111,12 @@ for (const k of Object.values(JSON.parse(fs.readFileSync("src/_data/gomme.json",
 for (const f of kopyalar) hata(`/makale/${f}`, "kaydı olmayan makale kopyası, silin");
 for (const f of fs.readdirSync(path.join(SITE, "makale"))) if (/creativecommons\.org\/licenses\/by-n[cd]/.test(fs.readFileSync(path.join(SITE, "makale", f), "utf8").match(/<permissions>[\s\S]*?<\/permissions>/)?.[0] ?? "")) hata(`/makale/${f}`, "makalenin kendi lisansı kopyalamaya izin vermiyor");
 for (const k of Object.values(JSON.parse(fs.readFileSync("src/_data/gomme.json", "utf8")))) if (k.pmc && !fs.existsSync(path.join(SITE, "makale", `${k.pmc}.xml`))) hata(`/makale/${k.pmc}.xml`, "makale metni yok, npm run cerceve çalıştırın");
+// Telif: lisansı izin vermeyen makalenin penceresinde yayıncının metni değil kendi yazımız olmalı
+for (const [yol, { metin }] of sayfalar) if (yol.startsWith("/baglanti/")) {
+  const veri = coz(metin.match(/data-okuyucu="([^"]+)"/)?.[1]);
+  if (veri && !/"(pmc|bsky)":/.test(veri)) hata(yol, "lisansı bilinmeyen makale okuyucuda açılıyor");
+  if (metin.includes("Makalenin sayfasını aç") && !metin.includes('class="metin"')) hata(yol, "makaleyi anlatan kendi yazımız yok: etki.json kaydı ya da haber ekleyin");
+}
 // Her dış bağlantı pencerede açılmalı
 for (const [yol, { metin }] of sayfalar) for (const [a] of metin.replace(/<noscript>[\s\S]*?<\/noscript>/g, "").matchAll(/<a [^>]*href="https?:[^>]*>/g)) {
   if (a.includes("data-disari")) continue;

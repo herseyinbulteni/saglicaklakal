@@ -35,7 +35,7 @@ const gommeBul = async ({ url, alan }) => {
     } else {
       const sorgu = doi ? `DOI:"${decodeURIComponent(doi)}"` : `EXT_ID:${pmid} AND SRC:MED`;
       const k = (await (await fetch(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=${encodeURIComponent(sorgu)}`, { signal: AbortSignal.timeout(12000) })).json()).resultList?.result?.[0];
-      // Tam metin yalnızca CC BY ya da CC0 lisanslı makalelerde gösterilir. NC ve ND lisanslılarda özet ve özgün sayfanın bağlantısı çıkar
+      // Tam metin yalnızca CC BY ya da CC0 lisanslı makalelerde gösterilir. Diğerlerinde kendi yazımız ve özgün sayfanın bağlantısı çıkar
       const acik = k?.isOpenAccess === "Y" && k.pmcid, tam = acik && /^cc( by|0)$/i.test(k.license ?? "");
       if (tam || k?.abstractText) gomme[url] = { kaynak: k.source, no: k.id, ...(tam ? { pmc: k.pmcid, lisans: k.license.toUpperCase() } : acik ? { acik: true } : {}) };
     }

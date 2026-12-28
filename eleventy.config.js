@@ -86,6 +86,7 @@ export default function (cfg) {
   cfg.addFilter("dizinde", (liste) => liste.filter((s) => s.outputPath?.endsWith(".html") && !s.data.dizinDisi).sort((a, b) => a.url.localeCompare(b.url)));
   cfg.addFilter("sonDegisen", (liste, konu) => new Date(Math.max(...liste.filter((h) => !konu || h.data.kategori === konu).map((h) => new Date(h.data.guncelleme ?? h.date)))));
   // Pencerede açılamayan kaynaklar: o kaynağa dayanan yazımız ya da aynı konudaki haberler
+  cfg.addFilter("etkiBul", (liste, b) => liste.find((e) => e.url === b.url));
   cfg.addFilter("yaziBul", (liste, b) => liste.find((h) => h.url === b.yerler[0]?.url));
   cfg.addFilter("yakinHaber", (liste, konular) => liste.filter((h) => h.data.tur !== "Rehber" && konular.includes(h.data.kategori)).slice(0, 3));
   cfg.addFilter("iso", (d) => new Date(d).toISOString());

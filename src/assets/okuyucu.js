@@ -1,6 +1,6 @@
-// Penceredeki okuyucu: CC BY lisanslı makaleleri sitedeki kopyadan, özetleri Europe PMC'den, gönderileri Bluesky'dan alır.
+// Penceredeki okuyucu: CC BY ve CC0 lisanslı makaleleri sitedeki kopyadan, gönderileri Bluesky'dan alır.
 // Yalnızca böyle bir bağlantı açılınca yüklenir. Dışarıdan gelen metin hiçbir zaman HTML olarak eklenmez.
-const EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest", MATHML = "http://www.w3.org/1998/Math/MathML", XLINK = "http://www.w3.org/1999/xlink";
+const MATHML = "http://www.w3.org/1998/Math/MathML", XLINK = "http://www.w3.org/1999/xlink";
 const yap = (etiket, ozellik = {}, ...ic) => { const e = Object.assign(document.createElement(etiket), ozellik); e.append(...ic.filter((x) => x != null)); return e; };
 const disBag = (url, yazi) => (/^https?:\/\//i.test(url ?? "") ? yap("a", { href: url, target: "_blank", rel: "noopener", textContent: yazi || url }) : document.createTextNode(yazi || url || ""));
 const al = async (url) => { const y = await fetch(url, { signal: AbortSignal.timeout(30000), credentials: "omit" }); if (!y.ok) throw new Error(y.status); return y; };
@@ -73,15 +73,6 @@ async function tamMetin({ pmc, lisans }) {
   if (izin) m.append(yap("p", { className: "ok-not" }, [...izin.querySelectorAll("copyright-statement")].map(duz).join(" "), " ", ...[...izin.querySelectorAll("license-p")].map((p) => cevir(p, 6, asil))));
   return [`Açık erişimli makalenin tam metni (${lisans}). Metin Europe PMC’den alındı, düzeni sadeleştirildi.`, asil, m];
 }
-async function makaleOzeti({ kaynak, no, acik }) {
-  const k = (await (await al(`${EPMC}/search?format=json&resultType=core&query=${encodeURIComponent(`EXT_ID:${no} AND SRC:${kaynak}`)}`)).json()).resultList?.result?.[0];
-  if (!k?.abstractText) throw new Error("özet yok");
-  const ozet = new DOMParser().parseFromString(k.abstractText, "text/html").body, baslik = new DOMParser().parseFromString(k.title ?? "", "text/html").body;
-  const m = yap("article", { className: "ok-metin", lang: "en" },
-    yap("h2", {}, cevir(baslik, 2)), yap("p", { className: "ok-not", textContent: k.authorString ?? "" }),
-    yap("p", { className: "ok-not", textContent: [k.journalInfo?.journal?.title, k.pubYear].filter(Boolean).join(", ") }), yap("section", {}, yap("h3", { textContent: "Abstract" }), cevir(ozet, 3)));
-  return [`${acik ? "Burada makalenin özgün özetini okuyorsunuz, tam metni özgün sayfasında ücretsiz." : "Makalenin tam metni herkese açık değil, burada özgün özetini okuyorsunuz."} Özet Europe PMC’den alınır.`, k.doi ? `https://doi.org/${k.doi}` : null, m];
-}
 
 async function gonderiler(hesap) {
   const { feed } = await (await al(`https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?limit=40&filter=posts_no_replies&actor=${encodeURIComponent(hesap)}`)).json();
@@ -107,9 +98,5 @@ export async function doldur(kutu) {
     kutu.append(yap("p", { className: "ok-not ok-bilgi" }, `${not} `, asil ? disBag(asil, "Özgün sayfa") : null), metin);
   };
   if (v.bsky) return goster(await gonderiler(v.bsky));
-  if (!v.pmc) return goster(await makaleOzeti(v));
-  try { goster(await tamMetin(v)); } catch {
-    const [, asil, metin] = await makaleOzeti(v);
-    goster(["Tam metin şu anda alınamadı, burada özeti okuyorsunuz.", asil, metin]);
-  }
+  goster(await tamMetin(v));
 }
