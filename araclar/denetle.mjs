@@ -92,7 +92,12 @@ for (const [yol, { metin }] of sayfalar) {
   try {
     const kimlikler = new Set(), basvurular = [];
     const gez = (x) => { if (!x || typeof x !== "object") return; if (x["@id"]) (Object.keys(x).length === 1 ? basvurular.push(x["@id"]) : kimlikler.add(x["@id"])); Object.values(x).forEach(gez); };
-    gez(JSON.parse(metin.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]));
+    const veri = JSON.parse(metin.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    gez(veri);
+    // Search Console, künyesi eksik fotoğrafı "Resim meta verisi" sorunu olarak bildirir
+    const foto = veri["@graph"].flatMap((x) => x.image ?? []).find((x) => x.url?.includes("/assets/foto/"));
+    if (metin.includes('class="haber-foto"') && !foto) hata(yol, "fotoğraf şemada yok");
+    if (foto) for (const k of ["contentUrl", "creator", "creditText", "copyrightNotice", "license", "acquireLicensePage"]) if (!foto[k] || (/^(license|acquireLicensePage)$/.test(k) && !/^https:\/\//.test(foto[k]))) hata(yol, `fotoğrafın şemasında ${k} eksik`);
     for (const b of basvurular) if (!kimlikler.has(b)) hata(yol, `şemada olmayan kayda başvuru: ${b}`);
     if (/"undefined|undefinedEvent/.test(metin)) hata(yol, "şemada boş değer");
   } catch { hata(yol, "şema (JSON-LD) yok ya da okunamıyor"); }
