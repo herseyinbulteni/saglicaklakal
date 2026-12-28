@@ -46,8 +46,7 @@
  "https://doi.org/10.1038/s41467-026-73779-6": {
   "kaynak": "MED",
   "no": "42315854",
-  "pmc": "PMC13434820",
-  "lisans": "CC BY-NC-ND"
+  "acik": true
  },
  "https://doi.org/10.1038/s41586-026-11336-3": {
   "kaynak": "MED",
@@ -66,8 +65,7 @@
  "https://doi.org/10.1038/s41591-025-03743-2": {
   "kaynak": "MED",
   "no": "40461817",
-  "pmc": "PMC12353801",
-  "lisans": "CC BY-NC-ND"
+  "acik": true
  },
  "https://doi.org/10.1038/s41591-025-04074-y": {
   "kaynak": "MED",
@@ -94,8 +92,7 @@
  "https://doi.org/10.1038/s41746-026-02690-7": {
   "kaynak": "MED",
   "no": "42092178",
-  "pmc": "PMC13357558",
-  "lisans": "CC BY-NC-ND"
+  "acik": true
  },
  "https://doi.org/10.1055/a-2858-7084": {
   "kaynak": "MED",
@@ -136,8 +133,7 @@
  "https://doi.org/10.1111/os.70491": {
   "kaynak": "MED",
   "no": "43230536",
-  "pmc": "PMC13897135",
-  "lisans": "CC BY-NC-ND"
+  "acik": true
  },
  "https://doi.org/10.1126/science.ael6556": {
   "kaynak": "MED",
@@ -146,8 +142,7 @@
  "https://doi.org/10.1136/bmjopen-2025-112695": {
   "kaynak": "MED",
   "no": "41980854",
-  "pmc": "PMC13158598",
-  "lisans": "CC BY-NC"
+  "acik": true
  },
  "https://doi.org/10.1136/rmdopen-2026-007591": {
   "kaynak": "MED",
@@ -182,8 +177,7 @@
  "https://pubmed.ncbi.nlm.nih.gov/42981095/": {
   "kaynak": "MED",
   "no": "42981095",
-  "pmc": "PMC13735853",
-  "lisans": "CC BY-NC-ND"
+  "acik": true
  },
  "https://pubmed.ncbi.nlm.nih.gov/43001212/": {
   "kaynak": "MED",
@@ -200,8 +194,7 @@
  "https://pubmed.ncbi.nlm.nih.gov/43084300/": {
   "kaynak": "MED",
   "no": "43084300",
-  "pmc": "PMC13810246",
-  "lisans": "CC BY-NC-ND"
+  "acik": true
  },
  "https://pubmed.ncbi.nlm.nih.gov/43097445/": {
   "kaynak": "MED",

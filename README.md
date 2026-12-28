@@ -63,7 +63,7 @@ Dış bağlantılar site içindeki bir pencerede açılır, her birinin `/baglan
 Pencerede ne görüneceği `gosterim` işlevinde belirlenir:
 
 - **İzin veren siteler, YouTube, Instagram, Apple Podcasts:** sayfa ya da servisin kendi gömme görünümü.
-- **Bilimsel makaleler (doi.org, PubMed) ve Bluesky:** `src/assets/okuyucu.js` gösterir. Açık erişimli makalelerin tam metni `src/makale/` içindeki kopyadan, diğerlerinin özeti Europe PMC'den, gönderiler Bluesky'dan gelir. Kayıtlar ve metinler `npm run cerceve` ile alınır. Siteye reklam gibi ticari bir unsur eklenirse CC BY-NC lisanslı metinler kaldırılmalıdır.
+- **Bilimsel makaleler (doi.org, PubMed) ve Bluesky:** `src/assets/okuyucu.js` gösterir. CC BY ve CC0 lisanslı makalelerin tam metni `src/makale/` içindeki kopyadan, diğerlerinin özeti ve özgün sayfa bağlantısı Europe PMC'den, gönderiler Bluesky'dan gelir. Kayıtlar ve metinler `npm run cerceve` ile alınır. CC BY-NC ve ND lisanslı makalelerin kopyası siteye konmaz, `npm test` bunu denetler.
 - **Gösterime izin vermeyen siteler (X, LinkedIn, resmî sitelerin çoğu):** o kaynağa dayanan yazımız ya da aynı konudaki haberler ve sayfayı ayrı pencerede açan düğme.
 
 ## Paylaşım düğmeleri

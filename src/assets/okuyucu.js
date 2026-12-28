@@ -1,4 +1,4 @@
-// Penceredeki okuyucu: açık erişimli makaleleri sitedeki kopyadan, özetleri Europe PMC'den, gönderileri Bluesky'dan alır.
+// Penceredeki okuyucu: CC BY lisanslı makaleleri sitedeki kopyadan, özetleri Europe PMC'den, gönderileri Bluesky'dan alır.
 // Yalnızca böyle bir bağlantı açılınca yüklenir. Dışarıdan gelen metin hiçbir zaman HTML olarak eklenmez.
 const EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest", MATHML = "http://www.w3.org/1998/Math/MathML", XLINK = "http://www.w3.org/1999/xlink";
 const yap = (etiket, ozellik = {}, ...ic) => { const e = Object.assign(document.createElement(etiket), ozellik); e.append(...ic.filter((x) => x != null)); return e; };
@@ -73,14 +73,14 @@ async function tamMetin({ pmc, lisans }) {
   if (izin) m.append(yap("p", { className: "ok-not" }, [...izin.querySelectorAll("copyright-statement")].map(duz).join(" "), " ", ...[...izin.querySelectorAll("license-p")].map((p) => cevir(p, 6, asil))));
   return [`Açık erişimli makalenin tam metni (${lisans}). Metin Europe PMC’den alındı, düzeni sadeleştirildi.`, asil, m];
 }
-async function makaleOzeti({ kaynak, no }) {
+async function makaleOzeti({ kaynak, no, acik }) {
   const k = (await (await al(`${EPMC}/search?format=json&resultType=core&query=${encodeURIComponent(`EXT_ID:${no} AND SRC:${kaynak}`)}`)).json()).resultList?.result?.[0];
   if (!k?.abstractText) throw new Error("özet yok");
   const ozet = new DOMParser().parseFromString(k.abstractText, "text/html").body, baslik = new DOMParser().parseFromString(k.title ?? "", "text/html").body;
   const m = yap("article", { className: "ok-metin", lang: "en" },
     yap("h2", {}, cevir(baslik, 2)), yap("p", { className: "ok-not", textContent: k.authorString ?? "" }),
     yap("p", { className: "ok-not", textContent: [k.journalInfo?.journal?.title, k.pubYear].filter(Boolean).join(", ") }), yap("section", {}, yap("h3", { textContent: "Abstract" }), cevir(ozet, 3)));
-  return ["Makalenin tam metni herkese açık değil, burada özgün özetini okuyorsunuz. Özet Europe PMC’den alınır.", k.doi ? `https://doi.org/${k.doi}` : null, m];
+  return [`${acik ? "Burada makalenin özgün özetini okuyorsunuz, tam metni özgün sayfasında ücretsiz." : "Makalenin tam metni herkese açık değil, burada özgün özetini okuyorsunuz."} Özet Europe PMC’den alınır.`, k.doi ? `https://doi.org/${k.doi}` : null, m];
 }
 
 async function gonderiler(hesap) {
