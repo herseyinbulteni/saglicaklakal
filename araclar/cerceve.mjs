@@ -35,9 +35,9 @@ const gommeBul = async ({ url, alan }) => {
     } else {
       const sorgu = doi ? `DOI:"${decodeURIComponent(doi)}"` : `EXT_ID:${pmid} AND SRC:MED`;
       const k = (await (await fetch(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=${encodeURIComponent(sorgu)}`, { signal: AbortSignal.timeout(12000) })).json()).resultList?.result?.[0];
-      // Tam metin yalnızca açık erişimli ve lisansı belli makalelerde gösterilir
-      const tam = k?.isOpenAccess === "Y" && k.pmcid && /^cc/i.test(k.license ?? "");
-      if (tam || k?.abstractText) gomme[url] = { kaynak: k.source, no: k.id, ...(tam ? { pmc: k.pmcid, lisans: k.license.toUpperCase() } : {}) };
+      // Tam metin yalnızca CC BY ya da CC0 lisanslı makalelerde gösterilir. NC ve ND lisanslılarda özet ve özgün sayfanın bağlantısı çıkar
+      const acik = k?.isOpenAccess === "Y" && k.pmcid, tam = acik && /^cc( by|0)$/i.test(k.license ?? "");
+      if (tam || k?.abstractText) gomme[url] = { kaynak: k.source, no: k.id, ...(tam ? { pmc: k.pmcid, lisans: k.license.toUpperCase() } : acik ? { acik: true } : {}) };
     }
   } catch { /* eski kayıt aşağıda korunur */ }
   if (!gomme[url] && eskiGomme[url]) gomme[url] = eskiGomme[url];
@@ -47,7 +47,7 @@ await Promise.all(Array.from({ length: 6 }, async () => { while (gommeKuyruk.len
 fs.writeFileSync(GOMME, `${JSON.stringify(Object.fromEntries(Object.entries(gomme).sort(([a], [b]) => (a < b ? -1 : 1))), null, 1)}\n`);
 console.log(`${Object.keys(gomme).length} bağlantı için gömme kaydı bulundu.`);
 
-// Açık erişimli makalelerin metni siteye alınır. Lisansları (CC BY, CC BY-NC, CC BY-NC-ND) atıfla ve ticari olmayan kullanımda buna izin verir
+// CC BY ve CC0 lisanslı makalelerin metni siteye alınır. Bu lisanslar atıfla yeniden yayınlamaya izin verir
 fs.mkdirSync("src/makale", { recursive: true });
 const metinler = Object.values(gomme).filter((k) => k.pmc && !fs.existsSync(`src/makale/${k.pmc}.xml`)).map((k) => k.pmc);
 await Promise.all(Array.from({ length: 4 }, async () => { while (metinler.length) {
