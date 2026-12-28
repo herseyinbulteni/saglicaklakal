@@ -18,7 +18,7 @@ kaynaklar:
 ---
 İstanbul İl Sağlık Müdürlüğü ile İstanbul Kalkınma Ajansı, üç dijital sağlık uygulamasından oluşan bir projeyi 15 Aralık 2026’da tanıttı. Projenin omurgasını yenidoğan taramaları oluşturuyor. Kentte bu programa her yıl yaklaşık 150 bin çocuk katılıyor.
 
-Tarama sonucu ileri inceleme gerektiren bebekler için randevu otomatik oluşturulabiliyor. Sağlık ekipleri tetkik, tanı ve tedavi adımlarını aynı sistemden izliyor. Yapay zekâ, risk değerlendirmesinde çalışanlara karar desteği veriyor. İl Sağlık Müdürü Abdullah Emre Güner’e göre 5 bin 180 aile hekimi ve 20 referans hastane aynı sistemde buluşacak.
+Tarama sonucu ileri inceleme gerektiren bebekler için randevu otomatik oluşturulabiliyor. Sağlık ekipleri tetkik, tanı ve tedavi adımlarını aynı sistemden izliyor. Yapay zekâ, risk değerlendirmesinde çalışanlara karar desteği veriyor. İl Sağlık Müdürü Abdullah Emre Güner, sistemi 20 referans hastanenin ve 5 bin 180 aile hekiminin ortak kullanacağını söyledi.
 
 ## Diğer iki uygulama
 

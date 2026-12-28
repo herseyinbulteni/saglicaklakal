@@ -26,6 +26,7 @@ for (const ad of fs.readdirSync(HABER).filter((a) => a.endsWith(".md"))) {
   if (al("date") && Number.isNaN(Date.parse(al("date")))) hata(ad, "tarih okunamıyor");
   if (al("kategori") && !konular.has(al("kategori"))) hata(ad, `bilinmeyen kategori: ${al("kategori")}`);
   if (al("tur") !== "Rehber" && !/url:\s*"?https?:\/\//.test(bas)) hata(ad, "kaynak bağlantısı yok");
+  for (const [, alinti] of fs.readFileSync(path.join(HABER, ad), "utf8").matchAll(/“([^”]+)”/g)) if (alinti.split(/\s+/).length > 30) hata(ad, `30 kelimeden uzun alıntı: ${alinti.slice(0, 60)}...`);
   manset += al("manset") === "true";
   const foto = bas.match(/^foto:\n((?:  .*(?:\n|$))+)/m)?.[1];
   if (/^foto:/m.test(bas) && !foto) hata(ad, "foto alanı okunamıyor");
@@ -134,6 +135,15 @@ for (const [yol, { metin }] of sayfalar) {
 }
 // Analytics yalnızca onay.js üzerinden yüklenebilir, yoksa ölçümü kapatanlarda da çalışır
 for (const [yol, { metin }] of sayfalar) if (/googletagmanager|google-analytics/.test(metin)) hata(yol, "Analytics onay.js dışında yükleniyor, ölçümü kapatanlarda da çalışır");
+// Site reklamsızdır. Ticari kullanım fotoğraf ve makale lisanslarını etkiler, bu yüzden reklam kodu yayını durdurur
+const REKLAM = /adsbygoogle|googlesyndication|doubleclick\.net|googletagservices|adservice\.google|taboola\.com|outbrain\.com|criteo\.(com|net)|amazon-adsystem|mgid\.com|adnxs\.com|admatic\.|rel="[^"]*sponsored|class="[^"]*\b(reklam|sponsor|ad-slot|advert)\b/i;
+const UYARI = "reklam ya da sponsor kodu var. Site reklamsızdır: eklemeden önce depo sahibini telif konusunda uyarın ve onayını alın";
+for (const [yol, { metin }] of sayfalar) {
+  if (REKLAM.test(metin)) hata(yol, UYARI);
+  if (/<script[^>]+src="(https?:)?\/\//i.test(metin)) hata(yol, "dışarıdan betik yükleniyor, reklam ya da izleme kodu olabilir. Depo sahibinin onayı gerekir");
+}
+for (const f of fs.readdirSync(path.join(SITE, "assets")).filter((f) => f.endsWith(".js"))) if (REKLAM.test(fs.readFileSync(path.join(SITE, "assets", f), "utf8"))) hata(`/assets/${f}`, UYARI);
+if (fs.existsSync(path.join(SITE, "ads.txt"))) hata("/ads.txt", UYARI);
 JSON.parse(fs.readFileSync(path.join(SITE, "arama.json"), "utf8"));
 
 for (const h of new Set(hatalar)) console.error(`${process.env.GITHUB_ACTIONS ? "::error::" : "HATA "}${h}`);

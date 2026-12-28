@@ -18,7 +18,7 @@ kaynaklar:
 ---
 Türkiye’de geliştirilen ilk kalp-akciğer makinesi, Aralık 2026 itibarıyla 70 hastada kullanıldı. Bilgi, Anadolu Ajansı’nın 23 Aralık’ta yayımlanan haberinde yer alıyor. Kasım başında bu sayı 60 olarak duyurulmuştu.
 
-LIFELINE HLM adlı cihazı ASELSAN, Sağlık Bakanlığı ve Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB) ile birlikte geliştirdi. Klinik çalışmaları TÜSEB yürütüyor. Cihazla yapılan ilk açık kalp ameliyatı 24 Haziran’da Ankara Bilkent Şehir Hastanesi’nde gerçekleştirildi.
+LIFELINE HLM adlı cihazı ASELSAN, Sağlık Bakanlığı ve Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB) ile birlikte geliştirdi. Klinik çalışmaları TÜSEB yürütüyor. Cihaz bir açık kalp ameliyatında ilk kez 24 Haziran’da, Ankara Bilkent Şehir Hastanesi’nde kullanıldı.
 
 ## Ne işe yarıyor?
 

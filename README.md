@@ -66,6 +66,18 @@ Pencerede ne görüneceği `gosterim` işlevinde belirlenir:
 - **Bilimsel makaleler (doi.org, PubMed) ve Bluesky:** `src/assets/okuyucu.js` gösterir. CC BY ve CC0 lisanslı makalelerin tam metni `src/makale/` içindeki kopyadan, gönderiler Bluesky'dan gelir. Kayıtlar ve metinler `npm run cerceve` ile alınır. CC BY-NC ve ND lisanslı makalelerin kopyası ve yayıncının özeti siteye konmaz: pencerede o makaleye dayanan haberimiz ya da `etki.json` kaydımız ve özgün sayfa düğmesi görünür. `npm test` bunu denetler.
 - **Gösterime izin vermeyen siteler (X, LinkedIn, resmî sitelerin çoğu):** o kaynağa dayanan yazımız ya da aynı konudaki haberler ve sayfayı ayrı pencerede açan düğme.
 
+## Telif
+
+İzni net olmayan içerik yayınlanmaz. Her içerik değişikliğinde `npm run telif` çalıştırın. Bütün siteyi taramak için `npm run telif -- --hepsi`.
+
+- **Metin:** kendi cümlelerimizle yazılır, kaynak gösterilir. Araç, kaynakla art arda 10 kelimesi aynı olan ya da yüzde 15'ten fazlası örtüşen metni hata sayar. Çeviri benzerliğini ölçemez, yabancı kaynakta cümle cümle çeviri yapılmadığına ayrıca bakılır. Alıntı tırnak içinde, kısa (en çok 30 kelime) ve sahibi belli olur.
+- **Fotoğraf:** yalnızca yukarıdaki üç kaynak. Araç Commons lisanslarını kendisi okur. Unsplash ve Pexels otomatik sorguya izin vermez, lisans tarayıcıda fotoğrafın kendi sayfasından doğrulanır.
+- **Makale:** tam metin yalnızca CC BY ve CC0 lisanslıysa açılır.
+- **Reklam:** site reklamsızdır. Ticari kullanım lisans koşullarını etkiler, bu yüzden `npm test` reklam ve sponsor kodunda yayını durdurur. Eklenmek istenirse önce telif etkisi değerlendirilir.
+- **İtiraz:** hak sahibi iletişim formundan yazarsa içerik kaldırılır.
+
+"GÖZLE BAK" satırları aracın açamadığı kaynaklardır, tarayıcıda karşılaştırılmadan yayın yapılmaz.
+
 ## Paylaşım düğmeleri
 
 Haber ve rehberlerde yazının başında ve sonunda, liste sayfalarında başlığın altında, bağlantı pencerelerinde “Paylaş” menüsünde çıkar. Hepsi `lib/paylas.js` içindeki listeden üretilir. Yalnızca bağlantıdır, sosyal ağlardan betik yüklenmez. Yeni bir içerik sayfası eklerken başlığın altına `{% paylas title, page.url %}` yazın ve sayfanın adresini `araclar/denetle.mjs` içindeki paylaşım kuralına ekleyin.
