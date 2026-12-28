@@ -67,6 +67,7 @@ const terimler = [
   ["Uç yapay zekâ", G, "Hesaplamanın buluta gitmeden cihazın içinde yapılması. Gecikmeyi azaltır, verinin cihazda kalmasını sağlayabilir."],
   ["Uzaktan hasta izleme", T, "Tansiyon, kilo ya da glikoz gibi ölçümlerin evden sağlık ekibine düzenli iletilmesi. İngilizce kısaltması RPM."],
   ["Veri anonimleştirme", D, "Verinin hiçbir şekilde belirli bir kişiyle ilişkilendirilemeyecek hale getirilmesi. Yalnızca adı silmek yetmez."],
+  ["Veri kayması", Y, "Kullanımdaki yapay zekâya gelen verinin zamanla eğitim verisinden farklılaşması. Hasta profili ya da çekim yöntemi değişince başarı düşebilir."],
   ["Yumuşak robotik", R, "Silikon gibi esnek malzemelerden yapılan robotlar. Vücutla temas edeceği yerlerde güvenli olması hedeflenir."],
 ];
 const adres = (s) => s.toLocaleLowerCase("tr").replace(/ı/g, "i").replace(/ğ/g, "g").replace(/ş/g, "s").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-");

@@ -2,6 +2,21 @@
   "yatirimlar": [
     {
       "tarih": "2026-12-23",
+      "sirket": "HelloBetter",
+      "ulke": "Almanya",
+      "tutar": "Açıklanmadı",
+      "tur": "Satın alma",
+      "yatirimci": "Oviva",
+      "aciklama": "Depresyon, kaygı ve uyku sorunları için reçeteyle kullanılan çevrim içi terapi programları sunuyor. Anlaşmanın 2027’nin ilk çeyreğinde tamamlanması bekleniyor.",
+      "konular": [
+        "dijital-saglik",
+        "telesaglik"
+      ],
+      "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/",
+      "kaynak": "EU-Startups"
+    },
+    {
+      "tarih": "2026-12-23",
       "sirket": "BionIT Labs",
       "ulke": "İtalya",
       "tutar": "6,7 milyon euro",
@@ -869,6 +884,19 @@
       "aciklama": "Türk girişimcilerin kurduğu şirket, hekimlerin tıbbi görüntüleri değerlendirmesine yardımcı olacak yapay zekâ modelleri geliştiriyor.",
       "url": "https://forithmus.com/",
       "kanit": "https://egirisim.com/2026/03/23/turk-girisimcilerin-zurihte-kurdugu-forithmus-4-milyon-dolar-yatirim-aldi/"
+    },
+    {
+      "ad": "Patientdesk.ai",
+      "ulke": "ABD",
+      "sehir": "San Francisco",
+      "kurulus": "",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "aciklama": "Türk girişimcilerin kurduğu şirket, diş kliniklerinin telefonlarını yanıtlayan ve randevu oluşturan yapay zekâ asistanı geliştiriyor.",
+      "url": "https://www.patientdesk.ai/",
+      "kanit": "https://egirisim.com/2026/04/29/turk-girisimcilerin-kurdugu-y-combinator-girisimi-patientdesk-3-8-milyon-dolar-yatirim-aldi/"
     }
   ],
   "kumeler": [
@@ -1161,6 +1189,17 @@
       "url": "https://www.acibademkulucka.com/"
     },
     {
+      "ad": "TÜSEB Robotik Cerrahi Çağrısı",
+      "ulke": "Türkiye",
+      "tur": "Hibe ve destek",
+      "aciklama": "Türkiye’de robotik cerrahi sistemi geliştirip üretecek projelere destek. Projeyi Türkiye’de yerleşik bir şirket yürütmeli. Ön başvurunun son günü 10 Ocak 2027.",
+      "konular": [
+        "robotik"
+      ],
+      "url": "https://tbys.tuseb.gov.tr/",
+      "bitis": "2027-01-10"
+    },
+    {
       "ad": "TÜSEB B Grubu Proje Desteği",
       "ulke": "Türkiye",
       "tur": "Hibe ve destek",
@@ -1316,6 +1355,17 @@
       ],
       "url": "https://www.massrobotics.org/opportunities/healthcare-robotics-catalyst/",
       "bitis": "2026-12-31"
+    },
+    {
+      "ad": "Cure Orta Doğu Sağlık Hızlandırıcısı",
+      "ulke": "Katar",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Dünyanın her yerinden sağlık girişimlerine 12 haftalık eğitim ve mentorluk. Katılmak için ileride hisse hakkı veren bir sözleşme (SAFE) imzalanıyor. Son başvuru 8 Ocak 2027.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://wewillcure.com/cure-by-deerfield-middle-east-accelerator",
+      "bitis": "2027-01-08"
     },
     {
       "ad": "MedTech Innovator",
