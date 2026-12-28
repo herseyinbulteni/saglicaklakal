@@ -4,7 +4,6 @@ ozet: Benzetim hastalarla yapılan 360 konuşmanın yüzde 83’ünde yapay zek�
 date: 2026-12-27T23:34:00+03:00
 kategori: yapay-zeka
 cizim: mesaj
-manset: true
 bilim: true
 foto:
   aciklama: "Karanlık zeminde, ekranında yapay zekâ sohbet uygulaması açık bir telefon"
