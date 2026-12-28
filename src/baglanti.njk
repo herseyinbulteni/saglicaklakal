@@ -10,7 +10,7 @@ eleventyComputed:
 ---
 {% from "parca.njk" import kart, kunye %}
 {% macro yerler(b) %}{% for y in b.yerler %}<a href="{{ y.url }}">{{ y.ad }}</a>{{ ", " if not loop.last }}{% endfor %}{% endmacro %}
-{% set yazi = collections.haberler | yaziBul(b) %}
+{% set yazi = collections.haberler | yaziBul(b) %}{% set bulgu = etki | etkiBul(b) %}
 <div class="bag-sayfa">
 <article class="bag">
   <header class="bag-ust">
@@ -22,6 +22,14 @@ eleventyComputed:
   {% elif b.okuyucu %}<div class="bag-govde" tabindex="0"><div class="bag-metin" data-okuyucu="{{ b.okuyucu }}" data-betik="{{ '/assets/okuyucu.js' | surum }}">
     <p class="bag-nerede">{{ "Türkçe anlatımı" if "bsky" not in b.okuyucu else "Geçtiği yer" }}: {{ yerler(b) }}</p>
     <p class="ok-bekle"><span class="js-var">Yükleniyor</span><noscript>Bu içerik için JavaScript gerekir. “Sitesinde aç” düğmesini kullanabilirsiniz.</noscript></p>
+  </div></div>
+  {% elif b.makale %}<div class="bag-govde" tabindex="0"><div class="bag-metin">
+    <p class="bag-nerede">Makaleyi kendi cümlelerimizle anlatıyoruz. {{ "Tam metni özgün sayfasında ücretsiz okuyabilirsiniz." if b.makale.acik else "Özgün metni yayıncısının sayfasında bulabilirsiniz." }}</p>
+    <p><a class="bag-git" href="{{ b.url }}" target="_blank" rel="noopener" data-disari>Makalenin sayfasını aç</a></p>
+    {% if yazi %}<h2 class="bag-yazi bag-ara">{{ yazi.data.title }}</h2><p class="spot">{{ yazi.data.ozet }}</p><div class="metin">{{ yazi.templateContent | safe }}</div>
+    {% elif bulgu %}<h2 class="bag-yazi bag-ara">{{ bulgu.baslik }}</h2><div class="metin"><p>{{ bulgu.bulgu }}</p><p><strong>Sınırı:</strong> {{ bulgu.sinir }}</p></div>
+    {% else %}<p>{{ b.metin }}</p>{% endif %}
+    <p class="bag-nerede bag-ara">Kaynak: {{ b.ad }}. Sitede geçtiği yer: {{ yerler(b) }}</p>
   </div></div>
   {% else %}<div class="bag-govde" tabindex="0"><div class="bag-metin">
     {% if not yazi %}<p>{{ b.metin }}</p>{% endif %}

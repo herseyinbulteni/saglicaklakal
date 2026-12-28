@@ -276,7 +276,7 @@ form.iletisim{display:none;margin-top:1.75rem;background:var(--zemin2);border-ra
 .pencere .bag{height:100%}.pencere .bag-govde{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
 .pencere .bag-ust{padding-block:.6rem}.pencere .bag>.bag-not{padding-block:.35rem;font-size:.875rem}
 .bag-govde .bag-metin{max-width:50rem;margin:0 auto;padding:1.75rem 1.25rem 3rem}
-.bag-metin>h2{font-size:1.375rem;margin:2rem 0 .6rem}.bag-metin>h2.bag-yazi{font-size:1.875rem;margin:.3rem 0 .6rem}.bag-metin .bag-ara{margin-top:2.25rem;padding-top:1.5rem;border-top:1px solid var(--cizgi)}.bag-metin .metin{margin-top:1.4rem}
+.bag-metin>h2{font-size:1.375rem;margin:2rem 0 .6rem}.bag-metin>h2.bag-yazi{font-size:1.875rem;margin:.3rem 0 .6rem}.bag-metin .bag-ara{margin-top:2.25rem;padding-top:1.5rem;border-top:1px solid var(--cizgi)}.bag-metin>h2.bag-ara{margin-top:1.75rem;padding-top:1.4rem}.bag-metin .metin{margin-top:1.4rem}
 .bag-liste{list-style:none;padding:0;margin:0}.bag-liste a{display:block;padding:.6rem 0;border-top:1px solid var(--cizgi);font:600 1.0625rem var(--ui);color:var(--bag)}
 .bag-kartlar{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}.bag-kartlar .kart h3{font-size:1.0625rem}
 html:not(.js) .js-var{display:none}
