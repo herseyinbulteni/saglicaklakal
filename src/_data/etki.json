@@ -90,6 +90,16 @@
   "url": "https://doi.org/10.1056/AIoa2500973"
  },
  {
+  "yon": "olumlu",
+  "alan": "Nadir hastalık tanısı",
+  "baslik": "Nadir hastalıklar için geliştirilen dil modeli hekimlerin tanı isabetini artırdı",
+  "bulgu": "RaDaR adlı açık kaynak modeli kullanan hekimlerin tanı doğruluğu, yalnızca internette arama yapanlardan 21,4 puan yüksek çıktı. Geçmiş kayıtların yüzde 61,1’inde model, doğru tanıyı hekimlerin şüphesi kayda geçmeden önce ilk beş öneri arasında gösterdi.",
+  "sinir": "Karşılaştırma yalnızca internet aramasıyla yapıldı. Kayıt incelemesi geriye dönük ve makalenin özeti hastaların sağlık sonuçlarını içermiyor.",
+  "calisma": "Chen ve ark., Nature Medicine, 2026",
+  "tur": "Randomize çalışma ve geriye dönük kayıt incelemesi",
+  "url": "https://doi.org/10.1038/s41591-026-04765-0"
+ },
+ {
   "yon": "olumsuz",
   "alan": "Kaçan tanı, uyarı yükü",
   "baslik": "Yaygın kullanılan sepsis uyarı sistemi hastaların üçte ikisini kaçırdı",

@@ -198,6 +198,21 @@
   "sonBasvuru": "2027-01-15"
  },
  {
+  "ad": "1. SABİT Sağlık Teknolojileri Sempozyumu",
+  "baslangic": "2027-03-27",
+  "bitis": "2027-03-27",
+  "sehir": "Eskişehir",
+  "ulke": "Türkiye",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka"
+  ],
+  "aciklama": "Öğrencilerin bilgisayar destekli tanı ve tedavi çalışmalarını sunduğu bir günlük sempozyum. Dinleyici katılımı herkese açık, kayıt gerekiyor.",
+  "url": "https://sabitesogu.org/sempozyum2027",
+  "sonBasvuru": "2027-01-14"
+ },
+ {
   "ad": "HIMSS27 Küresel Sağlık Konferansı ve Fuarı",
   "baslangic": "2027-04-05",
   "bitis": "2027-04-08",
