@@ -35,6 +35,7 @@ const terimler = [
   ["Karar destek sistemi", Y, "Hekime uyarı ya da öneri sunan yazılım. Kararı hekim verir."],
   ["Kişisel sağlık verisi", D, "Kişinin fiziksel ve ruhsal sağlığına ilişkin her türlü bilgi. KVKK’da özel nitelikli veri sayılır."],
   ["KVKK", D, "6698 sayılı Kişisel Verilerin Korunması Kanunu. Aynı kısaltma, kanunu uygulayan kurum için de kullanılır."],
+  ["Laparoskopi", R, "Karında açılan küçük deliklerden kamera ve ince aletlerle yapılan kapalı ameliyat. Robotik ameliyatlar çoğu zaman bu yöntemle karşılaştırılır."],
   ["Manşonsuz tansiyon ölçümü", G, "Kolu sıkan manşon olmadan, nabız dalgası gibi sinyallerden tansiyon tahmini."],
   ["MDR", D, "Avrupa Birliği Tıbbi Cihaz Tüzüğü (2017/745). Cihazların risk sınıfını ve kanıt yükümlülüklerini belirler."],
   ["Mikro robot", R, "Vücut içinde hareket edip ilaç taşıması ya da işlem yapması hedeflenen, milimetreden küçük robot. Çoğu araştırma aşamasındadır."],
