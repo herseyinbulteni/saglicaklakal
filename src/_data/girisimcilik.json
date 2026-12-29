@@ -119,6 +119,21 @@
     },
     {
       "tarih": "2026-12-16",
+      "sirket": "Amorphous",
+      "ulke": "Birleşik Krallık",
+      "tutar": "2,3 milyon dolar",
+      "tur": "Tohum öncesi",
+      "yatirimci": "Specialist VC ve Calm/Storm (eş lider), 30’dan fazla melek yatırımcı",
+      "aciklama": "Serbest metinle tutulan hasta kayıtlarını düzenli veriye çeviren yapay zekâ araçları geliştiriyor. Letonya’nın sağlık verileri üzerinde çalışıyor.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://htworld.co.uk/news/ai/oxford-startup-amorphous-raises-us2-3m-for-healthcare-ai-platform/",
+      "kaynak": "Health Tech World"
+    },
+    {
+      "tarih": "2026-12-16",
       "sirket": "SuperDial",
       "ulke": "ABD",
       "tutar": "38,5 milyon dolar",
@@ -261,13 +276,13 @@
       "tutar": "100 milyon dolara kadar",
       "tur": "Satın alma",
       "yatirimci": "Wolters Kluwer",
-      "aciklama": "Hastane kayıt sistemi içinde çalışan klinik karar destek yazılımı geliştiriyor. Bedelin 40 milyon doları peşin, kalanı başarı koşullu.",
+      "aciklama": "Hastane kayıt sistemi içinde çalışan klinik karar destek yazılımı geliştiriyor. Bedelin 40 milyon doları peşin, kalanı başarı koşullu. Satın alma 29 Aralık 2026’da tamamlandı.",
       "konular": [
         "yapay-zeka",
         "dijital-saglik"
       ],
       "url": "https://hitconsultant.net/2026/11/13/wolters-kluwer-to-acquire-ai-clinical-decision-support-platform-agilemd/",
-      "kaynak": "HIT Consultant"
+      "kaynak": "HIT Consultant, şirket duyurusu"
     },
     {
       "tarih": "2026-11-10",
@@ -1158,6 +1173,18 @@
       "url": "https://www.paradergi.com.tr/girisimcilik/2025/05/09/saglik-girisimcilerine-stratejik-destek"
     },
     {
+      "ad": "İTÜ Çekirdek Dijital Sağlık ve Yapay Zekâ 2027",
+      "ulke": "Türkiye",
+      "tur": "Hızlandırıcı",
+      "aciklama": "İTÜ Çekirdek’in 2027 hızlandırma dönemi, sağlıkta dijital ve yapay zekâ ürünü geliştiren girişimlere ayrı başvuru kolu açtı. Son başvuru 3 Ocak 2027.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://basvuru.itucekirdek.com/tr/discover/1/digitalhealthai",
+      "bitis": "2027-01-03"
+    },
+    {
       "ad": "Sağlık İnovasyonu Programı",
       "ulke": "Türkiye",
       "tur": "Hızlandırıcı",
@@ -1355,6 +1382,30 @@
       ],
       "url": "https://www.massrobotics.org/opportunities/healthcare-robotics-catalyst/",
       "bitis": "2026-12-31"
+    },
+    {
+      "ad": "Paratus Dijital Sağlık Hızlandırıcısı, 3. yıl",
+      "ulke": "ABD",
+      "tur": "Hibe ve destek",
+      "aciklama": "Salgın ve sağlık acillerine hazırlık için dijital çözüm geliştiren şirket ve akademisyenlere proje başına en fazla 200 bin dolar, hisse almadan. Son başvuru 15 Ocak 2027.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://matter.health/challenges/paratus-digital-health-accelerator-non-dilutive-funding-3/",
+      "bitis": "2027-01-15"
+    },
+    {
+      "ad": "Techstars Healthtech Pre-Accelerator 2027",
+      "ulke": "ABD",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Erken aşamadaki sağlık girişimlerinin kurucularına altı hafta çevrim içi eğitim ve mentorluk. 30-40 kurucu seçilecek, program 30 Mart’ta başlıyor. Son başvuru 26 Şubat 2027.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.techstars.com/techstars-healthtech-pre-accelerator",
+      "bitis": "2027-02-26"
     },
     {
       "ad": "Cure Orta Doğu Sağlık Hızlandırıcısı",
