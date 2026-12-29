@@ -4,7 +4,6 @@ ozet: Ankara’daki törenle 600 araç hizmete girdi. Yerli GÖKBEY helikopterin
 date: 2026-12-28T23:40:00+03:00
 kategori: dijital-saglik
 cizim: kalp
-manset: true
 foto:
   aciklama: "Sokakta duran, üzerinde T.C. Sağlık Bakanlığı ve 112 yazan beyaz kırmızı ambulans"
   yazi: "Batman’da görev yapan bir 112 ambulansı, Aralık 2023"
