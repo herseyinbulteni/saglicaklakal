@@ -4,7 +4,6 @@ ozet: 1 Ocak’ta yürürlüğe giren yönetmelik, sağlık tesislerine risk pua
 date: 2026-12-29T23:44:00+03:00
 kategori: dijital-saglik
 cizim: dosya
-manset: true
 foto:
   aciklama: "Beyaz önlüklü iki kadın, arkaları dönük biçimde bilgisayar ekranındaki tabloya bakıyor"
   yazi: "Bilgisayarda kayıt inceleyen sağlık çalışanları"
