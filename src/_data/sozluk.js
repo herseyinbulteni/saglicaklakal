@@ -54,6 +54,8 @@ const terimler = [
   ["Robotik bronkoskopi", R, "İnce bir kameranın robotla yönlendirilerek akciğerin dış bölgelerine ulaştırılması. Şüpheli lekelerden parça almak için kullanılır."],
   ["SaMD", D, "Tıbbi cihaz olarak yazılım. Kendi başına tanı ya da tedavi amacı taşıyan yazılımlar bu sınıfa girer."],
   ["Serbestlik derecesi", R, "Bir robot kolunun bağımsız olarak yapabildiği hareketlerin sayısı."],
+  ["Hemodiyaliz", D, "Böbreklerin süzemediği atıkların ve fazla suyun, kan bir makineden geçirilerek temizlenmesi."],
+  ["Meta-analiz", D, "Aynı soruyu araştıran çalışmaların sonuçlarını istatistikle birleştiren yöntem. Sonucun gücü, içine alınan çalışmaların niteliğine bağlıdır."],
   ["SpO2", G, "Kandaki oksijen doygunluğunun parmak ya da bilekten ışıkla yapılan tahmini."],
   ["Sosyal robot", R, "Yaşlı bakımı ya da çocuk hastalarla iletişim gibi alanlarda insanla etkileşim için tasarlanan robot."],
   ["Taban oranı", Y, "Bir hastalığın toplumdaki ya da incelenen gruptaki sıklığı. Test sonuçlarını yorumlarken hesaba katılması gerekir."],
