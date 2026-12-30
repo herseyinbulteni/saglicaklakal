@@ -211,6 +211,21 @@
     },
     {
       "tarih": "2026-12-03",
+      "sirket": "Roger Healthcare",
+      "ulke": "ABD",
+      "tutar": "30 milyon dolar",
+      "tur": "Seri A",
+      "yatirimci": "M13 (lider), SignalFire, Digital Health Venture Partners, Underdog Labs, Berkeley SkyDeck, Alumni Ventures",
+      "aciklama": "Evde bakım hemşirelerinin ziyaret notlarını yapay zekâyla hazırlıyor. Taslağı hemşire kontrol ediyor.",
+      "konular": [
+        "yapay-zeka",
+        "dijital-saglik"
+      ],
+      "url": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back",
+      "kaynak": "Şirket duyurusu"
+    },
+    {
+      "tarih": "2026-12-03",
       "sirket": "Antidote Health",
       "ulke": "ABD",
       "tutar": "200 milyon dolar",
@@ -224,6 +239,21 @@
       ],
       "url": "https://www.calcalistech.com/ctechnews/article/yrejivai5",
       "kaynak": "CTech"
+    },
+    {
+      "tarih": "2026-12-01",
+      "sirket": "Legion Health",
+      "ulke": "ABD",
+      "tutar": "17 milyon dolar",
+      "tur": "Seri A",
+      "yatirimci": "Nava Ventures (lider), Y Combinator, Alumni Ventures",
+      "aciklama": "Teksas’ta çevrim içi psikiyatri hizmeti veriyor. Utah’ta, durumu dengeli hastaların bazı reçetelerini yapay zekâ desteğiyle yenilemeyi deneyecek.",
+      "konular": [
+        "telesaglik",
+        "yapay-zeka"
+      ],
+      "url": "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
+      "kaynak": "Şirket duyurusu"
     },
     {
       "tarih": "2026-11-30",
@@ -1417,6 +1447,16 @@
       ],
       "url": "https://wewillcure.com/cure-by-deerfield-middle-east-accelerator",
       "bitis": "2027-01-08"
+    },
+    {
+      "ad": "Hub71+ Life Sciences",
+      "ulke": "Birleşik Arap Emirlikleri",
+      "tur": "Hızlandırıcı",
+      "aciklama": "Biyoteknoloji, tıbbi cihaz ve dijital sağlık girişimlerine 12 aylık program. Hisse karşılığı 250 bin dirhem nakit ve aynı tutarda hizmet desteği var, bir kurucunun Abu Dabi’ye taşınması bekleniyor. Eylül 2027 dönemi için son başvuru Şubat 2027.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.hub71.com/program/hub71-plus-life-sciences"
     },
     {
       "ad": "MedTech Innovator",

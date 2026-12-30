@@ -397,6 +397,20 @@
   "son": "2026-12"
  },
  {
+  "ad": "npj Digital Medicine",
+  "grup": "Bilimsel dergi",
+  "dil": "İngilizce",
+  "konular": [
+   "dijital-saglik",
+   "yapay-zeka",
+   "giyilebilir"
+  ],
+  "aciklama": "Tıpta yapay zekâ, sensör ve dijital araçların klinikte nasıl çalıştığını inceleyen hakemli, açık erişimli dergi.",
+  "hazirlayan": "Nature Portfolio",
+  "url": "https://www.nature.com/npjdigitalmed/",
+  "son": "2026-12"
+ },
+ {
   "ad": "Frontiers in Robotics and AI",
   "grup": "Bilimsel dergi",
   "dil": "İngilizce",

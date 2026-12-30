@@ -268,5 +268,15 @@
   "calisma": "van den Kroonenberg ve ark., The Lancet Digital Health, 2026",
   "tur": "Gözlemsel çalışma",
   "url": "https://doi.org/10.1016/j.landig.2026.101076"
+ },
+ {
+  "yon": "karma",
+  "alan": "Cihaz izni ve kanıt",
+  "baslik": "FDA izinli 1.357 yapay zekâ cihazının yalnızca üçünde hastaya etkisi araştırılmış",
+  "bulgu": "Cihazların 34’ü kayıtlı ileriye dönük bir araştırmayla eşleşti. Ölüm, hastalık ya da yeniden yatış gibi hasta sonuçlarına bakan çalışma üç cihazda bulundu.",
+  "sinir": "Bu, öteki cihazların yararsız olduğunu göstermez. Tarama 5 Aralık 2025’e kadarki izinleri ve erişilebilen kayıtları kapsıyor.",
+  "calisma": "Abulibdeh ve ark., PLOS Digital Health, 2026",
+  "tur": "Sistematik derleme",
+  "url": "https://doi.org/10.1371/journal.pdig.0001597"
  }
 ]
