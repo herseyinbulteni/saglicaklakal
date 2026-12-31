@@ -1,0 +1,526 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="jdb70330" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style superscripted?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Diabetes</journal-id><journal-id journal-id-type="iso-abbrev">J Diabetes</journal-id><journal-id journal-id-type="pmc-domain-id">4201</journal-id><journal-id journal-id-type="pmc-domain">jdiabetes</journal-id><journal-id journal-id-type="nlm-id">101504326</journal-id><journal-id journal-id-type="publisher-id">JDB</journal-id><journal-title-group><journal-title>Journal of Diabetes</journal-title></journal-title-group><issn pub-type="ppub">1753-0393</issn><issn pub-type="epub">1753-0407</issn><?publisher_abbrev blackwell?><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13918232</article-id><article-id pub-id-type="pmcid-ver">PMC13918232.1</article-id><article-id pub-id-type="pmcaid">13918232</article-id><article-id pub-id-type="pmcaiid">13918232</article-id><article-id pub-id-type="pmid">43252336</article-id><article-id pub-id-type="doi">10.1111/1753-0407.70330</article-id><article-id pub-id-type="publisher-id">JDB70330</article-id><article-id pub-id-type="other">3697244</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Multimodal Wearable Physiologic Signals for Identification of Hypoglycemia and Hyperglycemia in Adults With Type 1 Diabetes: A Prospective Multicenter Study</article-title></title-group><contrib-group><contrib id="jdb70330-cr-0001" contrib-type="author"><name name-style="western"><surname>Hu</surname><given-names initials="X">Xiaodan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1070-9676</contrib-id><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70330-cr-0002" contrib-type="author"><name name-style="western"><surname>Hong</surname><given-names initials="S">Shenda</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7521-5127</contrib-id><xref rid="jdb70330-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jdb70330-cr-0003" contrib-type="author"><name name-style="western"><surname>Tang</surname><given-names initials="Y">Yong</given-names></name><xref rid="jdb70330-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jdb70330-cr-0004" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="S">Shuchun</given-names></name><xref rid="jdb70330-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jdb70330-cr-0005" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="J">Jie</given-names></name><xref rid="jdb70330-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="jdb70330-cr-0006" contrib-type="author"><name name-style="western"><surname>Cai</surname><given-names initials="X">Xiaoling</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7881-0543</contrib-id><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70330-cr-0007" contrib-type="author"><name name-style="western"><surname>Zhu</surname><given-names initials="Y">Yu</given-names></name><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70330-cr-0008" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="M">Mingxia</given-names></name><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70330-cr-0009" contrib-type="author"><name name-style="western"><surname>Yin</surname><given-names initials="S">Sai</given-names></name><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70330-cr-0010" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="J">Juan</given-names></name><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70330-cr-0011" contrib-type="author"><name name-style="western"><surname>Huo</surname><given-names initials="Y">Yongran</given-names></name><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jdb70330-cr-0012" contrib-type="author" corresp="yes"><name name-style="western"><surname>Liu</surname><given-names initials="W">Wei</given-names></name><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>liuwei03@bjmu.edu.cn</email></address></contrib><contrib id="jdb70330-cr-0013" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ji</surname><given-names initials="L">Linong</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1305-1598</contrib-id><xref rid="jdb70330-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jdb70330-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jdb70330-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><address><email>jiln@bjmu.edu.cn</email></address></contrib></contrib-group><aff id="jdb70330-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology and Metabolism</named-content>
+<institution>Peking University People's Hospital</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70330-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Beijing Key Laboratory of Innovative Drug and Device Translation in Endocrine and Metabolic Diseases</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70330-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>National Institute of Health Data Science at Peking University, Peking University Health Science Center</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><aff id="jdb70330-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Endocrinology</named-content>
+<institution>Hebei General Hospital</institution>
+<city>Shijiazhuang</city>
+<named-content content-type="country-part">Hebei</named-content>
+<country country="CN">China</country>
+</aff><aff id="jdb70330-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Huawei Device Co., Ltd</institution>
+<city>Dongguan</city>
+<named-content content-type="country-part">Guangdong</named-content>
+<country country="CN">China</country>
+</aff><aff id="jdb70330-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<institution>Peking University Diabetes Center</institution>
+<city>Beijing</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Wei Liu (<email>liuwei03@bjmu.edu.cn</email>)<break/>
+Linong Ji (<email>jiln@bjmu.edu.cn</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>29</day><month>12</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>1</month><year>2027</year></pub-date><volume>19</volume><issue seq="121">1</issue><issue-id pub-id-type="pmc-issue-id">527988</issue-id><issue-id pub-id-type="doi">10.1111/jdb.v19.1</issue-id><elocation-id>e70330</elocation-id><history>
+<date date-type="rev-recd"><day>15</day><month>9</month><year>2026</year></date>
+<date date-type="received"><day>15</day><month>9</month><year>2026</year></date>
+<date date-type="accepted"><day>13</day><month>12</month><year>2026</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>29</day><month>12</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>30</day><month>12</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-30 02:44:49.600"><day>30</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Journal of Diabetes</italic> published by Ruijin Hospital, Shanghai JiaoTong University School of Medicine and John Wiley &amp; Sons Australia, Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JDB-19-e70330.pdf"><?pdf-name JDB-19-e70330.pdf?><?pdf-size 3100472?><?pdf-md5 37592ee430b24146efc0c2ccd4372675?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:e00b/13918232/37592ee430b2/JDB-19-e70330.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JDB-19-e70330.pdf"/><abstract><title>ABSTRACT</title><sec id="jdb70330-sec-0001"><title>Background</title><p>Accurate identification of hypoglycemia and hyperglycemia is important for people with Type 1 diabetes (T1D). Although continuous glucose monitoring (CGM) is standard, challenges regarding invasiveness and long‐term sustainability persist.</p></sec><sec id="jdb70330-sec-0002"><title>Methods</title><p>In this multicenter prospective study, we integrated 14 days of free‐living data from CGM (SIBIONICS GS1) and wearable device (HUAWEI WATCH D) to develop personalized machine learning models for dysglycemia identification. Personalized LightGBM binary classifiers were developed separately to identify hypoglycemia (glucose &lt; 70 mg/dL, ≥ 15 min) and hyperglycemia (glucose &gt; 250 mg/dL, ≥ 15 min), utilizing signals including heart rate, heart rate variability (R‐R intervals), blood oxygen saturation, body temperature, physical activity, and sleep states.</p></sec><sec id="jdb70330-sec-0003"><title>Results</title><p>Among 85 participants (39% men; mean age 44.9 years; median diabetes duration 8.5 years), hypoglycemia identification models achieved a mean area under the receiver operating characteristic curve (AUROC) of 0.705 (95% CI, 0.666–0.744), accuracy of 0.687 (95% CI, 0.643–0.731), sensitivity of 0.632 (95% CI, 0.565–0.698), and specificity of 0.693 (95% CI, 0.647–0.740). Hyperglycemia identification models achieved a mean AUROC of 0.734 (95% CI, 0.700–0.768), accuracy of 0.701 (95% CI, 0.666–0.735), sensitivity of 0.709 (95% CI, 0.643–0.775), and specificity of 0.692 (95% CI, 0.655–0.728). SHAP analyses confirmed the individualized contribution of wearable features to model outputs.</p></sec><sec id="jdb70330-sec-0004"><title>Conclusion</title><p>These findings support the potential role of wearable‐based, noninvasive, individualized dysglycemia identification as a complement to existing glucose monitoring strategies.</p></sec></abstract><abstract abstract-type="highlights" id="jdb70330-abs-5002"><title>Highlights</title><p>
+<list list-type="bullet" id="jdb70330-list-0001"><list-item id="jdb70330-li-0001"><p>Personalized wearable‐based models identified hypoglycemia and hyperglycemia in free‐living adults with T1D.</p></list-item><list-item id="jdb70330-li-0002"><p>Mean AUROCs reached 0.705 for hypoglycemia and 0.734 for hyperglycemia.</p></list-item><list-item id="jdb70330-li-0003"><p>SHAP revealed individualized wearable signatures of dysglycemia.</p></list-item></list>
+</p></abstract><abstract abstract-type="graphical"><p>Personalized machine learning models using multimodal wearable data identified hypoglycemia and hyperglycemia in 85 adults with T1D, achieving mean AUROCs of 0.705 and 0.734, respectively. These findings support wearable‐based dysglycemia identification as a noninvasive complement to continuous glucose monitoring.<boxed-text position="anchor" content-type="graphic" id="jdb70330-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JDB-19-e70330-g002.webp"><?image-name JDB-19-e70330-g002.webp?><?image-size 12506?><?image-md5 0df5e76918eeff2f34ea2d31c467c5e7?><?image-image-server-status NEVER_LOAD?><?image-original-height 157?><?image-original-width 390?><?image-scaled-height 157?><?image-scaled-width 390?><?image-cloudpmc-urn urn:cdn:blobs/e00b/13918232/0df5e76918ee/JDB-19-e70330-g002.webp?></graphic></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jdb70330-kwd-0001">dysglycemia</kwd><kwd id="jdb70330-kwd-0002">machine learning</kwd><kwd id="jdb70330-kwd-0003">physiologic signals</kwd><kwd id="jdb70330-kwd-0004">Type 1 diabetes</kwd><kwd id="jdb70330-kwd-0005">wearable devices</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Noncommunicable Chronic Diseases‐National Science and Technology Major Project</institution></institution-wrap>
+</funding-source><award-id>2025ZD0549400, 2025ZD0549401</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Peking University People's Hospital Scientific Research Development Funds</institution></institution-wrap>
+</funding-source><award-id>RDL2023‐02</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>2024 National Clinical Key Specialty Construction Program of China (Department of Endocrinology, Peking University People's Hospital) with support from the central government budget</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="4"/><table-count count="2"/><page-count count="10"/><word-count count="5700"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January 2027</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.9.1 mode:remove_FC converted:29.12.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="jdb70330-body-0001"><sec id="jdb70330-sec-0005"><label>1</label><title>Introduction</title><p>Type 1 diabetes (T1D) is characterized by absolute insulin deficiency, resulting in loss of physiologic glucose regulation and substantial glycemic variability. Although lifelong exogenous insulin therapy is required, subcutaneous insulin delivery cannot fully replicate endogenous, moment‐to‐moment insulin secretion. In free‐living conditions, insulin requirements vary with meals, physical activity, illness, stress, and sleep, and insulin dosing must be repeatedly adjusted to meet these changing demands. Consequently, excursions into both hypoglycemia and hyperglycemia are common, making reliable detection of dysglycemia essential for safety and treatment optimization.</p><p>Continuous glucose monitoring (CGM) has transformed T1D care and has been associated with improved glycemic outcomes in randomized clinical trials [<xref rid="jdb70330-bib-0001" ref-type="bibr">1</xref>]. CGM requires sensor insertion, and sustained use may be limited by access, cost, adherence challenges, and skin reactions [<xref rid="jdb70330-bib-0002" ref-type="bibr">2</xref>]. Accordingly, noninvasive approaches to detect hypoglycemia and hyperglycemia remain clinically important, particularly for individuals who cannot initiate or maintain CGM.</p><p>Leveraging the advantages of noninvasive and continuous monitoring of multimodal physiological signals, commercially available wrist‐worn wearable devices have demonstrated significant potential in disease diagnosis and the prediction of laboratory measurements [<xref rid="jdb70330-bib-0003" ref-type="bibr">3</xref>, <xref rid="jdb70330-bib-0004" ref-type="bibr">4</xref>, <xref rid="jdb70330-bib-0005" ref-type="bibr">5</xref>, <xref rid="jdb70330-bib-0006" ref-type="bibr">6</xref>, <xref rid="jdb70330-bib-0007" ref-type="bibr">7</xref>]. Given the biologically plausible associations among heart rate, heart rate variability, oxygen saturation, body temperature, physical activity, and sleep‐related parameters, wearable devices may serve as a viable alternative to CGM for glucose management. Prior work has explored hypoglycemia detection using data from both smartwatches and wrist‐worn wearable sensors, demonstrating feasibility while underscoring key challenges such as substantial interindividual heterogeneity in physiologic responses and noisy, context‐dependent measurements in free‐living conditions [<xref rid="jdb70330-bib-0008" ref-type="bibr">8</xref>]. Moreover, much of the existing literature has focused on hypoglycemia detection or warning rather than unified models that jointly distinguish hypoglycemia, euglycemia, and hyperglycemia in free‐living conditions [<xref rid="jdb70330-bib-0009" ref-type="bibr">9</xref>]. Such models may improve clinical utility and, in future work, could potentially support insulin dose adjustment.</p><p>To address these gaps, we conducted a prospective, multicenter study in adults with T1D under free‐living conditions, using CGM as the reference standard and a commercially available wrist‐worn wearable to capture physiologic signals. We aimed to develop and evaluate wearable‐based models to identify glycemic status across hypoglycemia, euglycemia, and hyperglycemia, and to assess whether this noninvasive approach could complement existing glucose monitoring strategies for individuals who cannot initiate or sustain CGM use.</p></sec><sec sec-type="materials-and-methods" id="jdb70330-sec-0006"><label>2</label><title>Materials and Methods</title><sec id="jdb70330-sec-0007"><label>2.1</label><title>Study Design and Data Source</title><p>This prospective, multicenter study (ChiCTR Registration No. ChiCTR2500111914) was conducted at Peking University People's Hospital (Cohort 1) and Hebei General Hospital (Cohort 2) between November 2023 and November 2025. A total of 107 patients with T1D were recruited (Figure <xref rid="jdb70330-fig-0001" ref-type="fig">1</xref>). The study was approved by the Institutional Review Board of Peking University People's Hospital (IRB No. 2023PHB283‐004) and conducted in accordance with the Declaration of Helsinki. Informed consent was obtained from the participants.</p><fig position="float" fig-type="FIGURE" id="jdb70330-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Participant flow and model development. From November 2023 to November 2025, 107 adults with type 1 diabetes (T1D) were enrolled from Peking University People's Hospital (<italic toggle="yes">n</italic> = 92) and Hebei General Hospital (<italic toggle="yes">n</italic> = 15). Twenty‐two participants were excluded (unsuitable for continuous glucose monitoring [CGM], <italic toggle="yes">n</italic> = 1; poor wrist‐worn wearable device data, <italic toggle="yes">n</italic> = 21), leaving 85 participants. Personalized identification models were developed separately for hypoglycemia and hyperglycemia. For the hypoglycemia model, 14 participants with no hypoglycemic events in either the training or test set were excluded, leaving 71 participants. For the hyperglycemia model, 25 participants with no hyperglycemic events in either the training or test set were excluded, leaving 60 participants. CGM, continuous glucose monitoring; T1D, type 1 diabetes.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JDB-19-e70330-g004.webp"><?image-name JDB-19-e70330-g004.webp?><?image-size 29180?><?image-md5 5dc352b96f13a705007b868e77892b14?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 599?><?image-original-width 1064?><?image-scaled-height 599?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/e00b/13918232/5dc352b96f13/JDB-19-e70330-g004.webp?><?thumb-name JDB-19-e70330-g004.gif?><?thumb-size 3840?><?thumb-md5 7492d87346b6687f3394fffd4acf956a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 113?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/e00b/13918232/7492d87346b6/JDB-19-e70330-g004.gif?></graphic></fig><p>T1D was diagnosed clinically and confirmed by two endocrinologists who independently reviewed medical records, including presentation at diagnosis, treatment course, and available laboratory testing. The diagnosis was based on typical clinical features of autoimmune insulin‐deficient diabetes and a sustained requirement for insulin therapy. In patients who were negative for islet autoantibodies, the diagnosis was supported by initiation of insulin at diagnosis or within 6 months after diagnosis and continued uninterrupted thereafter, consistent with persistent insulin dependence. After excluding patients with severe comorbidities or intolerance to study devices (Supplementary <xref rid="jdb70330-supitem-0001" ref-type="supplementary-material">Method</xref>), 85 participants were enrolled.</p><p>At the outpatient department, participants were placed with a continuous glucose monitor (CGM; SIBIONICS GS1) and a commercially available wrist‐worn wearable device (HUAWEI WATCH D) and then returned to their usual daily routines, with no protocol‐mandated restrictions on diet, physical activity, or lifestyle during data collection. Under free‐living conditions, glycemic data and multimodal physiologic indicators were continuously collected for 14 days.</p><p>Wearable physiologic signals were continuously captured by the HUAWEI WATCH D with modality‐specific sampling rates, including high‐frequency R‐R intervals derived from photoplethysmography (100 Hz), body temperature every 20 seconds, and once‐per‐minute measurements of heart rate, oxygen saturation, physical activity, and sleep states. CGM interstitial glucose values were recorded every 5 minutes in parallel.</p></sec><sec id="jdb70330-sec-0008"><label>2.2</label><title>Outcome and Feature Engineering</title><p>Raw CGM glucose data and wearable physiologic signals were cleaned by removing duplicates and implausible values. Sampling frequencies varied by signal, as shown in Supplementary Table <xref rid="jdb70330-supitem-0001" ref-type="supplementary-material">1</xref>, so all data streams were aligned to a 1‐minute resolution. CGM glucose values were interpolated from 5‐minute to 1‐minute intervals, and body temperature was summarized to 1‐minute intervals using windowed averages.</p><p>We developed separate binary classification models for hypoglycemia and hyperglycemia. Hypoglycemia was defined as glucose levels less than 70 mg/dL sustained for at least 15 minutes. Hyperglycemia was defined as glucose levels greater than 250 mg/dL sustained for more than 15 minutes [<xref rid="jdb70330-bib-0010" ref-type="bibr">10</xref>].</p><p>Overall, 51 features were derived from wearable data using a 30‐minute look‐back window updated every minute, as listed in Supplementary Table <xref rid="jdb70330-supitem-0001" ref-type="supplementary-material">1</xref>. These features summarized recent physiologic status and behavior, including heart rate, oxygen saturation, body temperature, and measures of activity and sleep. Heart rate variability features were derived from R‐R interval data using standard time‐domain and frequency‐domain metrics implemented in the hrvanalysis package (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://aura-healthcare.github.io/hrv-analysis" ext-link-type="uri">https://aura‐healthcare.github.io/hrv‐analysis</ext-link>). In the frequency domain, very low frequency (VLF) power reflects slower oscillatory components associated with intrinsic cardiac rhythms and predominantly sympathetic modulation, whereas high frequency (HF) power captures rapid beat‐to‐beat variability largely driven by parasympathetic activity [<xref rid="jdb70330-bib-0011" ref-type="bibr">11</xref>].</p><p>For other physiologic signals, such as heart rate, oxygen saturation, and body temperature, we calculated descriptive summary features within each time window. For physical activity and sleep, we included both momentary states and cumulative measures over the look‐back window. Activity and sleep were modeled as device‐defined categorical states. Sleep states were categorized as awake, nap, rapid eye movement (REM) sleep, light sleep, and deep sleep. Physical activity states were categorized as sedentary, other, walking, climbing, and running. Cumulative metrics included the proportion of time spent in each sleep state, the percentage of time in active states, and the total steps, distance, and vertical ascent accumulated over the look‐back window. To account for circadian influences on glucose variation, time‐of‐day features were encoded using sine and cosine transformations [<xref rid="jdb70330-bib-0012" ref-type="bibr">12</xref>].</p></sec><sec id="jdb70330-sec-0009"><label>2.3</label><title>Model Development and Interpretation</title><p>To develop personalized models for identifying hypoglycemia and hyperglycemia in patients with T1D, the data were partitioned chronologically. The first 70% of days were used for model training, and the remaining 30% for testing. Participants without any hypoglycemic events in either the training or test period were excluded from hypoglycemia analyses (<italic toggle="yes">n</italic> = 14), and participants without any hyperglycemic events in either period were excluded from hyperglycemia analyses (<italic toggle="yes">n</italic> = 25). Because data were collected longitudinally, observations with missing values were excluded rather than imputed.</p><p>Models were developed using the LightGBM algorithm, with class weights inversely proportional to class frequencies to address outcome imbalance. Hyperparameters were tuned using randomized search with 3‐fold cross‐validation. Model performance was assessed using the area under the receiver operating characteristic curve (AUROC), accuracy, sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), and F1 score. To examine the contribution of multimodal physiologic indicators to model predictions, we used SHapley Additive exPlanations (SHAP) analyses and generated SHAP beeswarm plots to summarize feature effects [<xref rid="jdb70330-bib-0013" ref-type="bibr">13</xref>]. Documentation for LightGBM and SHAP is available at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://lightgbm.readthedocs.io" ext-link-type="uri">https://lightgbm.readthedocs.io</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/slundberg/shap" ext-link-type="uri">https://github.com/slundberg/shap</ext-link>.</p></sec><sec id="jdb70330-sec-0010"><label>2.4</label><title>Statistical Analysis</title><p>Descriptive statistics were used to summarize the characteristics of participants. For continuous variables, normally distributed variables were reported as mean (SD), while skewed distributed variables were reported as median (IQR). Categorical variables were expressed as frequencies (percentages). Inter‐cohort differences were evaluated using the <italic toggle="yes">t</italic>‐test or Mann–Whitney <italic toggle="yes">U</italic>‐test for continuous variables and the chi‐square test for categorical variables. Spearman correlation analysis was employed to evaluate the relationship between multimodal physiologic features and glucose fluctuations, with the results visualized as a heatmap. Statistical analysis was performed using SPSS 31.0 and Python 3.7.7.</p></sec></sec><sec sec-type="results" id="jdb70330-sec-0011"><label>3</label><title>Results</title><sec id="jdb70330-sec-0012"><label>3.1</label><title>Characteristics of the Participants in Two Cohorts</title><p>In this prospective, multicenter study, 85 patients with T1D were included, including 76 from Cohort 1 (Peking University People's Hospital) and 9 from Cohort 2 (Hebei General Hospital). Overall, 33 participants (39%) were male. The mean (SD) age was 44.9 (14.4) years, and the median (IQR) diabetes duration was 8.5 (10.8) years. Most participants received multiple daily injections (63 [83%] in Cohort 1 and 9 [100%] in Cohort 2), and the remainder received continuous subcutaneous insulin infusion (13 [17%] in Cohort 1 and 0 in Cohort 2). Concomitant oral antidiabetic therapy was used by 23 participants (30%) in Cohort 1 and 4 participants (44%) in Cohort 2. During the 14‐day monitoring period, the median percentages of time with hypoglycemia (&lt; 70 mg/dL) and hyperglycemia (&gt; 250 mg/dL) were 5.0% and 3.7%, respectively (Table <xref rid="jdb70330-tbl-0001" ref-type="table">1</xref>).</p><table-wrap position="float" id="jdb70330-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Characteristics of patients with T1D in two cohorts.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Characteristics</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total (<italic toggle="yes">N</italic> = 85)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Cohort 1 (<italic toggle="yes">N</italic> = 76)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Cohort 2 (<italic toggle="yes">N</italic> = 9)</th><th align="center" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+<xref rid="jdb70330-note-0002" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Sex, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.997</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Male</td><td align="center" valign="top" rowspan="1" colspan="1">33 (39)</td><td align="center" valign="top" rowspan="1" colspan="1">29 (38)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (44)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Female</td><td align="center" valign="top" rowspan="1" colspan="1">52 (61)</td><td align="center" valign="top" rowspan="1" colspan="1">47 (62)</td><td align="center" valign="top" rowspan="1" colspan="1">5 (56)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Age (years), mean (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">45 (14)</td><td align="center" valign="top" rowspan="1" colspan="1">45 (15)</td><td align="center" valign="top" rowspan="1" colspan="1">41 (14)</td><td align="center" valign="top" rowspan="1" colspan="1">0.356</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diabetes duration (years), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">8.5 (10.8)</td><td align="center" valign="top" rowspan="1" colspan="1">9.0 (11.0)</td><td align="center" valign="top" rowspan="1" colspan="1">5.5 (12.5)</td><td align="center" valign="top" rowspan="1" colspan="1">0.460</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">BMI (kg/m<sup>2</sup>), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">21.6 (4.0)</td><td align="center" valign="top" rowspan="1" colspan="1">21.9 (3.8)</td><td align="center" valign="top" rowspan="1" colspan="1">18.5 (5.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0.019</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Insulin therapy, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1"/><td align="center" valign="top" rowspan="1" colspan="1">0.391</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">MDI</td><td align="center" valign="top" rowspan="1" colspan="1">72 (85)</td><td align="center" valign="top" rowspan="1" colspan="1">63 (83)</td><td align="center" valign="top" rowspan="1" colspan="1">9 (100)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">CSII</td><td align="center" valign="top" rowspan="1" colspan="1">13 (15)</td><td align="center" valign="top" rowspan="1" colspan="1">13 (17)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0)</td><td align="center" valign="top" rowspan="1" colspan="1"/></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Oral antidiabetic drug, <italic toggle="yes">n</italic> (%)</td><td align="center" valign="top" rowspan="1" colspan="1">27 (32)</td><td align="center" valign="top" rowspan="1" colspan="1">23 (30)</td><td align="center" valign="top" rowspan="1" colspan="1">4 (44)</td><td align="center" valign="top" rowspan="1" colspan="1">0.627</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">SBP (mmHg), mean (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">125.6 (21.3)</td><td align="center" valign="top" rowspan="1" colspan="1">128.8 (21.0)</td><td align="center" valign="top" rowspan="1" colspan="1">117.9 (21.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.202</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">DBP (mmHg), mean (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">74.7 (11.0)</td><td align="center" valign="top" rowspan="1" colspan="1">72.5 (11.1)</td><td align="center" valign="top" rowspan="1" colspan="1">80.1 (9.4)</td><td align="center" valign="top" rowspan="1" colspan="1">0.079</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">A1c (%), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">8.0 (1.8)</td><td align="center" valign="top" rowspan="1" colspan="1">7.8 (2.0)</td><td align="center" valign="top" rowspan="1" colspan="1">9.6 (3.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.014</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">FPG (mg/dL), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">143.5 (83.8)</td><td align="center" valign="top" rowspan="1" colspan="1">142.7 (79.8)</td><td align="center" valign="top" rowspan="1" colspan="1">177.7 (118.3)</td><td align="center" valign="top" rowspan="1" colspan="1">0.760</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fasting C‐peptide (ng/mL), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">0.2 (0.4)</td><td align="center" valign="top" rowspan="1" colspan="1">0.2 (0.5)</td><td align="center" valign="top" rowspan="1" colspan="1">0.1 (0.4)</td><td align="center" valign="top" rowspan="1" colspan="1">0.586</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fasting insulin (uIU/mL), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">2.6 (2.9)</td><td align="center" valign="top" rowspan="1" colspan="1">2.5 (2.7)</td><td align="center" valign="top" rowspan="1" colspan="1">3.5 (9.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.237</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">eGFR (mL/min/1.73 m<sup>2</sup>), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">107.5 (17.6)</td><td align="center" valign="top" rowspan="1" colspan="1">106.8 (20.2)</td><td align="center" valign="top" rowspan="1" colspan="1">119.9 (29.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0.051</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">UACR (mg/g), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">6.1 (7.0)</td><td align="center" valign="top" rowspan="1" colspan="1">6.2 (6.7)</td><td align="center" valign="top" rowspan="1" colspan="1">6.0 (49.5)</td><td align="center" valign="top" rowspan="1" colspan="1">0.636</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Total cholesterol (mg/dL), mean (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">187.5 (38.8)</td><td align="center" valign="top" rowspan="1" colspan="1">187.0 (38.7)</td><td align="center" valign="top" rowspan="1" colspan="1">191.9 (42.0)</td><td align="center" valign="top" rowspan="1" colspan="1">0.735</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Triglyceride (mg/dL), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">71.2 (35.6)</td><td align="center" valign="top" rowspan="1" colspan="1">69.9 (35.2)</td><td align="center" valign="top" rowspan="1" colspan="1">78.8 (33.6)</td><td align="center" valign="top" rowspan="1" colspan="1">0.241</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">HDL‐C (mg/dL), mean (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">61.9 (15.3)</td><td align="center" valign="top" rowspan="1" colspan="1">62.2 (14.5)</td><td align="center" valign="top" rowspan="1" colspan="1">59.2 (23.1)</td><td align="center" valign="top" rowspan="1" colspan="1">0.747</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">LDL‐C (mg/dL), mean (SD)</td><td align="center" valign="top" rowspan="1" colspan="1">107.5 (33.5)</td><td align="center" valign="top" rowspan="1" colspan="1">106.9 (32.8)</td><td align="center" valign="top" rowspan="1" colspan="1">112.1 (40.3)</td><td align="center" valign="top" rowspan="1" colspan="1">0.703</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Diabetic complications, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diabetic retinopathy</td><td align="center" valign="top" rowspan="1" colspan="1">5 (6)</td><td align="center" valign="top" rowspan="1" colspan="1">3 (4)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (22)</td><td align="center" valign="top" rowspan="1" colspan="1">0.146</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diabetic nephropathy</td><td align="center" valign="top" rowspan="1" colspan="1">3 (4)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (3)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (11)</td><td align="center" valign="top" rowspan="1" colspan="1">0.728</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Diabetic peripheral neuropathy</td><td align="center" valign="top" rowspan="1" colspan="1">19 (22)</td><td align="center" valign="top" rowspan="1" colspan="1">17 (22)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (22)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td></tr><tr><td align="left" colspan="5" valign="top" rowspan="1">Comorbidities, <italic toggle="yes">n</italic> (%)</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Hypertension</td><td align="center" valign="top" rowspan="1" colspan="1">9 (11)</td><td align="center" valign="top" rowspan="1" colspan="1">8 (11)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (11)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Coronary heart disease</td><td align="center" valign="top" rowspan="1" colspan="1">2 (2)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (3)</td><td align="center" valign="top" rowspan="1" colspan="1">0 (0)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Cerebral vascular disease</td><td align="center" valign="top" rowspan="1" colspan="1">3 (4)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (3)</td><td align="center" valign="top" rowspan="1" colspan="1">1 (11)</td><td align="center" valign="top" rowspan="1" colspan="1">0.728</td></tr><tr><td align="left" style="padding-left:10%" valign="top" rowspan="1" colspan="1">Hyperlipidemia</td><td align="center" valign="top" rowspan="1" colspan="1">23 (27)</td><td align="center" valign="top" rowspan="1" colspan="1">21 (28)</td><td align="center" valign="top" rowspan="1" colspan="1">2 (22)</td><td align="center" valign="top" rowspan="1" colspan="1">1.000</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoglycemia ratio (%), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">5.0 (6.4)</td><td align="center" valign="top" rowspan="1" colspan="1">4.9 (6.4)</td><td align="center" valign="top" rowspan="1" colspan="1">6.8 (8.2)</td><td align="center" valign="top" rowspan="1" colspan="1">0.311</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hyperglycemia ratio (%), median (IQR)</td><td align="center" valign="top" rowspan="1" colspan="1">3.7 (8.3)</td><td align="center" valign="top" rowspan="1" colspan="1">3.3 (7.4)</td><td align="center" valign="top" rowspan="1" colspan="1">15.0 (26.6)</td><td align="center" valign="top" rowspan="1" colspan="1">0.002</td></tr></tbody></table><table-wrap-foot id="jdb70330-ntgp-0001"><fn id="jdb70330-note-0001"><p>Abbreviations: BMI, body mass index; CSII, continuous subcutaneous insulin infusion; DBP, diastolic blood pressure; eGFR, estimated glomerular filtration rate; FPG, fasting plasma glucose; HDL‐C, high‐density lipoprotein cholesterol; LDL‐C, low‐density lipoprotein cholesterol; MDI, multiple daily injection; SBP, systolic blood pressure; UACR, urine albumin‐to‐creatinine ratio.</p></fn><fn id="jdb70330-note-0002"><label>
+<sup>a</sup>
+</label><p>Comparison between participants from Cohort 1 and Cohort 2 with <italic toggle="yes">t</italic>‐test or Mann–Whitney <italic toggle="yes">U</italic>‐test for continuous variables and the chi‐square test for categorical variables.</p></fn></table-wrap-foot></table-wrap></sec><sec id="jdb70330-sec-0013"><label>3.2</label><title>Feature Correlation</title><p>Correlations between multimodal physiologic features and glucose fluctuations varied across participants, indicating substantial interindividual heterogeneity. Several features demonstrated participant‐specific directions and magnitudes of association with glucose, whereas others showed consistently weak correlations across most participants (Supplementary Figure <xref rid="jdb70330-supitem-0001" ref-type="supplementary-material">1</xref>).</p></sec><sec id="jdb70330-sec-0014"><label>3.3</label><title>Identification Model for Hypoglycemic Events</title><p>Among participants with hypoglycemic events present in both the training and test sets, 71 individuals with T1D were included to develop individualized hypoglycemia identification models. Across the 71 models, mean performance was as follows: AUROC, 0.705 (95% CI, 0.666–0.744); accuracy, 0.687 (95% CI, 0.643–0.731); sensitivity, 0.632 (95% CI, 0.565–0.698); and specificity, 0.693 (95% CI, 0.647–0.740) (Table <xref rid="jdb70330-tbl-0002" ref-type="table">2</xref>). To characterize the contribution of multimodal physiologic indicators to model output, SHAP values were examined. Across participants, time‐related features contributed the largest share of model importance, followed by RRI‐derived measures, body temperature, heart rate, oxygen saturation, sleep, and physical activity features (Figure <xref rid="jdb70330-fig-0002" ref-type="fig">2A</xref>).</p><table-wrap position="float" id="jdb70330-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Model performance for identifying hypoglycemic and hyperglycemic events.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1"/><th align="center" valign="bottom" rowspan="1" colspan="1">Accuracy</th><th align="center" valign="bottom" rowspan="1" colspan="1">Sensitivity</th><th align="center" valign="bottom" rowspan="1" colspan="1">Specificity</th><th align="center" valign="bottom" rowspan="1" colspan="1">PPV</th><th align="center" valign="bottom" rowspan="1" colspan="1">NPV</th><th align="center" valign="bottom" rowspan="1" colspan="1">F1</th><th align="center" valign="bottom" rowspan="1" colspan="1">AUROC</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Hypoglycemia model</td><td align="center" valign="top" rowspan="1" colspan="1">0.687 (0.643–0.731)</td><td align="center" valign="top" rowspan="1" colspan="1">0.632 (0.565–0.698)</td><td align="center" valign="top" rowspan="1" colspan="1">0.693 (0.647–0.740)</td><td align="center" valign="top" rowspan="1" colspan="1">0.134 (0.109–0.159)</td><td align="center" valign="top" rowspan="1" colspan="1">0.925 (0.885–0.965)</td><td align="center" valign="top" rowspan="1" colspan="1">0.204 (0.170–0.237)</td><td align="center" valign="top" rowspan="1" colspan="1">0.705 (0.666–0.744)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hyperglycemia model</td><td align="center" valign="top" rowspan="1" colspan="1">0.701 (0.666–0.735)</td><td align="center" valign="top" rowspan="1" colspan="1">0.709 (0.643–0.775)</td><td align="center" valign="top" rowspan="1" colspan="1">0.692 (0.655–0.728)</td><td align="center" valign="top" rowspan="1" colspan="1">0.194 (0.148–0.240)</td><td align="center" valign="top" rowspan="1" colspan="1">0.948 (0.930–0.966)</td><td align="center" valign="top" rowspan="1" colspan="1">0.271 (0.218–0.324)</td><td align="center" valign="top" rowspan="1" colspan="1">0.734 (0.700–0.768)</td></tr></tbody></table></table-wrap><fig position="float" fig-type="FIGURE" id="jdb70330-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Performance of the hypoglycemia identification model. (A) Mean SHAP feature importance across participants. (B) SHAP summary (beeswarm) plot for participant 052. (C) Receiver operating characteristic (ROC) curve for participant 052. (D) Confusion matrix for participant 052. (E) Confusion matrix normalized by true class labels for participant 052. AUROC, area under the receiver operating characteristic curve; SHAP, Shapley additive explanations.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JDB-19-e70330-g003.webp"><?image-name JDB-19-e70330-g003.webp?><?image-size 46278?><?image-md5 860b13e45f2bd45df4460dfbef8c5b6f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 766?><?image-original-width 1064?><?image-scaled-height 766?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/e00b/13918232/860b13e45f2b/JDB-19-e70330-g003.webp?><?thumb-name JDB-19-e70330-g003.gif?><?thumb-size 8387?><?thumb-md5 27ac3952f697cc0887a1843c3cdf7e5a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 144?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/e00b/13918232/27ac3952f697/JDB-19-e70330-g003.gif?></graphic></fig><p>Participant 052 is presented as an example to illustrate model behavior (Figure <xref rid="jdb70330-fig-0002" ref-type="fig">2B–E</xref>). In this participant, time‐of‐day features (hour_cos), cardiac rhythm and heart rate variability features (rri_pnni50, rri_hf, and rri_lf_hf_ratio), heart rate summary measures (hr_p5), oxygen saturation summary measures (spo2_mean, spo2_iqr, and spo2_p95), and body temperature summary measures (temp_range and temp_p95) were among the leading contributors to hypoglycemia predictions (Figure <xref rid="jdb70330-fig-0002" ref-type="fig">2B</xref>). For Participant 052, the model achieved an AUROC of 0.881 (Figure <xref rid="jdb70330-fig-0002" ref-type="fig">2C</xref>). In the test set (the last 30% of the time‐ordered data), the normalized confusion matrix indicated correct classification of 75.4% (<italic toggle="yes">n</italic> = 3180) of non‐hypoglycemia minutes and 93.0% (<italic toggle="yes">n</italic> = 93) of hypoglycemia minutes (Figure <xref rid="jdb70330-fig-0002" ref-type="fig">2E</xref>).</p></sec><sec id="jdb70330-sec-0015"><label>3.4</label><title>Identification Model for Hyperglycemic Events</title><p>After excluding participants without hyperglycemic events in either the training set or the test set, 60 personalized hyperglycemia identification models were developed. Across participants, mean model performance was as follows: AUROC, 0.734 (95% CI, 0.700–0.768); accuracy, 0.701 (95% CI, 0.666–0.735); sensitivity, 0.709 (95% CI, 0.643–0.775); and specificity, 0.692 (95% CI, 0.655–0.728) (Table <xref rid="jdb70330-tbl-0002" ref-type="table">2</xref>). SHAP analyses across participants indicated that time‐related features accounted for the largest share of feature importance, followed by heart rate, body temperature, RRI‐derived measures, oxygen saturation, sleep, and physical activity features (Figure <xref rid="jdb70330-fig-0003" ref-type="fig">3A</xref>).</p><fig position="float" fig-type="FIGURE" id="jdb70330-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Performance of the hyperglycemia identification model. (A) Mean SHAP feature importance across participants. (B) SHAP summary (beeswarm) plot for participant 006. (C) Receiver operating characteristic (ROC) curve for participant 006. (D) Confusion matrix for participant 006. (E) Confusion matrix normalized by true class labels for participant 006. AUROC, area under the receiver operating characteristic curve; SHAP, Shapley additive explanations.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JDB-19-e70330-g001.webp"><?image-name JDB-19-e70330-g001.webp?><?image-size 41422?><?image-md5 be4ba10d3cfa3537fb61ed95c19faf68?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 766?><?image-original-width 1064?><?image-scaled-height 766?><?image-scaled-width 1064?><?image-cloudpmc-urn urn:cdn:blobs/e00b/13918232/be4ba10d3cfa/JDB-19-e70330-g001.webp?><?thumb-name JDB-19-e70330-g001.gif?><?thumb-size 7817?><?thumb-md5 4b35448067f50b3724883bcf69a7677e?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 144?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/e00b/13918232/4b35448067f5/JDB-19-e70330-g001.gif?></graphic></fig><p>Participant 006 is shown as a representative example (Figure <xref rid="jdb70330-fig-0003" ref-type="fig">3B–E</xref>). In this participant, time‐of‐day (hour_sin), sleep‐related measures (light_sleep_ratio, sleep_status, and rem_sleep_ratio), heart rate and RRI‐derived features (rri_vlf, rri_sdnn, rri_pnni50, hr_p5, and hr_mean), and a temperature feature (temp_p95) were among the leading contributors to hyperglycemia predictions in the SHAP beeswarm plot (Figure <xref rid="jdb70330-fig-0003" ref-type="fig">3B</xref>). The model achieved an AUROC of 0.941 (Figure <xref rid="jdb70330-fig-0003" ref-type="fig">3C</xref>). Model performance was evaluated on a temporally held‐out test set (the last 30% of time‐ordered days), and the normalized confusion matrix indicated correct classification of 84.9% (<italic toggle="yes">n</italic> = 2351) of non‐hyperglycemia minutes and 95.6% (<italic toggle="yes">n</italic> = 109) of hyperglycemia minutes (Figure <xref rid="jdb70330-fig-0003" ref-type="fig">3E</xref>).</p></sec></sec><sec sec-type="discussion" id="jdb70330-sec-0016"><label>4</label><title>Discussion</title><p>In this prospective, multicenter study conducted under free‐living conditions, we developed personalized machine learning models using multimodal physiologic signals from a wrist‐worn wearable device to identify hypoglycemia and hyperglycemia in adults with T1D. Using a chronological split (first 70% of days for training and last 30% for testing) to approximate real‐world deployment, the models demonstrated moderate discrimination, with mean AUROCs of 0.705 for hypoglycemia and 0.734 for hyperglycemia. These findings suggest that noninvasive wearable data, modeled with individualized approaches and evaluated using time‐forward generalization, may help recognize clinically meaningful dysglycemia under free‐living conditions.</p><p>CGM has transformed T1D care by enabling continuous assessment of glucose trends and timely identification of hypoglycemia and hyperglycemia, which are central to safe insulin titration and to achieving consensus CGM targets [<xref rid="jdb70330-bib-0010" ref-type="bibr">10</xref>]. Nonetheless, real‐world uptake and sustained use may be constrained by barriers such as cost and access, adhesive‐related skin reactions, and device instability or discontinuation in routine settings [<xref rid="jdb70330-bib-0014" ref-type="bibr">14</xref>, <xref rid="jdb70330-bib-0015" ref-type="bibr">15</xref>]. Given these limitations, complementary noninvasive approaches remain clinically important. Prior noninvasive glucose‐monitoring research has explored spectroscopic, electrochemical, thermal, and other approaches, but persistent challenges include environmental interference, restricted accuracy, and substantial interindividual heterogeneity [<xref rid="jdb70330-bib-0016" ref-type="bibr">16</xref>, <xref rid="jdb70330-bib-0017" ref-type="bibr">17</xref>]. To improve robustness in free‐living conditions, we framed the modeling task as identification of clinically meaningful dysglycemic episodes—hypoglycemia and hyperglycemia sustained for at least 15 minutes—rather than estimation of point glucose values.</p><p>This study adds to the wearable‐based machine learning literature by evaluating multimodal wrist‐worn physiologic signals in adults with T1D using a time‐forward, chronologically held‐out test design. Several recent studies have shown that noninvasive wearables can support glucose‐related modeling, including personalized glucose responses and circadian patterns inferred from wearable biosensors [<xref rid="jdb70330-bib-0018" ref-type="bibr">18</xref>], prediction of hyperglycemia using wearable features [<xref rid="jdb70330-bib-0019" ref-type="bibr">19</xref>], and prediction of meal timing and interstitial glucose in digital biomarker settings [<xref rid="jdb70330-bib-0020" ref-type="bibr">20</xref>]. In T1D specifically, deep learning approaches integrating wearables have been proposed to enhance self‐management [<xref rid="jdb70330-bib-0021" ref-type="bibr">21</xref>]. For hypoglycemia, smartwatch‐based detection has been demonstrated in people with diabetes using wearable‐derived physiologic signals [<xref rid="jdb70330-bib-0008" ref-type="bibr">8</xref>], supporting feasibility. However, many prior studies differ from the present work in one or more key respects, including smaller or more heterogeneous populations, reliance on CGM‐derived features, and/or evaluation strategies that do not fully reflect time‐forward deployment. By holding out each participant's later days for testing, our analysis reduces the risk of temporally adjacent information inflating performance, a known concern in physiologic time‐series modeling. Accordingly, the moderate AUROCs observed here should be interpreted in the context of a more deployment‐aligned evaluation and the high noise and heterogeneity characteristic of free‐living data.</p><p>A key implication of our findings is that personalization may be necessary for wearable‐based dysglycemia identification. Physiologic responses to dysglycemia vary across individuals due to differences in autonomic function, fitness, sleep patterns, stress, comorbidities, and insulin regimens, and such heterogeneity is repeatedly highlighted as a central barrier to noninvasive monitoring [<xref rid="jdb70330-bib-0016" ref-type="bibr">16</xref>, <xref rid="jdb70330-bib-0017" ref-type="bibr">17</xref>]. In our study, multimodal features (heart rate, heart rate variability, temperature, oxygen saturation, physical activity, sleep, and circadian features) exhibited participant‐specific associations with glucose status, supporting individualized rather than population‐level modeling. Interpretability analyses using SHAP further indicated that cardiac and time‐of‐day features were frequently informative, but their relative importance and the direction of association varied across individuals [<xref rid="jdb70330-bib-0013" ref-type="bibr">13</xref>]. This variability is consistent with known physiology: hypoglycemia may provoke sympathetic activation with increased heart rate and reduced heart rate variability [<xref rid="jdb70330-bib-0022" ref-type="bibr">22</xref>, <xref rid="jdb70330-bib-0023" ref-type="bibr">23</xref>], while reduced heart rate variability is also observed more broadly in T1D and may worsen during rapid glucose rises [<xref rid="jdb70330-bib-0024" ref-type="bibr">24</xref>, <xref rid="jdb70330-bib-0025" ref-type="bibr">25</xref>]. Moreover, autonomic responses to hypoglycemia and hyperglycemia may be attenuated, delayed, or otherwise atypical in some individuals with T1D—particularly among those with diabetic autonomic neuropathy/cardiovascular autonomic neuropathy—which could contribute to the heterogeneous patterns we observed [<xref rid="jdb70330-bib-0026" ref-type="bibr">26</xref>]. Collectively, these findings suggest that a single population‐level signature may be insufficient and that practical deployment will likely require per‐person calibration and periodic updating.</p><p>From a physiologic perspective, the wearable signals used in this study have plausible links to dysglycemia, while also reflecting the complexity of confounding in free‐living conditions. Heart rate variability metrics, defined according to established standards [<xref rid="jdb70330-bib-0011" ref-type="bibr">11</xref>], may capture shifts in sympathetic‐parasympathetic balance associated with hypoglycemia and with glycemic dynamics in T1D [<xref rid="jdb70330-bib-0022" ref-type="bibr">22</xref>, <xref rid="jdb70330-bib-0023" ref-type="bibr">23</xref>, <xref rid="jdb70330-bib-0024" ref-type="bibr">24</xref>, <xref rid="jdb70330-bib-0025" ref-type="bibr">25</xref>]. Temperature‐related features may reflect altered thermoregulation reported in T1D, including impaired heat loss and changes in peripheral temperature dynamics [<xref rid="jdb70330-bib-0027" ref-type="bibr">27</xref>, <xref rid="jdb70330-bib-0028" ref-type="bibr">28</xref>, <xref rid="jdb70330-bib-0029" ref-type="bibr">29</xref>], and prior experimental work has noted a negative association between glucose and body temperature rhythms in NOD mice [<xref rid="jdb70330-bib-0030" ref-type="bibr">30</xref>]. Oxygen saturation has been associated with glycemic control and microvascular complications in diabetes [<xref rid="jdb70330-bib-0031" ref-type="bibr">31</xref>, <xref rid="jdb70330-bib-0032" ref-type="bibr">32</xref>]. Physical activity has bidirectional and context‐dependent effects on glucose, varying by intensity, duration, and modality [<xref rid="jdb70330-bib-0033" ref-type="bibr">33</xref>], which can complicate modeling but also provide predictive context. Sleep features may reflect both glycemic variability and diabetes‐related sleep disruption [<xref rid="jdb70330-bib-0034" ref-type="bibr">34</xref>, <xref rid="jdb70330-bib-0035" ref-type="bibr">35</xref>]. Finally, circadian features may capture both endogenous rhythms (e.g., diurnal changes in insulin sensitivity and hepatic glucose output) and exogenous behaviors (e.g., meal timing and insulin dosing), consistent with evidence linking circadian mechanisms and clock genes to metabolic regulation and diabetes‐relevant physiology [<xref rid="jdb70330-bib-0036" ref-type="bibr">36</xref>, <xref rid="jdb70330-bib-0037" ref-type="bibr">37</xref>]. Notably, the influence of time‐of‐day features in predictive models may also indicate unmeasured behavioral drivers, emphasizing the importance of incorporating structured records of diet and insulin to improve interpretability and reduce reliance on proxy temporal signals.</p><p>This study has limitations. First, because models were personalized, conventional population‐level external validation is not directly applicable. Robustness should be assessed through longer observation, repeated calibration, and prospective evaluation of model drift over time. Second, our models were designed for identification rather than prediction. Earlier warning would be clinically valuable, and future work should evaluate explicit prediction horizons while maintaining strict leakage prevention. Third, our approach was intentionally designed to use only a minimal set of physiologic signals that can be passively and continuously acquired from a standard wrist‐worn device. As a result, we did not incorporate contextual determinants of glucose dynamics such as dietary intake, insulin dosing, alcohol use, or intercurrent illness, which typically require additional user input and are not reliably captured by wearables. This design choice prioritizes low burden and real‐world scalability but may reduce performance when such contextual factors strongly drive glycemic excursions. Fourth, device‐specific signal characteristics may limit portability across wearable models and firmware, necessitating rigorous cross‐device validation.</p></sec><sec sec-type="conclusions" id="jdb70330-sec-0017"><label>5</label><title>Conclusion</title><p>In this prospective multicenter study, personalized models using only a minimal set of physiologic signals passively acquired from a wrist‐worn wearable device demonstrated moderate ability to identify hypoglycemia and hyperglycemia in adults with T1D under free‐living conditions. These findings support the feasibility of low‐burden, noninvasive wearable‐based approaches as a potential adjunct to existing glucose monitoring to augment dysglycemia detection.</p></sec><sec id="jdb70330-sec-0019"><title>Author Contributions</title><p>X.H., W.L., and L.J. conceived and designed this study. X.H., W.L., Y.T., S.C., X.C., Y.Z., M.Z., S.Y., J.L., and Y.H. collected samples. J.Z. provided equipment. X.H. analyzed the data. S.H. supervised data analysis. X.H. and W.L. wrote the manuscript. All authors contributed to the article and approved the submitted version.</p></sec><sec id="jdb70330-sec-0023"><title>Funding</title><p>This work was funded by the Noncommunicable Chronic Diseases‐National Science and Technology Major Project (2025ZD0549400, 2025ZD0549401), Peking University People's Hospital Scientific Research Development Funds (RDL2023‐02), and 2024 National Clinical Key Specialty Construction Program of China (Department of Endocrinology, Peking University People's Hospital) with support from the central government budget. The funders played no role in study design, data collection, analysis, and interpretation of data, or the writing of this manuscript.</p></sec><sec id="jdb70330-sec-0020"><title>Ethics Statement</title><p>This study was registered with the Chinese Clinical Trial Registry (No. ChiCTR2500111914), approved by the Institutional Review Board of Peking University People's Hospital (IRB No. 2023PHB283‐004), and conducted in accordance with the Declaration of Helsinki.</p></sec><sec sec-type="conclusions" id="jdb70330-sec-0021"><title>Consent</title><p>Informed consents to participate were obtained from the participants. Informed consents for publication were obtained from the participants.</p></sec><sec sec-type="COI-statement" id="jdb70330-sec-0022"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jdb70330-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Data S1:</bold> jdb70330‐sup‐0001‐Supinfo.pdf.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JDB-19-e70330-s001.pdf" position="float" orientation="portrait"><?suppdata-name JDB-19-e70330-s001.pdf?><?suppdata-size 282379?><?suppdata-md5 490e9ed04f05976602b7ffbe079a7ed5?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:e00b/13918232/490e9ed04f05/JDB-19-e70330-s001.pdf?></media></supplementary-material></sec></body><back><ack id="jdb70330-sec-0018"><title>Acknowledgments</title><p>The authors express their gratitude to the study participants, research staff, physicians, and nurses at Peking University People's Hospital and Hebei General Hospital, as well as the students who contributed to this work.</p></ack><sec sec-type="data-availability" id="jdb70330-sec-0025"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="jdb70330-bibl-0001"><title>References</title><ref id="jdb70330-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="jdb70330-cit-0001">
+<string-name name-style="western">
+<given-names>R. W.</given-names>
+<surname>Beck</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Riddlesworth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ruedy</surname>
+</string-name>, et al., “<article-title>Effect of Continuous Glucose Monitoring on Glycemic Control in Adults With Type 1 Diabetes Using Insulin Injections: The DIAMOND Randomized Clinical Trial</article-title>,” <source>JAMA</source>
+<volume>317</volume> (<year>2017</year>): <fpage>371</fpage>–<lpage>378</lpage>, <pub-id pub-id-type="doi">10.1001/jama.2016.19975</pub-id>.<pub-id pub-id-type="pmid">28118453</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="jdb70330-cit-0002">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Lewis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. K.</given-names>
+<surname>Oser</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Wheeler</surname>
+</string-name>, “<article-title>Continuous Glucose Monitoring</article-title>,” <source>BMJ</source>
+<volume>380</volume> (<year>2023</year>): <fpage>e072420</fpage>, <pub-id pub-id-type="doi">10.1136/bmj-2022-072420</pub-id>.<pub-id pub-id-type="pmid">36868576</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="jdb70330-cit-0003">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Dunn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Kidzinski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Runge</surname>
+</string-name>, et al., “<article-title>Wearable Sensors Enable Personalized Predictions of Clinical Laboratory Measurements</article-title>,” <source>Nature Medicine</source>
+<volume>27</volume> (<year>2021</year>): <fpage>1105</fpage>–<lpage>1112</lpage>, <pub-id pub-id-type="doi">10.1038/s41591-021-01339-0</pub-id>.<pub-id pub-id-type="pmcid">PMC8293303</pub-id><pub-id pub-id-type="pmid">34031607</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="jdb70330-cit-0004">
+<string-name name-style="western">
+<given-names>N. S.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Annis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Master</surname>
+</string-name>, et al., “<article-title>Sleep Patterns and Risk of Chronic Disease as Measured by Long‐Term Monitoring With Commercial Wearable Devices in the All of us Research Program</article-title>,” <source>Nature Medicine</source>
+<volume>30</volume> (<year>2024</year>): <fpage>2648</fpage>–<lpage>2656</lpage>, <pub-id pub-id-type="doi">10.1038/s41591-024-03155-8</pub-id>.<pub-id pub-id-type="pmcid">PMC11405268</pub-id><pub-id pub-id-type="pmid">39030265</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="jdb70330-cit-0005">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Master</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Annis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Huang</surname>
+</string-name>, et al., “<article-title>Association of Step Counts Over Time With the Risk of Chronic Disease in the All of us Research Program</article-title>,” <source>Nature Medicine</source>
+<volume>28</volume> (<year>2022</year>): <fpage>2301</fpage>–<lpage>2308</lpage>, <pub-id pub-id-type="doi">10.1038/s41591-022-02012-w</pub-id>.<pub-id pub-id-type="pmcid">PMC9671804</pub-id><pub-id pub-id-type="pmid">36216933</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="jdb70330-cit-0006">
+<string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Schalkamp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Peall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. A.</given-names>
+<surname>Harrison</surname>
+</string-name>, et al., “<article-title>Wearable Movement‐Tracking Data Identify Parkinson's Disease Years Before Clinical Diagnosis</article-title>,” <source>Nature Medicine</source>
+<volume>29</volume> (<year>2023</year>): <fpage>2048</fpage>–<lpage>2056</lpage>, <pub-id pub-id-type="doi">10.1038/s41591-023-02440-2</pub-id>.<pub-id pub-id-type="pmid">37400639</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="jdb70330-cit-0007">
+<string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Metwally</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Heydari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>McDuff</surname>
+</string-name>, et al., “<article-title>Insulin Resistance Prediction From Wearables and Routine Blood Biomarkers</article-title>,” <source>Nature</source>
+<volume>652</volume> (<year>2026</year>): <fpage>451</fpage>–<lpage>461</lpage>, <pub-id pub-id-type="doi">10.1038/s41586-026-10179-2</pub-id>.<pub-id pub-id-type="pmcid">PMC13061641</pub-id><pub-id pub-id-type="pmid">41840032</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="jdb70330-cit-0008">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Lehmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Föll</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Maritsch</surname>
+</string-name>, et al., “<article-title>Noninvasive Hypoglycemia Detection in People With Diabetes Using Smartwatch Data</article-title>,” <source>Diabetes Care</source>
+<volume>46</volume> (<year>2023</year>): <fpage>993</fpage>–<lpage>997</lpage>, <pub-id pub-id-type="doi">10.2337/dc22-2290</pub-id>.<pub-id pub-id-type="pmcid">PMC10154647</pub-id><pub-id pub-id-type="pmid">36805169</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="jdb70330-cit-0009">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Daskalaki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Parkinson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Brew‐Sam</surname>
+</string-name>, et al., “<article-title>The Potential of Current Noninvasive Wearable Technology for the Monitoring of Physiological Signals in the Management of Type 1 Diabetes: Literature Survey</article-title>,” <source>Journal of Medical Internet Research</source>
+<volume>24</volume> (<year>2022</year>): <fpage>e28901</fpage>, <pub-id pub-id-type="doi">10.2196/28901</pub-id>.<pub-id pub-id-type="pmcid">PMC9034434</pub-id><pub-id pub-id-type="pmid">35394448</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="jdb70330-cit-0010">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Battelino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Danne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Bergenstal</surname>
+</string-name>, et al., “<article-title>Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range</article-title>,” <source>Diabetes Care</source>
+<volume>42</volume> (<year>2019</year>): <fpage>1593</fpage>–<lpage>1603</lpage>, <pub-id pub-id-type="doi">10.2337/dci19-0028</pub-id>.<pub-id pub-id-type="pmcid">PMC6973648</pub-id><pub-id pub-id-type="pmid">31177185</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="jdb70330-cit-0011">
+<article-title>Heart Rate Variability: Standards of Measurement, Physiological Interpretation and Clinical Use. Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology</article-title>,” <source>Circulation</source>
+<volume>93</volume> (<year>1996</year>): <fpage>1043</fpage>–<lpage>1065</lpage>.<pub-id pub-id-type="pmid">8598068</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="jdb70330-cit-0012">
+<string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Eissa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Good</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Elliott</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Benaissa</surname>
+</string-name>, “<article-title>Intelligent Data‐Driven Model for Diabetes Diurnal Patterns Analysis</article-title>,” <source>IEEE Journal of Biomedical and Health Informatics</source>
+<volume>24</volume> (<year>2020</year>): <fpage>2984</fpage>–<lpage>2992</lpage>, <pub-id pub-id-type="doi">10.1109/JBHI.2020.2975927</pub-id>.<pub-id pub-id-type="pmid">32092021</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0013"><label>13</label><mixed-citation publication-type="book" id="jdb70330-cit-0013">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Lundberg</surname>
+</string-name> and <string-name name-style="western">
+<given-names>S.‐I.</given-names>
+<surname>Lee</surname>
+</string-name>, “<part-title>A Unified Approach to Interpreting Model Predictions</part-title>,” in <source>Proceedings of the 31st International Conference on Neural Information Processing Systems</source> (<publisher-name>Curran Associates Inc</publisher-name>., <year>2017</year>), <fpage>4768</fpage>–<lpage>4777</lpage>.</mixed-citation></ref><ref id="jdb70330-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="jdb70330-cit-0014">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ren</surname>
+</string-name>, et al., “<article-title>Research Progress on the Application of CGM in Patients With Diabetes and Hemodialysis</article-title>,” <source>International Journal of Medical Sciences</source>
+<volume>21</volume> (<year>2024</year>): <fpage>3083</fpage>–<lpage>3090</lpage>, <pub-id pub-id-type="doi">10.7150/ijms.102727</pub-id>.<pub-id pub-id-type="pmcid">PMC11610330</pub-id><pub-id pub-id-type="pmid">39628691</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="jdb70330-cit-0015">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Lin</surname>
+</string-name>, et al., “<article-title>Status of Continuous Glucose Monitoring Use and Management in Tertiary Hospitals of China: A Cross‐Sectional Study</article-title>,” <source>BMJ Open</source>
+<volume>13</volume> (<year>2023</year>): <fpage>e066801</fpage>, <pub-id pub-id-type="doi">10.1136/bmjopen-2022-066801</pub-id>.<pub-id pub-id-type="pmcid">PMC9900061</pub-id><pub-id pub-id-type="pmid">36737090</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="jdb70330-cit-0016">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Review of Noninvasive Continuous Glucose Monitoring in Diabetics</article-title>,” <source>ACS Sensors</source>
+<volume>8</volume> (<year>2023</year>): <fpage>3659</fpage>–<lpage>3679</lpage>, <pub-id pub-id-type="doi">10.1021/acssensors.3c01538</pub-id>.<pub-id pub-id-type="pmid">37844284</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="jdb70330-cit-0017">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Huang</surname>
+</string-name>, et al., “<article-title>Technological Advances of Wearable Device for Continuous Monitoring of In Vivo Glucose</article-title>,” <source>ACS Sensors</source>
+<volume>9</volume> (<year>2024</year>): <fpage>1065</fpage>–<lpage>1088</lpage>, <pub-id pub-id-type="doi">10.1021/acssensors.3c01947</pub-id>.<pub-id pub-id-type="pmid">38427378</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="jdb70330-cit-0018">
+<string-name name-style="western">
+<given-names>N. E.</given-names>
+<surname>Phillips</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Collet</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Naef</surname>
+</string-name>, “<article-title>Uncovering Personalized Glucose Responses and Circadian Rhythms From Multiple Wearable Biosensors With Bayesian Dynamical Modeling</article-title>,” <source>Cell Reports Methods</source>
+<volume>3</volume> (<year>2023</year>): <elocation-id>100545</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.crmeth.2023.100545</pub-id>.<pub-id pub-id-type="pmcid">PMC10475794</pub-id><pub-id pub-id-type="pmid">37671030</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="jdb70330-cit-0019">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yuan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, “<article-title>Multi‐Scale Feature Fusion Model for Real‐Time Blood Glucose Monitoring and Hyperglycemia Prediction Based on Wearable Devices</article-title>,” <source>Medical Engineering &amp; Physics</source>
+<volume>138</volume> (<year>2025</year>): <elocation-id>104312</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.medengphy.2025.104312</pub-id>.<pub-id pub-id-type="pmid">40180525</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="jdb70330-cit-0020">
+<string-name name-style="western">
+<given-names>W. J.</given-names>
+<surname>van den Brink</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>van den Broek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Palmisano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wopereis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I. M.</given-names>
+<surname>de Hoogh</surname>
+</string-name>, “<article-title>Digital Biomarkers for Personalized Nutrition: Predicting Meal Moments and Interstitial Glucose With Non‐Invasive, Wearable Technologies</article-title>,” <source>Nutrients</source>
+<volume>14</volume> (<year>2022</year>): <fpage>20221024</fpage>, <pub-id pub-id-type="doi">10.3390/nu14214465</pub-id>.<pub-id pub-id-type="pmcid">PMC9654068</pub-id><pub-id pub-id-type="pmid">36364728</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="jdb70330-cit-0021">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Uduku</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Enhancing Self‐Management in Type 1 Diabetes With Wearables and Deep Learning</article-title>,” <source>npj Digital Medicine</source>
+<volume>5</volume> (<year>2022</year>): <fpage>78</fpage>, <pub-id pub-id-type="doi">10.1038/s41746-022-00626-5</pub-id>.<pub-id pub-id-type="pmcid">PMC9237131</pub-id><pub-id pub-id-type="pmid">35760819</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="jdb70330-cit-0022">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Koivikko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Tulppo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Kiviniemi</surname>
+</string-name>, et al., “<article-title>Autonomic Cardiac Regulation During Spontaneous Nocturnal Hypoglycemia in Patients With Type 1 Diabetes</article-title>,” <source>Diabetes Care</source>
+<volume>35</volume> (<year>2012</year>): <fpage>1585</fpage>–<lpage>1590</lpage>, <pub-id pub-id-type="doi">10.2337/dc11-2120</pub-id>.<pub-id pub-id-type="pmcid">PMC3379580</pub-id><pub-id pub-id-type="pmid">22611064</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="jdb70330-cit-0023">
+<string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Cichosz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Frystyk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Tarnow</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Fleischer</surname>
+</string-name>, “<article-title>Are Changes in Heart Rate Variability During Hypoglycemia Confounded by the Presence of Cardiovascular Autonomic Neuropathy in Patients With Diabetes?</article-title>,” <source>Diabetes Technology &amp; Therapeutics</source>
+<volume>19</volume> (<year>2017</year>): <fpage>91</fpage>–<lpage>95</lpage>, <pub-id pub-id-type="doi">10.1089/dia.2016.0342</pub-id>.<pub-id pub-id-type="pmid">28118049</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="jdb70330-cit-0024">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jaiswal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Urbina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Wadwa</surname>
+</string-name>, et al., “<article-title>Reduced Heart Rate Variability Among Youth With Type 1 Diabetes: The SEARCH CVD Study</article-title>,” <source>Diabetes Care</source>
+<volume>36</volume> (<year>2013</year>): <fpage>157</fpage>–<lpage>162</lpage>, <pub-id pub-id-type="doi">10.2337/dc12-0463</pub-id>.<pub-id pub-id-type="pmcid">PMC3526238</pub-id><pub-id pub-id-type="pmid">22961570</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="jdb70330-cit-0025">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Eckstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Moser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Tripolt</surname>
+</string-name>, et al., “<article-title>Rapid Glucose Rise Reduces Heart Rate Variability in Adults With Type 1 Diabetes: A Prospective Secondary Outcome Analysis</article-title>,” <source>Diabetes, Obesity and Metabolism</source>
+<volume>23</volume> (<year>2021</year>): <fpage>1681</fpage>–<lpage>1684</lpage>, <pub-id pub-id-type="doi">10.1111/dom.14287</pub-id>.<pub-id pub-id-type="pmcid">PMC8247286</pub-id><pub-id pub-id-type="pmid">33283963</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="jdb70330-cit-0026">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pop‐Busui</surname>
+</string-name>, “<article-title>Cardiac Autonomic Neuropathy in Diabetes: A Clinical Perspective</article-title>,” <source>Diabetes Care</source>
+<volume>33</volume> (<year>2010</year>): <fpage>434</fpage>–<lpage>441</lpage>, <pub-id pub-id-type="doi">10.2337/dc09-1294</pub-id>.<pub-id pub-id-type="pmcid">PMC2809298</pub-id><pub-id pub-id-type="pmid">20103559</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="jdb70330-cit-0027">
+<string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Maggs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. A.</given-names>
+<surname>Macdonald</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. B.</given-names>
+<surname>Tattersall</surname>
+</string-name>, “<article-title>Thermoregulatory Responses to Hyperinsulinaemic Hypoglycaemia and Euglycaemia in IDDM</article-title>,” <source>Diabetologia</source>
+<volume>37</volume> (<year>1994</year>): <fpage>689</fpage>–<lpage>696</lpage>, <pub-id pub-id-type="doi">10.1007/bf00417693</pub-id>.<pub-id pub-id-type="pmid">7958540</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="jdb70330-cit-0028">
+<string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Notley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. P.</given-names>
+<surname>Poirier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Yardley</surname>
+</string-name>, et al., “<article-title>Impaired Whole‐Body Heat Loss in Type 1 Diabetes During Exercise in the Heat: A Cause for Concern?</article-title>,” <source>Diabetologia</source>
+<volume>62</volume> (<year>2019</year>): <fpage>1087</fpage>–<lpage>1089</lpage>, <pub-id pub-id-type="doi">10.1007/s00125-019-4858-5</pub-id>.<pub-id pub-id-type="pmid">30941449</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="jdb70330-cit-0029">
+<string-name name-style="western">
+<given-names>M. T. U.</given-names>
+<surname>Barone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Gonçalves</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Menna‐Barreto</surname>
+</string-name>, “<article-title>Peripheral Body Temperature Impairment in Individuals With Type 1 Diabetes Mellitus</article-title>,” <source>Sleep Science</source>
+<volume>11</volume> (<year>2018</year>): <fpage>137</fpage>–<lpage>140</lpage>, <pub-id pub-id-type="doi">10.5935/1984-0063.20180026</pub-id>.<pub-id pub-id-type="pmcid">PMC6201516</pub-id><pub-id pub-id-type="pmid">30455844</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="jdb70330-cit-0030">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Korstanje</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Ryan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Savage</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>Lyons</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. G.</given-names>
+<surname>Kane</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Sukoff Rizzo</surname>
+</string-name>, “<article-title>Continuous Glucose Monitoring in Female NOD Mice Reveals Daily Rhythms and a Negative Correlation With Body Temperature</article-title>,” <source>Endocrinology</source>
+<volume>158</volume> (<year>2017</year>): <fpage>2707</fpage>–<lpage>2712</lpage>, <pub-id pub-id-type="doi">10.1210/en.2017-00266</pub-id>.<pub-id pub-id-type="pmcid">PMC5659660</pub-id><pub-id pub-id-type="pmid">28633442</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="jdb70330-cit-0031">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Luzi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>MacrÌ</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ferrulli</surname>
+</string-name>, et al., “<article-title>1400‐P: Low Blood Oxygen Saturation Is Associated With Impaired Glucose Control in Diabetes</article-title>,” <source>Diabetes</source>
+<volume>72</volume> (<year>2023</year>): <fpage>1400</fpage>, <pub-id pub-id-type="doi">10.2337/db23-1400-P</pub-id>.</mixed-citation></ref><ref id="jdb70330-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="jdb70330-cit-0032">
+<string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Laursen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. I.</given-names>
+<surname>Mizrak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kufaishi</surname>
+</string-name>, et al., “<article-title>Lower Blood Oxygen Saturation Is Associated With Microvascular Complications in Individuals With Type 1 Diabetes</article-title>,” <source>Journal of Clinical Endocrinology &amp; Metabolism</source>
+<volume>108</volume> (<year>2022</year>): <fpage>99</fpage>–<lpage>106</lpage>, <pub-id pub-id-type="doi">10.1210/clinem/dgac559</pub-id>.<pub-id pub-id-type="pmid">36137008</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="jdb70330-cit-0033">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Riddell</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Peters</surname>
+</string-name>, “<article-title>Exercise in Adults With Type 1 Diabetes Mellitus</article-title>,” <source>Nature Reviews Endocrinology</source>
+<volume>19</volume> (<year>2023</year>): <fpage>98</fpage>–<lpage>111</lpage>, <pub-id pub-id-type="doi">10.1038/s41574-022-00756-6</pub-id>.<pub-id pub-id-type="pmid">36316391</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="jdb70330-cit-0034">
+<string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Abdelmaksoud</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. Y.</given-names>
+<surname>Salah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. M.</given-names>
+<surname>Ali</surname>
+</string-name>, et al., “<article-title>Disturbed Sleep Quality and Architecture in Adolescents With Type 1 Diabetes Mellitus: Relation to Glycemic Control, Vascular Complications and Insulin Sensitivity</article-title>,” <source>Diabetes Research and Clinical Practice</source>
+<volume>174</volume> (<year>2021</year>): <elocation-id>108774</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.diabres.2021.108774</pub-id>.<pub-id pub-id-type="pmid">33745994</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="jdb70330-cit-0035">
+<string-name name-style="western">
+<given-names>N. Y.</given-names>
+<surname>Salah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. Y.</given-names>
+<surname>Abido</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. R.</given-names>
+<surname>Rashed</surname>
+</string-name>, “<article-title>Relationship of Glycaemic Derangement Using Continuous Glucose Monitoring System With Sleep Pattern Among Children With Type 1 Diabetes</article-title>,” <source>Diabetes/Metabolism Research and Reviews</source>
+<volume>37</volume> (<year>2021</year>): <elocation-id>e3407</elocation-id>, <pub-id pub-id-type="doi">10.1002/dmrr.3407</pub-id>.<pub-id pub-id-type="pmid">32935448</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="jdb70330-cit-0036">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Shi</surname>
+</string-name>, et al., “<article-title>Clock Genes in Pancreatic Disease Progression: From Circadian Regulation to Dysfunction</article-title>,” <source>Annals of Medicine</source>
+<volume>57</volume> (<year>2025</year>): <elocation-id>2528449</elocation-id>, <pub-id pub-id-type="doi">10.1080/07853890.2025.2528449</pub-id>.<pub-id pub-id-type="pmcid">PMC12258174</pub-id><pub-id pub-id-type="pmid">40652400</pub-id></mixed-citation></ref><ref id="jdb70330-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="jdb70330-cit-0037">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Xiao</surname>
+</string-name>, et al., “<article-title>Circadian Clock, Diurnal Glucose Metabolic Rhythm, and Dawn Phenomenon</article-title>,” <source>Trends in Neurosciences</source>
+<volume>45</volume> (<year>2022</year>): <fpage>471</fpage>–<lpage>482</lpage>, <pub-id pub-id-type="doi">10.1016/j.tins.2022.03.010</pub-id>.<pub-id pub-id-type="pmcid">PMC9117496</pub-id><pub-id pub-id-type="pmid">35466006</pub-id></mixed-citation></ref></ref-list></back></article>

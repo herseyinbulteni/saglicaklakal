@@ -4,7 +4,6 @@ ozet: Hasta Hakları Yönetmeliği değişti. Başvurular internetten de yapıla
 date: 2026-12-30T23:41:00+03:00
 kategori: dijital-saglik
 cizim: telefon
-manset: true
 foto:
   aciklama: "Boş bir hastane koridorunda kavisli danışma bankosu ve yön levhası"
   yazi: "Bir hastanenin danışma bankosu, Türkiye’den değil"
