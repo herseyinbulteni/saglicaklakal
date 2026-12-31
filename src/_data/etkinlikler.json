@@ -433,6 +433,21 @@
   "sonBasvuru": ""
  },
  {
+  "ad": "ATA Nexus 2027",
+  "baslangic": "2027-06-14",
+  "bitis": "2027-06-16",
+  "sehir": "Orlando",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "telesaglik",
+   "dijital-saglik"
+  ],
+  "aciklama": "Uzaktan sağlık hizmeti kuran ve yürüten yöneticiler, klinisyenler ve araştırmacılar için Amerikan Teletıp Derneği’nin yıllık buluşması.",
+  "url": "https://ata-nexus.org/",
+  "sonBasvuru": ""
+ },
+ {
   "ad": "HLTH Europe 2027",
   "baslangic": "2027-06-21",
   "bitis": "2027-06-24",
@@ -478,6 +493,20 @@
   "girisim": true
  },
  {
+  "ad": "CHIL 2027: Sağlıkta Makine Öğrenmesi Konferansı",
+  "baslangic": "2027-06-28",
+  "bitis": "2027-06-30",
+  "sehir": "Chicago",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Klinisyenlerle yapay zekâ araştırmacılarını bir araya getiren bilimsel konferans. Sağlık politikası ve algoritmalarda adalet de konular arasında.",
+  "url": "https://chil.ahli.cc/",
+  "sonBasvuru": "2027-02-03"
+ },
+ {
   "ad": "AIME 2027: Tıpta Yapay Zekâ Konferansı",
   "baslangic": "2027-07-05",
   "bitis": "2027-07-08",
@@ -506,6 +535,20 @@
   "aciklama": "Biyomedikal mühendisleri ve araştırmacılar için tıp ve biyoloji mühendisliğinin tüm alanlarını kapsayan yıllık konferans.",
   "url": "https://embc.embs.org/2027/",
   "sonBasvuru": "2027-01-24"
+ },
+ {
+  "ad": "MLHC 2027: Sağlık Hizmetinde Makine Öğrenmesi Konferansı",
+  "baslangic": "2027-08-11",
+  "bitis": "2027-08-13",
+  "sehir": "Zürih",
+  "ulke": "İsviçre",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "yapay-zeka"
+  ],
+  "aciklama": "Tıbbi verilerden klinikte işe yarayacak bilgi çıkarmaya çalışan hekim ve yapay zekâ araştırmacıları için bilimsel konferans.",
+  "url": "https://mlhc.org/",
+  "sonBasvuru": "2027-04-16"
  },
  {
   "ad": "MEDINFO 2027: Dünya Tıp ve Sağlık Bilişimi Kongresi",
@@ -564,7 +607,7 @@
   ],
   "aciklama": "Tıbbi görüntüleme, yapay zekâ ve bilgisayar destekli girişim araştırmacıları için yıllık bilimsel konferans.",
   "url": "https://conferences.miccai.org/2027/en/",
-  "sonBasvuru": ""
+  "sonBasvuru": "2027-02-11"
  },
  {
   "ad": "HLTH USA 2027",
