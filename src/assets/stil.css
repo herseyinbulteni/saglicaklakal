@@ -94,9 +94,7 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .akis-ok{font:600 1.125rem var(--ui);color:inherit;background:none;border:0;cursor:pointer;width:2.25rem;height:2.5rem;padding:0;border-radius:4px}.akis-ok:hover{background:var(--zemin2)}
 .g-liste{display:flex;flex-direction:column}
 .g-liste .bolum-bas{align-items:center}.g-liste .bolum-bas h2{margin-right:auto}
-.g-liste .akis-dur{display:none;color:var(--ikincil);min-width:0;padding:0 .25rem;height:2rem}.js .g-liste .akis-dur{display:block}
 .kayan{position:relative;flex:1 1 0;min-height:22rem;height:0;overflow-y:auto;padding-right:.75rem;scrollbar-width:thin;scrollbar-color:#a99fae transparent}
-.kayan ul+ul{border-top:1px solid var(--cizgi)}
 /* Dokunmatik ekranda listenin dışında sayfayı kaydıracak yer kalsın */
 @media (hover:none){.kayan{min-height:17rem}}
 .giris .bolum-bas{border-top:0;padding-top:0;margin-bottom:.35rem}
