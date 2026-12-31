@@ -61,51 +61,6 @@ if (akis) {
   dur.addEventListener("click", () => { dur.textContent = akis.classList.toggle("durdu") ? "Devam et" : "Durdur"; });
 }
 
-// Yavaşça akan listeler. Okur kaydırınca akış durur, bırakınca kaldığı yerden sürer.
-for (const bolum of document.querySelectorAll(".g-liste")) {
-  const kap = bolum.querySelector(".kayan"), liste = kap?.firstElementChild, dur = bolum.querySelector(".akis-dur");
-  if (!kap) continue;
-  if (azHareket) { dur.hidden = true; continue; }
-  const HIZ = 22, BEKLE = 2500;
-  let durdu = false, uzerinde = false, gorunur = false, bekle = 0, konum = 0, once = 0, kopya = null;
-  const kopyala = () => {
-    kopya?.remove(); kopya = null;
-    if (liste.offsetHeight <= kap.clientHeight) return;
-    kopya = liste.cloneNode(true);
-    kopya.setAttribute("aria-hidden", "true");
-    kopya.querySelectorAll("a").forEach((a) => (a.tabIndex = -1));
-    kap.append(kopya);
-  };
-  const adim = (t) => {
-    const gecen = Math.min(t - once, 100);
-    once = t;
-    if (!gorunur) return;
-    if (kopya && !durdu && !uzerinde && t > bekle && !kap.matches(":focus-visible, :has(:focus-visible)")) {
-      konum += (HIZ * gecen) / 1000;
-      const tur = kopya.offsetTop - liste.offsetTop;
-      if (konum >= tur) konum -= tur;
-      kap.scrollTop = konum;
-    }
-    requestAnimationFrame(adim);
-  };
-  const elle = () => { bekle = performance.now() + BEKLE; };
-  kap.addEventListener("scroll", () => { if (Math.abs(kap.scrollTop - konum) > 2) { konum = kap.scrollTop; elle(); } }, { passive: true });
-  for (const o of ["wheel", "touchstart", "touchmove", "touchend", "pointerdown", "keydown"]) kap.addEventListener(o, elle, { passive: true });
-  kap.addEventListener("pointerenter", (e) => { uzerinde = e.pointerType === "mouse"; });
-  kap.addEventListener("pointerleave", () => { uzerinde = false; });
-  dur.addEventListener("click", () => {
-    durdu = !durdu;
-    dur.textContent = durdu ? "Devam et" : "Durdur";
-    dur.setAttribute("aria-label", `${bolum.getAttribute("aria-label")} akışını ${durdu ? "sürdür" : "durdur"}`);
-  });
-  new ResizeObserver(kopyala).observe(kap);
-  new IntersectionObserver(([g]) => {
-    const vardi = gorunur;
-    gorunur = g.isIntersecting;
-    if (gorunur && !vardi) requestAnimationFrame((t) => { once = t; adim(t); });
-  }).observe(kap);
-}
-
 // Tarihi geçen etkinlikleri gizle
 const bugun = new Date().toISOString().slice(0, 10);
 for (const e of document.querySelectorAll("[data-bitis]")) if (e.dataset.bitis < bugun) e.remove();
