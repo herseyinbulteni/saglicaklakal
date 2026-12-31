@@ -1,6 +1,35 @@
 {
   "yatirimlar": [
     {
+      "tarih": "2026-12-29",
+      "sirket": "System C",
+      "ulke": "Birleşik Krallık",
+      "tutar": "Açıklanmadı",
+      "tur": "Özsermaye ve borç",
+      "yatirimci": "Carlyle",
+      "aciklama": "Hastane, doğum ve sosyal bakım kayıtları için yazılım geliştiriyor. CVC çoğunluk ortağı kalıyor, işlem için düzenleyici kurum onayı bekleniyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.carlyle.com/media-room/news-release-archive/system-c-welcomes-carlyle-investor-support-its-next-phase-growth",
+      "kaynak": "Carlyle, şirket duyurusu"
+    },
+    {
+      "tarih": "2026-12-24",
+      "sirket": "HeartLab",
+      "ulke": "Yeni Zelanda",
+      "tutar": "23,2 milyon Avustralya dolarına kadar",
+      "tur": "Satın alma",
+      "yatirimci": "Echo IQ",
+      "aciklama": "Kalp görüntülerini inceleme ve raporlama için bulut yazılımı sunuyor. Ön anlaşma imzalandı, satın alma koşullara bağlı olduğu için henüz kesinleşmedi.",
+      "konular": [
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://announcements.asx.com.au/asxpdf/20261224/pdf/0786wmw7gsq932.pdf",
+      "kaynak": "Echo IQ, borsa duyurusu"
+    },
+    {
       "tarih": "2026-12-23",
       "sirket": "HelloBetter",
       "ulke": "Almanya",
@@ -45,6 +74,22 @@
     },
     {
       "tarih": "2026-12-21",
+      "sirket": "Altibbi",
+      "ulke": "Ürdün",
+      "tutar": "Açıklanmadı",
+      "tur": "Satın alma",
+      "yatirimci": "Partex.AI",
+      "aciklama": "Arapça sağlık bilgisi ve çevrim içi doktor görüşmesi sunuyor. Yeni sahibi, Almanya merkezli bir yapay zekâ şirketi.",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik",
+        "yapay-zeka"
+      ],
+      "url": "https://www.wamda.com/2026/12/germany-partexai-acquires-jordanian-healthtech-altibbi",
+      "kaynak": "Wamda"
+    },
+    {
+      "tarih": "2026-12-21",
       "sirket": "Clean Slate Clinic",
       "ulke": "Avustralya",
       "tutar": "4,8 milyon sterlin",
@@ -86,6 +131,20 @@
       ],
       "url": "https://hitconsultant.net/2026/12/21/quantivly-raises-7-5-million-series-a-radiology-operations-ai-care-traffic-control/",
       "kaynak": "HIT Consultant"
+    },
+    {
+      "tarih": "2026-12-18",
+      "sirket": "Doctena",
+      "ulke": "Lüksemburg",
+      "tutar": "Açıklanmadı",
+      "tur": "Satın alma",
+      "yatirimci": "Corilus",
+      "aciklama": "Altı Avrupa pazarında internetten doktor randevusu almayı sağlıyor. Belçikalı sağlık yazılımı şirketi hisselerin tamamını aldı.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://en.paperjam.lu/article/belgian-firm-corilus-acquires-100-per-cent-of-luxembourg-based-doctena",
+      "kaynak": "Paperjam"
     },
     {
       "tarih": "2026-12-17",
@@ -1521,7 +1580,7 @@
     },
     {
       "ad": "Avrupa sağlık teknolojisi yatırımları 2026",
-      "aciklama": "Avrupa’da 413 şirket 2026’da 435 turda 12 milyar avro özsermaye yatırımı aldı. Veri 24 Aralık 2026 tarihli ve ilaç geliştirme şirketlerini de içeriyor.",
+      "aciklama": "Avrupa’da 418 şirket 2026’da 441 turda 12 milyar avro özsermaye yatırımı aldı. Veri 31 Aralık 2026 tarihli ve ilaç geliştirme şirketlerini de içeriyor.",
       "tarih": "2026-12",
       "url": "https://funding.tech.eu/sectors/healthtech/2026",
       "kaynak": "Tech.eu Funding Explorer"
