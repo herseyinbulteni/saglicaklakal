@@ -12,11 +12,11 @@ dugme?.addEventListener("click", () => {
 
 const azHareket = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Üstteki haber kutusu: okur da kaydırabilir. Süreyi etkin numaranın CSS animasyonu tutar, bitince sıradaki haber gelir.
+// Üstteki haber kutusu: okur numaralarla, fotoğrafın yanındaki oklarla, telefonda ayrıca elle kaydırarak gezer. Kendiliğinden değişmez.
 const akis = document.querySelector(".akis");
 if (akis) {
-  const kutu = akis.querySelector(".akis-kutu"), haberler = [...kutu.children], numaralar = [...akis.querySelectorAll(".akis-git")], dur = akis.querySelector(".akis-dur");
-  let sira = 0, boy = 0, kopya = null;
+  const kutu = akis.querySelector(".akis-kutu"), haberler = [...kutu.children], numaralar = [...akis.querySelectorAll(".akis-git")];
+  let sira = 0, boy = 0, en = 0, hedef = null;
   // Fotoğraf, haberi ekrana gelmeden hazır olsun
   const yukle = (n) => haberler[n]?.querySelector("img[loading=lazy]")?.setAttribute("loading", "eager");
   yukle(1);
@@ -31,17 +31,9 @@ if (akis) {
     const hemen = azHareket || Math.abs(n - sira) > 1;
     yukle(n);
     kutu.scrollTo({ top: n * boy, behavior: hemen ? "instant" : "smooth" });
-    if (hemen) isaretle(n % haberler.length);
-  };
-  const kopyayiAt = () => { if (!kopya) return; kopya.remove(); kopya = null; kutu.scrollTo({ top: 0, behavior: "instant" }); };
-  const sonraki = () => {
-    if (sira < haberler.length - 1) return git(sira + 1);
-    // Sondan başa dönerken de aşağıdan yukarı aksın
-    kopya = haberler[0].cloneNode(true);
-    kopya.setAttribute("aria-hidden", "true");
-    kopya.querySelectorAll("a").forEach((a) => (a.tabIndex = -1));
-    kutu.append(kopya);
-    git(haberler.length);
+    // Numara hemen değişir; kayma bitene kadar ara konumlar sayılmaz, peş peşe basışlar boşa gitmez
+    hedef = hemen ? null : n;
+    isaretle(n);
   };
   const olc = () => {
     kutu.style.height = "auto";
@@ -50,25 +42,21 @@ if (akis) {
     kutu.style.height = `${yeni + kutu.offsetHeight - kutu.clientHeight}px`;
     kutu.style.setProperty("--boy", `${yeni}px`);
     boy = yeni;
+    // Oklar her haberde aynı yerde dursun: fotoğrafların çoğunun tam ortası
+    const gorseller = haberler.map((h) => h.firstElementChild.offsetHeight).sort((a, b) => a - b);
+    akis.style.setProperty("--orta", `${gorseller[gorseller.length >> 1] / 2}px`);
     kutu.scrollTo({ top: sira * boy, behavior: "instant" });
   };
-  let en = 0;
   new ResizeObserver(() => { if (kutu.clientWidth !== en) { en = kutu.clientWidth; olc(); } }).observe(kutu);
   document.fonts?.ready.then(olc);
+  kutu.addEventListener("touchstart", () => { hedef = null; }, { passive: true });
   kutu.addEventListener("scroll", () => {
     if (!boy) return;
-    const n = Math.round(kutu.scrollTop / boy);
-    isaretle(n % haberler.length);
-    if (kopya && kutu.scrollTop >= haberler.length * boy - 1) kopyayiAt();
+    if (hedef !== null) { if (Math.abs(kutu.scrollTop - hedef * boy) < 2) hedef = null; return; }
+    isaretle(Math.min(Math.round(kutu.scrollTop / boy), haberler.length - 1));
   }, { passive: true });
-  kutu.addEventListener("touchstart", () => akis.classList.add("tutuldu"), { passive: true });
-  for (const o of ["touchend", "touchcancel"]) kutu.addEventListener(o, () => akis.classList.remove("tutuldu"), { passive: true });
-  numaralar.forEach((c, i) => {
-    c.addEventListener("click", () => git(i));
-    c.addEventListener("animationend", sonraki);
-  });
-  for (const o of akis.querySelectorAll(".akis-ok")) o.addEventListener("click", () => (o.dataset.yon === "1" ? sonraki() : git((sira || haberler.length) - 1)));
-  dur.addEventListener("click", () => { dur.textContent = akis.classList.toggle("durdu") ? "Devam et" : "Durdur"; });
+  numaralar.forEach((c, i) => c.addEventListener("click", () => git(i)));
+  for (const o of akis.querySelectorAll(".akis-ok")) o.addEventListener("click", () => git((sira + +o.dataset.yon + haberler.length) % haberler.length));
 }
 
 // Tarihi geçen etkinlikleri gizle

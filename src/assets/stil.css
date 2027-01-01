@@ -77,22 +77,16 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .akis-kutu{position:relative;border:1px solid var(--cizgi);border-bottom:0;border-radius:4px 4px 0 0;height:29rem;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
 .akis-kutu::-webkit-scrollbar{display:none}
 .akis-kutu .manset{height:var(--boy,100%);scroll-snap-align:start;scroll-snap-stop:always}
-.akis-alt{display:none}
-.js .akis-alt{display:flex;align-items:center;gap:.4rem;position:relative;margin-top:-1px;background:#fff;border:1px solid var(--cizgi);border-radius:0 0 4px 4px;padding:.75rem .5rem .75rem 1.25rem}
-.akis-no{flex:1;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.3rem}
-.akis-git{position:relative;height:2rem;padding:0;border:0;border-radius:3px;overflow:hidden;background:#ece7ee;color:inherit;font:600 .9375rem var(--ui);font-variant-numeric:tabular-nums;cursor:pointer}
+.akis-alt,.akis-ok{display:none}
+.akis-govde{position:relative}
+.js .akis-ok{display:grid;place-items:center;position:absolute;z-index:2;top:calc(var(--orta,8.5rem) - 1.375rem);width:2.75rem;height:2.75rem;padding:0;border:0;border-radius:50%;background:#fff;color:var(--murekkep);box-shadow:0 1px 6px #1d142059;cursor:pointer}
+.akis-ok.onceki{left:.75rem}.akis-ok.sonraki{right:.75rem}.js .akis-ok:hover{background:var(--nar);color:#fff}
+.js .akis-alt{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.3rem;position:relative;margin-top:-1px;background:#fff;border:1px solid var(--cizgi);border-radius:0 0 4px 4px;padding:.75rem 1.25rem}
+.akis-git{height:2rem;padding:0;border:0;border-radius:3px;background:#ece7ee;color:inherit;font:600 .9375rem var(--ui);font-variant-numeric:tabular-nums;cursor:pointer}
 .akis-git:hover{background:#d8cfdb}
 .akis-git[aria-current]{background:var(--nar);color:#fff}
-.akis-git[aria-current]::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:4px;background:linear-gradient(#f3b9c8,#f3b9c8) 0/0 100% no-repeat;animation:akis 7s linear forwards}
-.akis.durdu .akis-git::after,.akis.tutuldu .akis-git::after,.akis:has(:focus-visible) .akis-git::after{animation-play-state:paused}
-@media (hover:hover){.akis:hover .akis-git::after{animation-play-state:paused}}
-/* Farede tekerlek sayfayı kaydırsın; kutu oklar ve numaralarla gezilir */
+/* Farede tekerlek sayfayı kaydırsın; kutu numaralar ve oklarla gezilir */
 @media (hover:hover) and (pointer:fine){.akis-kutu{overflow-y:hidden}}
-@media (hover:none){.akis-ok{display:none}}
-@keyframes akis{to{background-size:100% 100%}}
-.akis-dur{font:600 .9375rem var(--ui);color:inherit;background:none;border:0;cursor:pointer;height:2.5rem;min-width:5.75rem;padding:0 .75rem}
-.akis-dur:hover{text-decoration:underline}
-.akis-ok{font:600 1.125rem var(--ui);color:inherit;background:none;border:0;cursor:pointer;width:2.25rem;height:2.5rem;padding:0;border-radius:4px}.akis-ok:hover{background:var(--zemin2)}
 .g-liste{display:flex;flex-direction:column}
 .g-liste .bolum-bas{align-items:center}.g-liste .bolum-bas h2{margin-right:auto}
 .kayan{position:relative;flex:1 1 0;min-height:22rem;height:0;overflow-y:auto;padding-right:.75rem;scrollbar-width:thin;scrollbar-color:#a99fae transparent}
@@ -311,7 +305,7 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
   .menu ul{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;padding-block:.4rem}
   .giris,.dortlu,.besli,.kisiler,.kaynaklar,.ikiye,.iki-yuz,.satirlar.cift,.etki li{grid-template-columns:minmax(0,1fr)}
   .giris>section{padding:0!important;border-left:0!important}
-  .js .akis-alt{flex-wrap:wrap;justify-content:flex-end;padding:.75rem .75rem .25rem}.akis-no{flex:1 0 100%}.akis-git{height:2.25rem}
+  .js .akis-alt{padding:.75rem}.akis-git{height:2.25rem}
   .kisi-mini{grid-template-columns:1fr}
   .satir,.cift .satir{grid-template-columns:6.5rem minmax(0,1fr);gap:1rem}.satir h3{font-size:1.125rem}
   .etkinlik,.yatirim,.ikiye .yatirim,.harf dl>div{grid-template-columns:minmax(0,1fr);gap:.2rem}
@@ -319,4 +313,4 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
   .suzgec legend{float:none;margin-bottom:.4rem}
   .alt-ic{grid-template-columns:1fr 1fr}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.akis-git[aria-current]::after{content:none}.akis-dur{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
