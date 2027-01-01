@@ -61,6 +61,13 @@ if (akis) {
   for (const o of akis.querySelectorAll(".akis-ok")) o.addEventListener("click", () => git((sira + +o.dataset.yon + haberler.length) % haberler.length));
 }
 
+// Telefonda listelerin ilk beş haberi görünür, düğme kalanını açar
+for (const d of document.querySelectorAll(".daha")) d.addEventListener("click", () => {
+  const liste = d.closest(".g-liste");
+  liste.classList.add("acik");
+  liste.querySelector("li:nth-child(6) h3 a")?.focus({ preventScroll: true });
+});
+
 // Tarihi geçen etkinlikleri gizle
 const bugun = new Date().toISOString().slice(0, 10);
 for (const e of document.querySelectorAll("[data-bitis]")) if (e.dataset.bitis < bugun) e.remove();
