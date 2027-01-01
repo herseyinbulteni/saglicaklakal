@@ -16,7 +16,7 @@ const azHareket = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const akis = document.querySelector(".akis");
 if (akis) {
   const kutu = akis.querySelector(".akis-kutu"), haberler = [...kutu.children], numaralar = [...akis.querySelectorAll(".akis-git")];
-  let sira = 0, boy = 0, en = 0, hedef = null;
+  let sira = 0, boy = 0, en = 0, yuk = 0, hedef = null;
   // Fotoğraf, haberi ekrana gelmeden hazır olsun
   const yukle = (n) => haberler[n]?.querySelector("img[loading=lazy]")?.setAttribute("loading", "eager");
   yukle(1);
@@ -36,18 +36,20 @@ if (akis) {
     isaretle(n);
   };
   const olc = () => {
-    kutu.style.height = "auto";
+    // Kutu ekrana göre boylanır, en uzun yazılı haberden kısa olamaz
     kutu.style.setProperty("--boy", "auto");
-    const yeni = Math.ceil(Math.max(...haberler.map((h) => h.getBoundingClientRect().height)));
-    kutu.style.height = `${yeni + kutu.offsetHeight - kutu.clientHeight}px`;
-    kutu.style.setProperty("--boy", `${yeni}px`);
-    boy = yeni;
+    const kenar = kutu.offsetHeight - kutu.clientHeight;
+    kutu.style.setProperty("--en-az", `${Math.ceil(Math.max(...haberler.map((h) => h.getBoundingClientRect().height))) + kenar}px`);
+    boy = kutu.getBoundingClientRect().height - kenar;
+    kutu.style.setProperty("--boy", `${boy}px`);
+    en = kutu.clientWidth;
+    yuk = kutu.clientHeight;
     // Oklar her haberde aynı yerde dursun: fotoğrafların çoğunun tam ortası
     const gorseller = haberler.map((h) => h.firstElementChild.offsetHeight).sort((a, b) => a - b);
     akis.style.setProperty("--orta", `${gorseller[gorseller.length >> 1] / 2}px`);
     kutu.scrollTo({ top: sira * boy, behavior: "instant" });
   };
-  new ResizeObserver(() => { if (kutu.clientWidth !== en) { en = kutu.clientWidth; olc(); } }).observe(kutu);
+  new ResizeObserver(() => { if (kutu.clientWidth !== en || kutu.clientHeight !== yuk) olc(); }).observe(kutu);
   document.fonts?.ready.then(olc);
   kutu.addEventListener("touchstart", () => { hedef = null; }, { passive: true });
   kutu.addEventListener("scroll", () => {

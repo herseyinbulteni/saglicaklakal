@@ -60,25 +60,27 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .terimler a:hover{border-color:var(--murekkep)}
 
 /* Ana sayfa girişi */
-.giris{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,3.4fr) minmax(0,3.4fr);padding:1.75rem var(--kenar) 0}
+/* Büyük haber alanı numaralarıyla birlikte ilk ekrana sığar: --ust, alanın üstündeki başlık ve menülerin boyudur */
+.giris{--ust:12.4rem;--alan:clamp(24rem,calc(100svh - var(--ust)),46rem);display:grid;grid-template-columns:minmax(0,6fr) minmax(0,3.4fr) minmax(0,3.4fr);padding:1.25rem var(--kenar) 0}
+.g-manset{display:flex;flex-direction:column;min-height:var(--alan)}
 .giris>section{padding:0 var(--ara)}
 .giris>section:first-child{padding-left:0}.giris>section:last-child{padding-right:0}
 .giris>section+section{border-left:1px solid var(--cizgi)}
 .manset{position:relative;background:#fff;display:flex;flex-direction:column}
-.manset h2{font-size:clamp(1.75rem,2.75vw,2.5rem);line-height:1.14;letter-spacing:-.02em;margin:.5rem 0 .6rem}
+.manset h2{font-size:clamp(1.5rem,min(max(1.75rem,2.75vw),4.3svh),2.5rem);line-height:1.14;letter-spacing:-.02em;margin:.5rem 0 .6rem}
 .manset h2 a::after{content:"";position:absolute;inset:0}
 .manset:hover h2 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
 .manset .kunye a{position:relative;z-index:1}
-.akis-yazi>p:last-child{font-size:1.125rem;line-height:1.5}
-.akis-gorsel{flex:1 0 clamp(11rem,19vw,17rem);height:clamp(11rem,19vw,17rem);overflow:hidden}
+.akis-yazi>p:last-child{font-size:clamp(1rem,2.3svh,1.125rem);line-height:1.45}
+.akis-gorsel{flex:1 0 7.5rem;height:7.5rem;overflow:hidden}
 .akis-gorsel svg{width:auto;height:100%;aspect-ratio:3/2;margin:0 auto;overflow:visible}
 .akis-gorsel svg>rect:first-child{x:-2400px;width:6000px}
 .akis-yazi{padding:1.1rem 1.25rem .9rem}
-.akis-kutu{position:relative;border:1px solid var(--cizgi);border-bottom:0;border-radius:4px 4px 0 0;height:29rem;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+.akis-kutu{position:relative;border:1px solid var(--cizgi);border-bottom:0;border-radius:4px 4px 0 0;flex:1 1 0;min-height:var(--en-az,0);overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
 .akis-kutu::-webkit-scrollbar{display:none}
-.akis-kutu .manset{height:var(--boy,100%);scroll-snap-align:start;scroll-snap-stop:always}
+.akis-kutu .manset{height:var(--boy,calc(var(--alan) - 6rem));scroll-snap-align:start;scroll-snap-stop:always}
 .akis-alt,.akis-ok{display:none}
-.akis-govde{position:relative}
+.akis-govde{position:relative;flex:1 1 auto;display:flex;flex-direction:column}
 .js .akis-ok{display:grid;place-items:center;position:absolute;z-index:2;top:calc(var(--orta,8.5rem) - 1.375rem);width:2.75rem;height:2.75rem;padding:0;border:0;border-radius:50%;background:#fff;color:var(--murekkep);box-shadow:0 1px 6px #1d142059;cursor:pointer}
 .akis-ok.onceki{left:.75rem}.akis-ok.sonraki{right:.75rem}.js .akis-ok:hover{background:var(--nar);color:#fff}
 .js .akis-alt{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.3rem;position:relative;margin-top:-1px;background:#fff;border:1px solid var(--cizgi);border-radius:0 0 4px 4px;padding:.75rem 1.25rem}
@@ -92,6 +94,12 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .kayan{position:relative;flex:1 1 0;min-height:22rem;height:0;overflow-y:auto;padding-right:.75rem;scrollbar-width:thin;scrollbar-color:#a99fae transparent}
 /* Dokunmatik ekranda listenin dışında sayfayı kaydıracak yer kalsın */
 @media (hover:none){.kayan{min-height:17rem}}
+@media (min-width:70.01rem){.kayan{min-height:12rem}}
+@media (min-width:48.01rem) and (max-height:50rem){
+  .ust-ic{padding-block:.7rem .55rem}.giris{--ust:11.55rem}
+  .akis-yazi{padding-block:.8rem .7rem}.manset h2{margin:.35rem 0 .45rem}
+  .js .akis-alt{padding-block:.6rem}.akis-git{height:1.75rem}
+}
 .giris .bolum-bas{border-top:0;padding-top:0;margin-bottom:.35rem}
 .g-liste li{padding:.75rem 0}.g-liste li+li{border-top:1px solid var(--cizgi)}
 .g-liste h3{font-size:1.0625rem;line-height:1.3;margin-bottom:.3rem}
@@ -289,7 +297,7 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
 }
 
 @media (max-width:70rem){
-  .giris{grid-template-columns:1fr 1fr;row-gap:2rem}
+  .giris{--ust:14.95rem;grid-template-columns:1fr 1fr;row-gap:2rem}
   .g-manset{grid-column:1/-1;padding:0!important}
   .giris>section:nth-child(2){border-left:0;padding-left:0}
   .dortlu{grid-template-columns:1fr 1fr}.besli,.kisiler,.kaynaklar{grid-template-columns:1fr 1fr}
@@ -305,7 +313,9 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
   .menu ul{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;padding-block:.4rem}
   .giris,.dortlu,.besli,.kisiler,.kaynaklar,.ikiye,.iki-yuz,.satirlar.cift,.etki li{grid-template-columns:minmax(0,1fr)}
   .giris>section{padding:0!important;border-left:0!important}
-  .js .akis-alt{padding:.75rem}.akis-git{height:2.25rem}
+  .giris{--ust:9.6rem;--alan:clamp(24rem,calc(100svh - var(--ust)),36rem);padding-top:1rem}
+  .js .akis-alt{padding:.6rem .75rem}.akis-yazi{padding:.8rem 1rem .7rem}
+  .manset h2{font-size:clamp(1.375rem,min(6.6vw,3.7svh),1.75rem);margin:.35rem 0 .45rem}
   .kisi-mini{grid-template-columns:1fr}
   .satir,.cift .satir{grid-template-columns:6.5rem minmax(0,1fr);gap:1rem}.satir h3{font-size:1.125rem}
   .etkinlik,.yatirim,.ikiye .yatirim,.harf dl>div{grid-template-columns:minmax(0,1fr);gap:.2rem}
