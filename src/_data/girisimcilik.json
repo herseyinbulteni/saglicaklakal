@@ -254,6 +254,20 @@
       "kaynak": "HIT Consultant"
     },
     {
+      "tarih": "2026-12-09",
+      "sirket": "ImageMover",
+      "ulke": "ABD",
+      "tutar": "Açıklanmadı",
+      "tur": "Satın alma",
+      "yatirimci": "XiFin",
+      "aciklama": "Eczanede verilen klinik hizmetlerin kaydını ve faturasını aynı iş akışında tutan yazılım geliştiriyor. Şirket XiFin’in bağlı kuruluşu oldu.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://news.outsourceaccelerator.com/xifin-acquires-imagemover/",
+      "kaynak": "Outsource Accelerator"
+    },
+    {
       "tarih": "2026-12-04",
       "sirket": "PlushCare",
       "ulke": "ABD",
@@ -1091,6 +1105,16 @@
       "url": "https://www.cubeincubation.com/tr/altyapi-imkanlarimiz"
     },
     {
+      "ad": "Sağlık Teknokenti, Sağlık Bilimleri Üniversitesi",
+      "sehir": "İstanbul",
+      "ulke": "Türkiye",
+      "aciklama": "Pendik’te Şubat 2024’te açılan teknokent. Sağlık girişimleri ve Ar-Ge şirketleri, üniversitenin akademisyenleri ve bağlı hastaneleriyle birlikte çalışabiliyor.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://www.dha.com.tr/teknoloji/sanayi-ve-teknoloji-bakani-kacir-saglik-teknokenti-acilis-torenine-katildi-2385387"
+    },
+    {
       "ad": "Samsun Medikal Sanayi Kümelenmesi (MEDİKÜM)",
       "sehir": "Samsun",
       "ulke": "Türkiye",
@@ -1329,7 +1353,7 @@
       "ad": "TÜBİTAK 1812 BiGG Yatırım",
       "ulke": "Türkiye",
       "tur": "Hibe ve destek",
-      "aciklama": "İş fikri olan girişimcilere açık. Yüzde 3 hisse karşılığı 1.350.000 TL yatırım öngörülüyor. 2027-1 ön başvuruları bazı uygulayıcı kuruluşlarda kasımda kapandı.",
+      "aciklama": "İş fikri olan girişimcilere açık. Yüzde 3 hisse karşılığı 1.350.000 TL yatırım öngörülüyor. 2026’nın ikinci çağrısında 103 girişimci seçildi. 2027-1 ön başvuruları bazı uygulayıcı kuruluşlarda kasımda kapandı.",
       "konular": [
         "dijital-saglik",
         "yapay-zeka"
@@ -1359,6 +1383,19 @@
         "robotik"
       ],
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi"
+    },
+    {
+      "ad": "TÜBİTAK 1709 Eurostars 2027/1",
+      "ulke": "Türkiye",
+      "tur": "Hibe ve destek",
+      "aciklama": "Türkiye’den bir kuruluşun en az bir yabancı ortakla yürüteceği, pazara dönük Ar-Ge projelerine destek. Sağlığa özel değil. Uluslararası başvuru 4 Mart 2027’de, ulusal ön proje başvurusu 24 Mart’ta bitiyor.",
+      "konular": [
+        "dijital-saglik",
+        "giyilebilir",
+        "robotik"
+      ],
+      "url": "https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi",
+      "bitis": "2027-03-04"
     },
     {
       "ad": "KOSGEB Girişimci Destek Programı",
@@ -1464,13 +1501,12 @@
       "ad": "MassRobotics Healthcare Robotics Startup Catalyst",
       "ulke": "ABD",
       "tur": "Hızlandırıcı",
-      "aciklama": "Sağlık robotu girişimlerine ücretsiz ve hisse almadan mentorluk. Tüm ülkelerden ekiplere açık. Son başvuru 31 Aralık 2026.",
+      "aciklama": "Sağlık robotu girişimlerine ücretsiz ve hisse almadan mentorluk. Tüm ülkelerden ekiplere açık. 2027 dönemi için başvurular kapandı, seçilen ekipler şubat başında açıklanacak.",
       "konular": [
         "robotik",
         "yapay-zeka"
       ],
-      "url": "https://www.massrobotics.org/opportunities/healthcare-robotics-catalyst/",
-      "bitis": "2026-12-31"
+      "url": "https://www.massrobotics.org/opportunities/healthcare-robotics-catalyst/"
     },
     {
       "ad": "Paratus Dijital Sağlık Hızlandırıcısı, 3. yıl",
@@ -1591,6 +1627,13 @@
       "tarih": "2026-12",
       "url": "https://kpmg.com/tr/tr/insights/2026/12/turkiye-startup-yatirimlari-q3-2026.html",
       "kaynak": "KPMG Türkiye ve 212"
+    },
+    {
+      "ad": "Sağlıkta yapay zekâ harcamaları 2026",
+      "aciklama": "Yatırım şirketi Menlo Ventures’a göre sağlıkta yapay zekâ harcaması 2026’da 2,5 kat artıp 3,7 milyar dolara çıktı. Paranın yarısı sağlığa özel geliştirilen araçlara gitti.",
+      "tarih": "2026-11",
+      "url": "https://menlovc.com/perspective/2026-the-state-of-ai-in-healthcare/",
+      "kaynak": "Menlo Ventures"
     },
     {
       "ad": "Health at a Glance: Europe 2026",

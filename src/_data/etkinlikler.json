@@ -581,6 +581,36 @@
   "sonBasvuru": "2027-05-01"
  },
  {
+  "ad": "LSI Europe ’27",
+  "baslangic": "2027-09-08",
+  "bitis": "2027-09-11",
+  "sehir": "Barselona",
+  "ulke": "İspanya",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "dijital-saglik",
+   "robotik"
+  ],
+  "aciklama": "Tıbbi cihaz girişimlerinin yatırımcılara sunum yaptığı Avrupa zirvesi. Kayıt ve sunum başvuruları açık.",
+  "url": "https://www.lsieuropesummit.com/",
+  "sonBasvuru": "",
+  "girisim": true
+ },
+ {
+  "ad": "WT Wearable Technologies Conference 2027 USA",
+  "baslangic": "2027-09-14",
+  "bitis": "2027-09-15",
+  "sehir": "Mountain View",
+  "ulke": "ABD",
+  "bicim": "Yüz yüze",
+  "konular": [
+   "giyilebilir"
+  ],
+  "aciklama": "Giyilebilir cihaz üreticileri ve teknoloji firmaları için iki günlük konferans, Bilgisayar Tarihi Müzesi’nde.",
+  "url": "https://wearable-technologies.com/events/wt-wearable-technologies-conference-2027-usa",
+  "sonBasvuru": ""
+ },
+ {
   "ad": "REHACARE 2027",
   "baslangic": "2027-09-15",
   "bitis": "2027-09-18",

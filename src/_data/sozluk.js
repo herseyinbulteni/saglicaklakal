@@ -58,6 +58,7 @@ const terimler = [
   ["Meta-analiz", D, "Aynı soruyu araştıran çalışmaların sonuçlarını istatistikle birleştiren yöntem. Sonucun gücü, içine alınan çalışmaların niteliğine bağlıdır."],
   ["SpO2", G, "Kandaki oksijen doygunluğunun parmak ya da bilekten ışıkla yapılan tahmini."],
   ["Sosyal robot", R, "Yaşlı bakımı ya da çocuk hastalarla iletişim gibi alanlarda insanla etkileşim için tasarlanan robot."],
+  ["Tansiyon holteri", G, "Kola takılan manşonla gün boyu ve uykuda düzenli aralıklarla tansiyon ölçen taşınabilir cihaz. Yüksek tansiyon tanısını doğrulamada kullanılır."],
   ["Taban oranı", Y, "Bir hastalığın toplumdaki ya da incelenen gruptaki sıklığı. Test sonuçlarını yorumlarken hesaba katılması gerekir."],
   ["Tele-ICU", T, "Yoğun bakımdaki hastaların başka bir merkezdeki uzman ekip tarafından da uzaktan izlenmesi."],
   ["Telecerrahi", R, "Cerrahın robotu hastadan uzak bir yerden yönettiği ameliyat. Bağlantı gecikmesi en önemli kısıttır."],
