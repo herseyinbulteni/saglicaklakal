@@ -8,7 +8,7 @@ layout: temel.njk
 {% set bilimUrl = bilimsel | adresler %}
 {% set bilimTum = guncel | bilim | adresler %}
 {% set haber = guncel | adsiz([m.url]) | adsiz(bilimTum) %}
-{% set akan = [m] | concat(haber | ilk(4)) %}
+{% set akan = [m] | concat(guncel | adsiz([m.url]) | ilk(19)) %}
 {% set kalan = guncel | bilim | adsiz([m.url]) | adsiz(bilimUrl) %}
 <h1 class="gizli">Sağlıcakla Kal: sağlık teknolojileri portalı</h1>
 <div class="giris">
@@ -24,7 +24,7 @@ layout: temel.njk
     {% endfor %}
     </ul>
     <div class="akis-alt">
-      {% for h in akan %}<button type="button" class="akis-git" aria-label="{{ loop.index }}. haber: {{ h.data.title }}"{% if loop.first %} aria-current="true"{% endif %}><span></span></button>{% endfor %}
+      <div class="akis-no">{% for h in akan %}<button type="button" class="akis-git" aria-label="{{ loop.index }}. haber: {{ h.data.title }}"{% if loop.first %} aria-current="true"{% endif %}>{{ loop.index }}</button>{% endfor %}</div>
       <button type="button" class="akis-ok" data-yon="-1" aria-label="Önceki haber">↑</button><button type="button" class="akis-ok" data-yon="1" aria-label="Sonraki haber">↓</button>
       <button type="button" class="akis-dur">Durdur</button>
     </div>
