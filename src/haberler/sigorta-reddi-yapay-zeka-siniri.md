@@ -3,7 +3,6 @@ title: ABD’de iki eyalette yapay zekâ sigorta talebini tek başına reddedeme
 ozet: Georgia ve Minnesota’da 1 Ocak 2027’den itibaren tedavi talebini reddetmeden önce bir sağlık uzmanının dosyayı incelemesi gerekecek.
 date: 2026-12-31T23:41:00+03:00
 kategori: yapay-zeka
-manset: true
 cizim: dosya
 foto:
   aciklama: "Yan yana duran dizüstü bilgisayar, boş kâğıt, kalem ve stetoskop"
