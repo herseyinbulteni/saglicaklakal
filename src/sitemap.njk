@@ -4,5 +4,5 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-{% for s in collections.all | dizinde %}<url><loc>{{ site.url }}{{ s.url }}</loc>{% if s.data.kategori %}<lastmod>{{ (s.data.guncelleme or s.date) | iso }}</lastmod><image:image><image:loc>{{ site.url }}/paylasim/{{ s.fileSlug }}.png</image:loc></image:image>{% elif s.url in ["/", "/haberler/"] or s.data.k %}<lastmod>{{ (collections.haberler | sonDegisen(s.data.k.slug)) | iso }}</lastmod>{% endif %}</url>
+{% for s in collections.all | dizinde %}<url><loc>{{ site.url }}{{ s.url }}</loc>{% if s.data.kategori %}<lastmod>{{ (s.data.guncelleme or s.date) | iso }}</lastmod><image:image><image:loc>{{ site.url }}{{ '/assets/foto/' + s.fileSlug + '.jpg' if s.data.foto else '/paylasim/' + s.fileSlug + '.png' }}</image:loc></image:image>{% elif s.url in ["/", "/haberler/"] or s.data.k %}<lastmod>{{ (collections.haberler | sonDegisen(s.data.k.slug)) | iso }}</lastmod>{% endif %}</url>
 {% endfor %}</urlset>

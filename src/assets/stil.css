@@ -321,6 +321,7 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
   .suzgec legend{float:none;margin-bottom:.4rem}
   .alt-ic{grid-template-columns:1fr 1fr}
 }
+.tanitim p{max-width:46rem;font-size:1.0625rem}.tanitim p a{color:var(--bag)}
 /* Telefonda ve dokunmatik tablette iki liste ayrı renkte başlıklı kutular olur, içleri kaymaz; parmak nerede olursa olsun sayfa kayar */
 .daha{display:none}
 @media (max-width:48rem),(max-width:70rem) and (hover:none){

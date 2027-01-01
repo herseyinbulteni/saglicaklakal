@@ -73,6 +73,9 @@ export default function (cfg) {
   cfg.addFilter("icsGun", (d, ek = 0) => new Date(Date.parse(d) + ek * 864e5).toISOString().slice(0, 10).replace(/-/g, ""));
   cfg.addFilter("icsMetin", (s) => s.replace(/([\\;,])/g, "\\$1"));
   cfg.addFilter("kategoride", (liste, slug) => liste.filter((h) => h.data.kategori === slug));
+  // Yazının kendisinden sonra gelenler, sona varınca baştan: eski yazılara da bağlantı gider
+  cfg.addFilter("komsu", (liste, url, n) => { const i = liste.findIndex((h) => h.url === url); return [...liste.slice(i + 1), ...liste.slice(0, i)].slice(0, n); });
+  cfg.addFilter("sonGunler", (liste, n) => liste.filter((h) => Date.now() - h.date < n * 864e5));
   cfg.addFilter("ilk", (liste, n) => liste.slice(0, n));
   cfg.addFilter("concat", (a, b) => [...a, ...b]);
   cfg.addFilter("atla", (liste, n) => liste.slice(n));
