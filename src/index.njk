@@ -13,6 +13,7 @@ layout: temel.njk
 <h1 class="gizli">Sağlıcakla Kal: sağlık teknolojileri portalı</h1>
 <div class="giris">
   <section class="g-manset akis" aria-label="Güncel haberler">
+    <div class="akis-govde">
     <ul class="akis-kutu" tabindex="-1">
     {% for h in akan %}
       <li class="manset">
@@ -23,11 +24,10 @@ layout: temel.njk
       </li>
     {% endfor %}
     </ul>
-    <div class="akis-alt">
-      <div class="akis-no">{% for h in akan %}<button type="button" class="akis-git" aria-label="{{ loop.index }}. haber: {{ h.data.title }}"{% if loop.first %} aria-current="true"{% endif %}>{{ loop.index }}</button>{% endfor %}</div>
-      <button type="button" class="akis-ok" data-yon="-1" aria-label="Önceki haber">↑</button><button type="button" class="akis-ok" data-yon="1" aria-label="Sonraki haber">↓</button>
-      <button type="button" class="akis-dur">Durdur</button>
+    <button type="button" class="akis-ok onceki" data-yon="-1" aria-label="Önceki haber"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="akis-ok sonraki" data-yon="1" aria-label="Sonraki haber"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
+    <div class="akis-alt" role="group" aria-label="Haber seç">{% for h in akan %}<button type="button" class="akis-git" aria-label="{{ loop.index }}. haber: {{ h.data.title }}"{% if loop.first %} aria-current="true"{% endif %}>{{ loop.index }}</button>{% endfor %}</div>
   </section>
   <section class="g-liste" aria-label="Son haberler">
     <div class="bolum-bas"><h2>Son haberler</h2><a href="/haberler/">Tümü</a></div>
