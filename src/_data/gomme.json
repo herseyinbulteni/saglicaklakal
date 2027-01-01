@@ -130,6 +130,10 @@
   "kaynak": "MED",
   "no": "43008214"
  },
+ "https://doi.org/10.1097/HJH.0000000000004415": {
+  "kaynak": "MED",
+  "no": "42644439"
+ },
  "https://doi.org/10.1111/os.70491": {
   "kaynak": "MED",
   "no": "43230536",
@@ -154,9 +158,18 @@
   "kaynak": "MED",
   "no": "42446361"
  },
+ "https://doi.org/10.1161/HYP.0000000000000254": {
+  "kaynak": "MED",
+  "no": "41376592"
+ },
  "https://doi.org/10.1177/1357633X261515742": {
   "kaynak": "MED",
   "no": "43216255"
+ },
+ "https://doi.org/10.1177/20552076261415923": {
+  "kaynak": "MED",
+  "no": "41602947",
+  "acik": true
  },
  "https://doi.org/10.1371/journal.pdig.0001597": {
   "kaynak": "MED",
