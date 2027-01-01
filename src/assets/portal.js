@@ -12,11 +12,11 @@ dugme?.addEventListener("click", () => {
 
 const azHareket = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Üstteki haber kutusu: okur numaralarla, fotoğrafın yanındaki oklarla, telefonda ayrıca elle kaydırarak gezer. Kendiliğinden değişmez.
+// Üstteki haber kutusu: okur numaralarla, fotoğrafın yanındaki oklarla, telefonda ayrıca parmakla sağa sola kaydırarak gezer. Kendiliğinden değişmez.
 const akis = document.querySelector(".akis");
 if (akis) {
   const kutu = akis.querySelector(".akis-kutu"), haberler = [...kutu.children], numaralar = [...akis.querySelectorAll(".akis-git")];
-  let sira = 0, boy = 0, en = 0, yuk = 0, hedef = null;
+  let sira = 0, en = 0, hedef = null;
   // Fotoğraf, haberi ekrana gelmeden hazır olsun
   const yukle = (n) => haberler[n]?.querySelector("img[loading=lazy]")?.setAttribute("loading", "eager");
   yukle(1);
@@ -30,32 +30,26 @@ if (akis) {
   const git = (n) => {
     const hemen = azHareket || Math.abs(n - sira) > 1;
     yukle(n);
-    kutu.scrollTo({ top: n * boy, behavior: hemen ? "instant" : "smooth" });
+    kutu.scrollTo({ left: n * en, behavior: hemen ? "instant" : "smooth" });
     // Numara hemen değişir; kayma bitene kadar ara konumlar sayılmaz, peş peşe basışlar boşa gitmez
     hedef = hemen ? null : n;
     isaretle(n);
   };
   const olc = () => {
-    // Kutu ekrana göre boylanır, en uzun yazılı haberden kısa olamaz
-    kutu.style.setProperty("--boy", "auto");
-    const kenar = kutu.offsetHeight - kutu.clientHeight;
-    kutu.style.setProperty("--en-az", `${Math.ceil(Math.max(...haberler.map((h) => h.getBoundingClientRect().height))) + kenar}px`);
-    boy = kutu.getBoundingClientRect().height - kenar;
-    kutu.style.setProperty("--boy", `${boy}px`);
-    en = kutu.clientWidth;
-    yuk = kutu.clientHeight;
+    en = haberler[0].getBoundingClientRect().width;
     // Oklar her haberde aynı yerde dursun: fotoğrafların çoğunun tam ortası
     const gorseller = haberler.map((h) => h.firstElementChild.offsetHeight).sort((a, b) => a - b);
     akis.style.setProperty("--orta", `${gorseller[gorseller.length >> 1] / 2}px`);
-    kutu.scrollTo({ top: sira * boy, behavior: "instant" });
+    hedef = null;
+    kutu.scrollTo({ left: sira * en, behavior: "instant" });
   };
-  new ResizeObserver(() => { if (kutu.clientWidth !== en || kutu.clientHeight !== yuk) olc(); }).observe(kutu);
+  new ResizeObserver(olc).observe(kutu);
   document.fonts?.ready.then(olc);
   kutu.addEventListener("touchstart", () => { hedef = null; }, { passive: true });
   kutu.addEventListener("scroll", () => {
-    if (!boy) return;
-    if (hedef !== null) { if (Math.abs(kutu.scrollTop - hedef * boy) < 2) hedef = null; return; }
-    isaretle(Math.min(Math.round(kutu.scrollTop / boy), haberler.length - 1));
+    if (!en) return;
+    if (hedef !== null) { if (Math.abs(kutu.scrollLeft - hedef * en) < 2) hedef = null; return; }
+    isaretle(Math.min(Math.round(kutu.scrollLeft / en), haberler.length - 1));
   }, { passive: true });
   numaralar.forEach((c, i) => c.addEventListener("click", () => git(i)));
   for (const o of akis.querySelectorAll(".akis-ok")) o.addEventListener("click", () => git((sira + +o.dataset.yon + haberler.length) % haberler.length));
