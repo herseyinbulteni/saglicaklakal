@@ -1,7 +1,7 @@
 export default {
   ad: "Sağlıcakla Kal",
   url: "https://saglicaklakal.com",
-  aciklama: "Dijital sağlık, giyilebilir teknolojiler, sağlık robotiği ve tıpta yapay zekâ üzerine kaynaklı haberler.",
+  aciklama: "Sağlıcakla Kal, dijital sağlık, giyilebilir teknoloji, sağlık robotiği ve tıpta yapay zekâ haberlerini kaynağıyla aktaran sağlık teknolojileri portalıdır.",
   // Google Analytics ölçüm kimliği (G-...). Boşsa ölçüm ve çerez bildirimi kapalıdır.
   analitik: process.env.ANALITIK ?? "G-Y0ZKGB2HE9",
   // Haftalık bülten için e-posta toplayan Google formu. Boşsa bülten penceresi çıkmaz.

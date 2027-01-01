@@ -38,7 +38,7 @@ layout: temel.njk
   <p><a class="git" href="/konu/{{ k.slug }}/">{{ k.ad }} sayfasına git</a></p>
 </aside>
 </div>
-{% set ayni = collections.haberler | adsiz([page.url]) | kategoride(kategori) | ilk(4) %}
+{% set ayni = collections.haberler | kategoride(kategori) | komsu(page.url, 4) %}
 <section class="bolum">
   <div class="bolum-bas"><h2>{{ k.ad }} konusunda diğer yazılar</h2><a href="/konu/{{ k.slug }}/">Tümü</a></div>
   <div class="dortlu">{% for h in ayni %}{{ kart(h, k) }}{% endfor %}</div>

@@ -1,0 +1,8 @@
+---
+permalink: /haber-haritasi.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+{% for h in collections.haberler | guncel | sonGunler(2) %}<url><loc>{{ site.url }}{{ h.url }}</loc><news:news><news:publication><news:name>{{ site.ad }}</news:name><news:language>tr</news:language></news:publication><news:publication_date>{{ h.date | iso }}</news:publication_date><news:title>{{ h.data.title }}</news:title></news:news></url>
+{% endfor %}</urlset>

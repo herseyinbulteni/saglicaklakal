@@ -4,7 +4,7 @@ pagination: { data: kategoriler, size: 1, alias: k, addAllPagesToCollections: tr
 permalink: "/konu/{{ k.slug }}/"
 eleventyComputed:
   title: "{{ k.ad }}"
-  seo: "{{ k.ad }} haberleri, uzmanları ve etkinlikleri"
+  seo: "{{ k.seo }}"
   ozet: "{{ k.aciklama }} Haberler, araştırmalar, takip edilecek kişiler, kurumlar ve etkinlikler."
 ---
 {% from "parca.njk" import kart, satir, kisi, kaynak, etkinlik %}
