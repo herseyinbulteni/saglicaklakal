@@ -70,7 +70,7 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .manset:hover h2 a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
 .manset .kunye a{position:relative;z-index:1}
 .akis-yazi>p:last-child{font-size:1.125rem;line-height:1.5}
-.akis-gorsel{height:clamp(11rem,19vw,17rem);overflow:hidden;flex:none}
+.akis-gorsel{flex:1 0 clamp(11rem,19vw,17rem);height:clamp(11rem,19vw,17rem);overflow:hidden}
 .akis-gorsel svg{width:auto;height:100%;aspect-ratio:3/2;margin:0 auto;overflow:visible}
 .akis-gorsel svg>rect:first-child{x:-2400px;width:6000px}
 .akis-yazi{padding:1.1rem 1.25rem .9rem}
@@ -78,14 +78,15 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .akis-kutu::-webkit-scrollbar{display:none}
 .akis-kutu .manset{height:var(--boy,100%);scroll-snap-align:start;scroll-snap-stop:always}
 .akis-alt{display:none}
-.js .akis-alt{display:flex;align-items:center;gap:.4rem;border:1px solid var(--cizgi);border-top:0;border-radius:0 0 4px 4px;padding:0 .5rem .5rem 1.25rem}
-.akis-git{flex:1;height:2.5rem;padding:0;border:0;background:none;cursor:pointer}
-.akis-git span{display:block;height:4px;border-radius:2px;background:linear-gradient(var(--nar),var(--nar)) 0/0 100% no-repeat #cfc5d2}
-.akis-git:hover span{background-color:#8a7f8e}
-.akis-git[aria-current] span{animation:akis 7s linear forwards}
-.akis.durdu .akis-git span,.akis.tutuldu .akis-git span,.akis:has(:focus-visible) .akis-git span{animation-play-state:paused}
-@media (hover:hover){.akis:hover .akis-git span{animation-play-state:paused}}
-/* Farede tekerlek sayfayı kaydırsın; kutu oklar ve çubuklarla gezilir */
+.js .akis-alt{display:flex;align-items:center;gap:.4rem;position:relative;margin-top:-1px;background:#fff;border:1px solid var(--cizgi);border-radius:0 0 4px 4px;padding:.75rem .5rem .75rem 1.25rem}
+.akis-no{flex:1;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.3rem}
+.akis-git{position:relative;height:2rem;padding:0;border:0;border-radius:3px;overflow:hidden;background:#ece7ee;color:inherit;font:600 .9375rem var(--ui);font-variant-numeric:tabular-nums;cursor:pointer}
+.akis-git:hover{background:#d8cfdb}
+.akis-git[aria-current]{background:var(--nar);color:#fff}
+.akis-git[aria-current]::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:4px;background:linear-gradient(#f3b9c8,#f3b9c8) 0/0 100% no-repeat;animation:akis 7s linear forwards}
+.akis.durdu .akis-git::after,.akis.tutuldu .akis-git::after,.akis:has(:focus-visible) .akis-git::after{animation-play-state:paused}
+@media (hover:hover){.akis:hover .akis-git::after{animation-play-state:paused}}
+/* Farede tekerlek sayfayı kaydırsın; kutu oklar ve numaralarla gezilir */
 @media (hover:hover) and (pointer:fine){.akis-kutu{overflow-y:hidden}}
 @media (hover:none){.akis-ok{display:none}}
 @keyframes akis{to{background-size:100% 100%}}
@@ -310,6 +311,7 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
   .menu ul{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;padding-block:.4rem}
   .giris,.dortlu,.besli,.kisiler,.kaynaklar,.ikiye,.iki-yuz,.satirlar.cift,.etki li{grid-template-columns:minmax(0,1fr)}
   .giris>section{padding:0!important;border-left:0!important}
+  .js .akis-alt{flex-wrap:wrap;justify-content:flex-end;padding:.75rem .75rem .25rem}.akis-no{flex:1 0 100%}.akis-git{height:2.25rem}
   .kisi-mini{grid-template-columns:1fr}
   .satir,.cift .satir{grid-template-columns:6.5rem minmax(0,1fr);gap:1rem}.satir h3{font-size:1.125rem}
   .etkinlik,.yatirim,.ikiye .yatirim,.harf dl>div{grid-template-columns:minmax(0,1fr);gap:.2rem}
@@ -317,4 +319,4 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
   .suzgec legend{float:none;margin-bottom:.4rem}
   .alt-ic{grid-template-columns:1fr 1fr}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.akis-git[aria-current] span{animation:none;background-size:100% 100%}.akis-dur{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.akis-git[aria-current]::after{content:none}.akis-dur{display:none}}

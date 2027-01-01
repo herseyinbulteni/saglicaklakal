@@ -12,17 +12,27 @@ dugme?.addEventListener("click", () => {
 
 const azHareket = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Üstteki haber kutusu: okur da kaydırabilir. Süreyi etkin çubuğun CSS animasyonu tutar, bitince sıradaki haber gelir.
+// Üstteki haber kutusu: okur da kaydırabilir. Süreyi etkin numaranın CSS animasyonu tutar, bitince sıradaki haber gelir.
 const akis = document.querySelector(".akis");
 if (akis) {
-  const kutu = akis.querySelector(".akis-kutu"), haberler = [...kutu.children], cubuklar = [...akis.querySelectorAll(".akis-git")], dur = akis.querySelector(".akis-dur");
+  const kutu = akis.querySelector(".akis-kutu"), haberler = [...kutu.children], numaralar = [...akis.querySelectorAll(".akis-git")], dur = akis.querySelector(".akis-dur");
   let sira = 0, boy = 0, kopya = null;
+  // Fotoğraf, haberi ekrana gelmeden hazır olsun
+  const yukle = (n) => haberler[n]?.querySelector("img[loading=lazy]")?.setAttribute("loading", "eager");
+  yukle(1);
   const isaretle = (n) => {
     if (n === sira) return;
-    cubuklar.forEach((c, i) => (i === n ? c.setAttribute("aria-current", "true") : c.removeAttribute("aria-current")));
+    yukle(n + 1);
+    numaralar.forEach((c, i) => (i === n ? c.setAttribute("aria-current", "true") : c.removeAttribute("aria-current")));
     sira = n;
   };
-  const git = (n) => kutu.scrollTo({ top: n * boy, behavior: azHareket ? "instant" : "smooth" });
+  // Uzaktaki habere giderken aradakiler tek tek geçmesin
+  const git = (n) => {
+    const hemen = azHareket || Math.abs(n - sira) > 1;
+    yukle(n);
+    kutu.scrollTo({ top: n * boy, behavior: hemen ? "instant" : "smooth" });
+    if (hemen) isaretle(n % haberler.length);
+  };
   const kopyayiAt = () => { if (!kopya) return; kopya.remove(); kopya = null; kutu.scrollTo({ top: 0, behavior: "instant" }); };
   const sonraki = () => {
     if (sira < haberler.length - 1) return git(sira + 1);
@@ -53,7 +63,7 @@ if (akis) {
   }, { passive: true });
   kutu.addEventListener("touchstart", () => akis.classList.add("tutuldu"), { passive: true });
   for (const o of ["touchend", "touchcancel"]) kutu.addEventListener(o, () => akis.classList.remove("tutuldu"), { passive: true });
-  cubuklar.forEach((c, i) => {
+  numaralar.forEach((c, i) => {
     c.addEventListener("click", () => git(i));
     c.addEventListener("animationend", sonraki);
   });
