@@ -278,5 +278,15 @@
   "calisma": "Abulibdeh ve ark., PLOS Digital Health, 2026",
   "tur": "Sistematik derleme",
   "url": "https://doi.org/10.1371/journal.pdig.0001597"
+ },
+ {
+  "yon": "karma",
+  "alan": "Hekim eğitimi",
+  "baslik": "Yapay zekâyla çalışan asistan hekimler biyopsi okumayı biraz daha iyi öğrendi",
+  "bulgu": "121 patoloji asistanının katıldığı çalışmada prostat görüntülerinde ilk sınav başarısı yüzde 69,7 yerine 74,3 oldu. Meme görüntülerinde fark ancak iki üç hafta sonra ortaya çıktı.",
+  "sinir": "Gruplar tam kurayla ayrılmadı. Prostat görüntülerindeki fark haftalar sonra anlamlı olmaktan çıktı, hastaya etkisi ölçülmedi.",
+  "calisma": "Talbot ve ark., NEJM AI, 2026",
+  "tur": "Kontrollü çalışma",
+  "url": "https://doi.org/10.1056/AIoa2600421"
  }
 ]
