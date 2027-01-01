@@ -76,9 +76,9 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .akis-gorsel svg{width:auto;height:100%;aspect-ratio:3/2;margin:0 auto;overflow:visible}
 .akis-gorsel svg>rect:first-child{x:-2400px;width:6000px}
 .akis-yazi{padding:1.1rem 1.25rem .9rem}
-.akis-kutu{position:relative;border:1px solid var(--cizgi);border-bottom:0;border-radius:4px 4px 0 0;flex:1 1 0;min-height:var(--en-az,0);overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+.akis-kutu{position:relative;border:1px solid var(--cizgi);border-bottom:0;border-radius:4px 4px 0 0;flex:1 1 auto;display:flex;overflow:auto hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
 .akis-kutu::-webkit-scrollbar{display:none}
-.akis-kutu .manset{height:var(--boy,calc(var(--alan) - 6rem));scroll-snap-align:start;scroll-snap-stop:always}
+.akis-kutu .manset{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
 .akis-alt,.akis-ok{display:none}
 .akis-govde{position:relative;flex:1 1 auto;display:flex;flex-direction:column}
 .js .akis-ok{display:grid;place-items:center;position:absolute;z-index:2;top:calc(var(--orta,8.5rem) - 1.375rem);width:2.75rem;height:2.75rem;padding:0;border:0;border-radius:50%;background:#fff;color:var(--murekkep);box-shadow:0 1px 6px #1d142059;cursor:pointer}
@@ -87,8 +87,6 @@ svg{display:block}.cizim{width:100%;height:100%}.foto{display:block;width:100%;h
 .akis-git{height:2rem;padding:0;border:0;border-radius:3px;background:#ece7ee;color:inherit;font:600 .9375rem var(--ui);font-variant-numeric:tabular-nums;cursor:pointer}
 .akis-git:hover{background:#d8cfdb}
 .akis-git[aria-current]{background:var(--nar);color:#fff}
-/* Farede tekerlek sayfayı kaydırsın; kutu numaralar ve oklarla gezilir */
-@media (hover:hover) and (pointer:fine){.akis-kutu{overflow-y:hidden}}
 .g-liste{display:flex;flex-direction:column}
 .g-liste .bolum-bas{align-items:center}.g-liste .bolum-bas h2{margin-right:auto}
 .kayan{position:relative;flex:1 1 0;min-height:22rem;height:0;overflow-y:auto;padding-right:.75rem;scrollbar-width:thin;scrollbar-color:#a99fae transparent}
