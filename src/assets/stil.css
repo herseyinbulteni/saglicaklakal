@@ -323,4 +323,14 @@ html:has(.pencere[open]){overflow:hidden;scrollbar-gutter:stable}
   .suzgec legend{float:none;margin-bottom:.4rem}
   .alt-ic{grid-template-columns:1fr 1fr}
 }
+/* Telefonda ve dokunmatik tablette iki liste ayrı renkte başlıklı kutular olur, içleri kaymaz; parmak nerede olursa olsun sayfa kayar */
+.daha{display:none}
+@media (max-width:48rem),(max-width:70rem) and (hover:none){
+  .g-liste{--lr:var(--nar)}.g-liste.bilimsel{--lr:var(--bag)}
+  .giris .g-liste .bolum-bas{margin:0;padding:.35rem 1rem;background:var(--lr);color:#fff;border-radius:4px 4px 0 0}
+  .g-liste .bolum-bas a{color:#fff;padding:.5rem 0 .5rem 1rem}.g-liste .bolum-bas :focus-visible{outline-color:#fff}
+  .kayan{flex:1 0 auto;height:auto;min-height:0;overflow:visible;padding:.15rem 1rem 0;border:1px solid var(--lr);border-top:0;border-radius:0 0 4px 4px}
+  .js .g-liste:not(.acik) li:nth-child(n+6){display:none}
+  .js .g-liste:not(.acik) .daha{display:block;width:calc(100% + 2rem);margin:0 -1rem;height:3rem;border:0;border-top:1px solid var(--cizgi);border-radius:0 0 3px 3px;background:var(--zemin2);color:var(--lr);font:600 1rem var(--ui);cursor:pointer}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

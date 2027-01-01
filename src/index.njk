@@ -31,11 +31,11 @@ layout: temel.njk
   </section>
   <section class="g-liste" aria-label="Son haberler">
     <div class="bolum-bas"><h2>Son haberler</h2><a href="/haberler/">Tümü</a></div>
-    <div class="kayan" tabindex="0" role="group" aria-label="Son haberler, kaydırılabilir liste"><ul>{% for h in haber | ilk(12) %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori) }}</li>{% endfor %}</ul></div>
+    <div class="kayan" tabindex="0" role="group" aria-label="Son haberler listesi"><ul>{% for h in haber | ilk(12) %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori) }}</li>{% endfor %}</ul><button type="button" class="daha">Daha fazla göster</button></div>
   </section>
-  <section class="g-liste" aria-label="Bilimsel gelişmeler">
+  <section class="g-liste bilimsel" aria-label="Bilimsel gelişmeler">
     <div class="bolum-bas"><h2>Bilimsel gelişmeler</h2><a href="/bilim/">Tümü</a></div>
-    <div class="kayan" tabindex="0" role="group" aria-label="Bilimsel gelişmeler, kaydırılabilir liste"><ul>{% for h in bilimsel %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori) }}</li>{% endfor %}</ul></div>
+    <div class="kayan" tabindex="0" role="group" aria-label="Bilimsel gelişmeler listesi"><ul>{% for h in bilimsel %}<li><h3><a href="{{ h.url }}">{{ h.data.title }}</a></h3>{{ kunye(h, h.data.kategori | kategori) }}</li>{% endfor %}</ul><button type="button" class="daha">Daha fazla göster</button></div>
   </section>
 </div>
 
