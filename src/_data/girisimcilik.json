@@ -15,6 +15,21 @@
       "kaynak": "Carlyle, şirket duyurusu"
     },
     {
+      "tarih": "2026-12-29",
+      "sirket": "SOLDOC",
+      "ulke": "Güney Kore",
+      "tutar": "8 milyar won",
+      "tur": "Ek yatırım",
+      "yatirimci": "Korea Venture Investment, Hyosung Ventures, NH Digital Alliance Fonu",
+      "aciklama": "Uzaktan muayene yapan muayenehanelere hasta kaydı yazılımı sunuyor. Tutar, 2026 boyunca alınan yatırımın toplamı.",
+      "konular": [
+        "telesaglik",
+        "dijital-saglik"
+      ],
+      "url": "https://www.etnews.com/20261229000378",
+      "kaynak": "Electronic Times"
+    },
+    {
       "tarih": "2026-12-24",
       "sirket": "HeartLab",
       "ulke": "Yeni Zelanda",
@@ -1475,6 +1490,17 @@
       "bitis": "2027-01-19"
     },
     {
+      "ad": "ERDERA Nadir Hastalıklar Çağrısı 2027",
+      "ulke": "Avrupa Birliği",
+      "tur": "Hibe ve destek",
+      "aciklama": "Yeni tanımlanan nadir hastalıklar üzerine uluslararası araştırma projelerine destek. Hasta kayıt sistemleri ve biyobelirteçler konular arasında. Türkiye’den ortaklar TÜBİTAK’a da başvuruyor. İlk aşamada son tarih 1 Şubat 2027.",
+      "konular": [
+        "dijital-saglik"
+      ],
+      "url": "https://tubitak.gov.tr/tr/duyuru/erdera-2027-uluslararasi-ortak-cagrisi-acildi",
+      "bitis": "2027-02-01"
+    },
+    {
       "ad": "Ufuk Avrupa Sağlık çağrıları 2027",
       "ulke": "Avrupa Birliği",
       "tur": "Hibe ve destek",
@@ -1557,7 +1583,7 @@
       "ad": "MedTech Innovator",
       "ulke": "ABD",
       "tur": "Hızlandırıcı",
-      "aciklama": "Tıbbi cihaz, tanı ve dijital sağlık girişimlerine beş aylık program. Her ülkeden şirket başvurabiliyor. Katılım ücreti 15 bin dolar.",
+      "aciklama": "Tıbbi cihaz, tanı ve dijital sağlık girişimlerine beş aylık program. Her ülkeden şirket başvurabiliyor. Katılım ücreti 15 bin dolar. Sonraki dönem için bekleme listesi açık.",
       "konular": [
         "dijital-saglik",
         "robotik"

@@ -288,5 +288,25 @@
   "calisma": "Talbot ve ark., NEJM AI, 2026",
   "tur": "Kontrollü çalışma",
   "url": "https://doi.org/10.1056/AIoa2600421"
+ },
+ {
+  "yon": "olumlu",
+  "alan": "Kapsülle bağırsak incelemesi",
+  "baslik": "Yapay zekâ, kapsül görüntülerinde daha çok polip bulup okuma süresini kısalttı",
+  "bulgu": "İngiltere’de 14 merkezden 673 hastanın görüntüleri iki yöntemle okundu. Poliplerin yüzde 86’sı yapay zekâ desteğiyle, yüzde 68’i standart okumayla bulundu. Hekimin ortalama okuma süresi 47,9 dakikadan 13,1 dakikaya indi.",
+  "sinir": "Hastaların sağlık sonuçları ölçülmedi, bir bölümü çalışmaya geriye dönük alındı. Yazarlardan üçü yazılımın sahibi olan şirketle bağlantılı.",
+  "calisma": "Lei ve ark., The Lancet Digital Health, 2026",
+  "tur": "Gözlemsel çalışma",
+  "url": "https://doi.org/10.1016/j.landig.2026.101091"
+ },
+ {
+  "yon": "karma",
+  "alan": "Birinci basamakta karar desteği",
+  "baslik": "Dil modeli desteği güvenli bulundu ama tedavi başarısızlığını azaltmadı",
+  "bulgu": "Kenya’da 16 sağlık merkezinde 9.691 hasta izlendi. İlk 14 günde tedavi başarısızlığı yapay zekâ desteğiyle yüzde 2,2, desteksiz yüzde 2,0 oldu. Fark istatistiksel olarak anlamlı değildi.",
+  "sinir": "Yalnızca 14 günlük sonuca bakıldı, küçük bir yarar gözden kaçmış olabilir. Modelin üreticisi OpenAI, sağlık kuruluşuna bulut kredisi ve teknik destek verdi.",
+  "calisma": "Agweyu ve ark., Nature Medicine, 2026",
+  "tur": "Randomize çalışma",
+  "url": "https://doi.org/10.1038/s41591-026-04503-6"
  }
 ]
