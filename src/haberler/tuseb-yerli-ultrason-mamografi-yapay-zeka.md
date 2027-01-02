@@ -3,7 +3,6 @@ title: Yerli ultrason teslimatı bu ay başlıyor, mamografide yapay zekâ kulla
 ozet: TÜSEB Başkanı Ümit Kervan 2027 hedeflerini açıkladı. Yerli kalp-akciğer makinesi ve aşı üretimi de bu yılın planında.
 date: 2027-01-01T15:40:00+03:00
 kategori: yapay-zeka
-manset: true
 cizim: kalp
 foto:
   aciklama: "Muayene odasında, sedyenin yanında duran tekerlekli ultrason cihazı"

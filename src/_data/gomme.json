@@ -7,6 +7,11 @@
   "kaynak": "MED",
   "no": "42546017"
  },
+ "https://doi.org/10.1001/jamanetworkopen.2026.50838": {
+  "kaynak": "MED",
+  "no": "43253167",
+  "acik": true
+ },
  "https://doi.org/10.1016/S0140-6736(25)02156-7": {
   "kaynak": "MED",
   "no": "41619752"
@@ -133,6 +138,12 @@
  "https://doi.org/10.1097/BRS.0000000000005927": {
   "kaynak": "MED",
   "no": "43008214"
+ },
+ "https://doi.org/10.1097/HC9.0000000000001102": {
+  "kaynak": "MED",
+  "no": "43256891",
+  "pmc": "PMC13932355",
+  "lisans": "CC BY"
  },
  "https://doi.org/10.1097/HJH.0000000000004415": {
   "kaynak": "MED",
@@ -325,6 +336,11 @@
   "pmc": "PMC13918232",
   "lisans": "CC BY"
  },
+ "https://pubmed.ncbi.nlm.nih.gov/43253167/": {
+  "kaynak": "MED",
+  "no": "43253167",
+  "acik": true
+ },
  "https://pubmed.ncbi.nlm.nih.gov/43254311/": {
   "kaynak": "MED",
   "no": "43254311"
@@ -333,6 +349,12 @@
   "kaynak": "MED",
   "no": "43254395"
  },
+ "https://pubmed.ncbi.nlm.nih.gov/43256891/": {
+  "kaynak": "MED",
+  "no": "43256891",
+  "pmc": "PMC13932355",
+  "lisans": "CC BY"
+ },
  "https://pubmed.ncbi.nlm.nih.gov/43258673/": {
   "kaynak": "MED",
   "no": "43258673"
@@ -340,6 +362,10 @@
  "https://pubmed.ncbi.nlm.nih.gov/43259587/": {
   "kaynak": "MED",
   "no": "43259587"
+ },
+ "https://pubmed.ncbi.nlm.nih.gov/43263186/": {
+  "kaynak": "MED",
+  "no": "43263186"
  },
  "https://www.youtube.com/@EricTopolSRTI": {
   "kanal": "UCchFl-hJ98OejRXz2cYKMrQ"
